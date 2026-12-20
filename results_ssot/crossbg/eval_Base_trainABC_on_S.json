@@ -1,0 +1,29 @@
+{
+  "tag": "Base_trainABC",
+  "weights": "runs/crossbg/Base_trainABC_seed0/weights/best.pt",
+  "source": "crossbg",
+  "train_bg_hint": "AB",
+  "test_bg": "S",
+  "params": 3011628,
+  "sppf_eca": 0,
+  "sppf_eca_native": 0,
+  "P": 86.55,
+  "R": 87.2,
+  "mAP50": 93.93,
+  "mAP50-95": 82.0,
+  "per_class_AP50": {
+    "Fresh": 98.72,
+    "Stage-1": 91.39,
+    "Stage-2": 88.77,
+    "Stage-3": 96.82
+  },
+  "eval": {
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "split": "test",
+    "imgsz": 640,
+    "batch": 32
+  },
+  "elapsed_s": 10.7
+}

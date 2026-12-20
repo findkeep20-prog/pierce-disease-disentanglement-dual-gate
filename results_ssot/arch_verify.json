@@ -1,0 +1,238 @@
+{
+ "env": {
+  "ultralytics": "8.4.33",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "imgsz": 640,
+  "flops_method": "ultralytics get_flops -> thop 2.0.18"
+ },
+ "models": {
+  "YOLOv5s": {
+   "run": "640Grape_0YOLOv5s_SGD_NoADD",
+   "nc": 4,
+   "head_class": "Detect",
+   "reg_max": 16,
+   "scale": "",
+   "n_layers": 25,
+   "module_counts": {
+    "Conv": 9,
+    "C3": 8,
+    "SPPF": 1,
+    "nn.Upsample": 2,
+    "Concat": 4,
+    "Detect": 1
+   },
+   "key_modules_present": {
+    "Conv": 9,
+    "C3": 8,
+    "SPPF": 1,
+    "Detect": 1
+   },
+   "modules_missing": [],
+   "params": 9123740,
+   "params_M": 9.1237,
+   "GFLOPs": 24.05
+  },
+  "YOLOv8n": {
+   "run": "640Grape_0YOLO8_SGD_A",
+   "nc": 4,
+   "head_class": "Detect",
+   "reg_max": 16,
+   "scale": "",
+   "n_layers": 23,
+   "module_counts": {
+    "Conv": 7,
+    "C2f": 8,
+    "SPPF": 1,
+    "nn.Upsample": 2,
+    "Concat": 4,
+    "Detect": 1
+   },
+   "key_modules_present": {
+    "Conv": 7,
+    "C2f": 8,
+    "SPPF": 1,
+    "Detect": 1
+   },
+   "modules_missing": [],
+   "params": 3011628,
+   "params_M": 3.0116,
+   "GFLOPs": 8.197,
+   "d_params_vs_prev": -6112112,
+   "d_flops_vs_prev": -15.853
+  },
+  "YOLOv10n": {
+   "run": "640Grape_0YOLOv10n_SGD_NoADD",
+   "nc": 4,
+   "head_class": "v10Detect",
+   "reg_max": 16,
+   "scale": "n",
+   "n_layers": 24,
+   "module_counts": {
+    "Conv": 4,
+    "C2f": 7,
+    "SCDown": 3,
+    "SPPF": 1,
+    "PSA": 1,
+    "nn.Upsample": 2,
+    "Concat": 4,
+    "C2fCIB": 1,
+    "v10Detect": 1
+   },
+   "key_modules_present": {
+    "C2f": 7,
+    "PSA": 1,
+    "C2fCIB": 1,
+    "SPPF": 1,
+    "v10Detect": 1
+   },
+   "modules_missing": [],
+   "params": 2708600,
+   "params_M": 2.7086,
+   "GFLOPs": 8.399,
+   "d_params_vs_prev": -303028,
+   "d_flops_vs_prev": 0.202
+  },
+  "YOLO11n": {
+   "run": "640Grape_0YOLO11n_SGD_NoADD",
+   "nc": 4,
+   "head_class": "Detect",
+   "reg_max": 16,
+   "scale": "",
+   "n_layers": 24,
+   "module_counts": {
+    "Conv": 7,
+    "C3k2": 8,
+    "SPPF": 1,
+    "C2PSA": 1,
+    "nn.Upsample": 2,
+    "Concat": 4,
+    "Detect": 1
+   },
+   "key_modules_present": {
+    "C3k2": 8,
+    "C2PSA": 1,
+    "SPPF": 1,
+    "Detect": 1
+   },
+   "modules_missing": [],
+   "params": 2590620,
+   "params_M": 2.5906,
+   "GFLOPs": 6.444,
+   "d_params_vs_prev": -117980,
+   "d_flops_vs_prev": -1.955
+  },
+  "YOLO26n": {
+   "run": "640Grape_0YOLO26n_SGD_NoADD",
+   "nc": 4,
+   "head_class": "Detect",
+   "reg_max": 1,
+   "scale": "",
+   "n_layers": 24,
+   "module_counts": {
+    "Conv": 7,
+    "C3k2": 8,
+    "SPPF": 1,
+    "C2PSA": 1,
+    "nn.Upsample": 2,
+    "Concat": 4,
+    "Detect": 1
+   },
+   "key_modules_present": {
+    "C3k2": 8,
+    "C2PSA": 1,
+    "SPPF": 1,
+    "Detect": 1
+   },
+   "modules_missing": [],
+   "params": 2505360,
+   "params_M": 2.5054,
+   "GFLOPs": 5.778,
+   "d_params_vs_prev": -85260,
+   "d_flops_vs_prev": -0.666
+  },
+  "+C2fCA": {
+   "run": "640Grape_0YOLO8_C2fCA_NoADD",
+   "nc": 4,
+   "head_class": "Detect",
+   "reg_max": 16,
+   "scale": "",
+   "n_layers": 23,
+   "module_counts": {
+    "Conv": 7,
+    "C2fCA": 8,
+    "SPPF": 1,
+    "nn.Upsample": 2,
+    "Concat": 4,
+    "Detect": 1
+   },
+   "key_modules_present": {
+    "C2fCA": 8,
+    "SPPF": 1,
+    "Detect": 1
+   },
+   "modules_missing": [],
+   "params": 3037100,
+   "params_M": 3.0371,
+   "GFLOPs": 8.264,
+   "d_params_vs_prev": 531740,
+   "d_flops_vs_prev": 2.486
+  },
+  "+C2fCA+ECA": {
+   "run": "640Grape_0YOLO8_C2fCA_ECA_SGD_NoADD",
+   "nc": 4,
+   "head_class": "Detect",
+   "reg_max": 16,
+   "scale": "",
+   "n_layers": 23,
+   "module_counts": {
+    "Conv": 7,
+    "C2fCA": 8,
+    "SPPF": 1,
+    "nn.Upsample": 2,
+    "Concat": 4,
+    "Detect": 1
+   },
+   "key_modules_present": {
+    "C2fCA": 8,
+    "SPPF": 1,
+    "Detect": 1
+   },
+   "modules_missing": [],
+   "params": 3037105,
+   "params_M": 3.0371,
+   "GFLOPs": 8.266,
+   "d_params_vs_prev": 5,
+   "d_flops_vs_prev": 0.002
+  },
+  "+C2fCA+ECA+LSK(本文)": {
+   "run": "640Grape_0YOLO8_C2FCA_ECA_2LSKP4_SGD_NoADD",
+   "nc": 4,
+   "head_class": "Detect",
+   "reg_max": 16,
+   "scale": "",
+   "n_layers": 24,
+   "module_counts": {
+    "Conv": 7,
+    "C2fCA": 8,
+    "SPPF": 1,
+    "nn.Upsample": 2,
+    "Concat": 4,
+    "LSK": 1,
+    "Detect": 1
+   },
+   "key_modules_present": {
+    "C2fCA": 8,
+    "SPPF": 1,
+    "LSK": 1,
+    "Detect": 1
+   },
+   "modules_missing": [],
+   "params": 3089399,
+   "params_M": 3.0894,
+   "GFLOPs": 8.434,
+   "d_params_vs_prev": 52294,
+   "d_flops_vs_prev": 0.168
+  }
+ }
+}

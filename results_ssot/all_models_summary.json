@@ -1,0 +1,304 @@
+[
+ {
+  "name": "YOLOv5s",
+  "run": "640Grape_0YOLOv5s_SGD_NoADD",
+  "family": "detect",
+  "val": {
+   "epoch": 200,
+   "P": 86.58,
+   "R": 91.5,
+   "mAP50": 94.24,
+   "mAP": 93.81,
+   "src": "results.csv"
+  },
+  "test": {
+   "P": 83.35,
+   "R": 88.24,
+   "mAP50": 93.23,
+   "mAP50-95": 92.84,
+   "per_class_AP50": {
+    "Fresh": 97.24,
+    "Stage-1": 92.39,
+    "Stage-2": 86.4,
+    "Stage-3": 96.9
+   },
+   "speed": {
+    "n": 150,
+    "ms_per_image": 13.37,
+    "FPS": 74.81,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+   }
+  }
+ },
+ {
+  "name": "YOLOv8n（基线）",
+  "run": "640Grape_0YOLO8_SGD_A",
+  "family": "detect",
+  "val": {
+   "epoch": 272,
+   "P": 86.09,
+   "R": 89.86,
+   "mAP50": 92.81,
+   "mAP": 92.38,
+   "src": "results.csv"
+  },
+  "test": {
+   "P": 80.86,
+   "R": 89.59,
+   "mAP50": 91.31,
+   "mAP50-95": 91.05,
+   "per_class_AP50": {
+    "Fresh": 95.54,
+    "Stage-1": 90.06,
+    "Stage-2": 83.39,
+    "Stage-3": 96.24
+   },
+   "speed": {
+    "n": 150,
+    "ms_per_image": 10.0,
+    "FPS": 100.04,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+   }
+  }
+ },
+ {
+  "name": "YOLOv10n",
+  "run": "640Grape_0YOLOv10n_SGD_NoADD",
+  "family": "detect",
+  "val": {
+   "epoch": 272,
+   "P": 84.92,
+   "R": 89.51,
+   "mAP50": 91.22,
+   "mAP": 90.79,
+   "src": "results.csv"
+  },
+  "test": {
+   "P": 82.98,
+   "R": 87.7,
+   "mAP50": 92.02,
+   "mAP50-95": 91.73,
+   "per_class_AP50": {
+    "Fresh": 96.24,
+    "Stage-1": 90.45,
+    "Stage-2": 85.14,
+    "Stage-3": 96.26
+   },
+   "speed": {
+    "n": 150,
+    "ms_per_image": 16.7,
+    "FPS": 59.86,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+   }
+  }
+ },
+ {
+  "name": "YOLO11n",
+  "run": "640Grape_0YOLO11n_SGD_NoADD",
+  "family": "detect",
+  "val": {
+   "epoch": 244,
+   "P": 86.7,
+   "R": 95.29,
+   "mAP50": 96.34,
+   "mAP": 96.05,
+   "src": "results.csv"
+  },
+  "test": {
+   "P": 86.73,
+   "R": 93.09,
+   "mAP50": 94.76,
+   "mAP50-95": 94.5,
+   "per_class_AP50": {
+    "Fresh": 97.84,
+    "Stage-1": 95.17,
+    "Stage-2": 88.76,
+    "Stage-3": 97.26
+   },
+   "speed": {
+    "n": 150,
+    "ms_per_image": 20.41,
+    "FPS": 48.99,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+   }
+  }
+ },
+ {
+  "name": "YOLO26n",
+  "run": "640Grape_0YOLO26n_SGD_NoADD",
+  "family": "detect",
+  "val": {
+   "epoch": 275,
+   "P": 86.98,
+   "R": 95.63,
+   "mAP50": 96.26,
+   "mAP": 95.64,
+   "src": "results.csv"
+  },
+  "test": {
+   "P": 88.44,
+   "R": 87.74,
+   "mAP50": 95.05,
+   "mAP50-95": 94.62,
+   "per_class_AP50": {
+    "Fresh": 98.06,
+    "Stage-1": 94.73,
+    "Stage-2": 90.24,
+    "Stage-3": 97.17
+   },
+   "speed": {
+    "n": 150,
+    "ms_per_image": 22.55,
+    "FPS": 44.35,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+   }
+  }
+ },
+ {
+  "name": "＋C2fCA",
+  "run": "640Grape_0YOLO8_C2fCA_NoADD",
+  "family": "detect",
+  "val": {
+   "epoch": 275,
+   "P": 88.89,
+   "R": 91.92,
+   "mAP50": 95.27,
+   "mAP": 95.03,
+   "src": "results.csv"
+  },
+  "test": {
+   "P": 85.41,
+   "R": 92.03,
+   "mAP50": 95.45,
+   "mAP50-95": 95.29,
+   "per_class_AP50": {
+    "Fresh": 98.42,
+    "Stage-1": 95.66,
+    "Stage-2": 90.72,
+    "Stage-3": 96.99
+   },
+   "speed": {
+    "n": 150,
+    "ms_per_image": 18.72,
+    "FPS": 53.42,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+   }
+  }
+ },
+ {
+  "name": "＋C2fCA＋ECA",
+  "run": "640Grape_0YOLO8_C2fCA_ECA_SGD_NoADD",
+  "family": "detect",
+  "val": {
+   "epoch": 249,
+   "P": 86.87,
+   "R": 92.67,
+   "mAP50": 96.31,
+   "mAP": 96.06,
+   "src": "results.csv"
+  },
+  "test": {
+   "P": 85.41,
+   "R": 92.06,
+   "mAP50": 93.78,
+   "mAP50-95": 93.5,
+   "per_class_AP50": {
+    "Fresh": 97.53,
+    "Stage-1": 93.92,
+    "Stage-2": 87.73,
+    "Stage-3": 95.93
+   },
+   "speed": {}
+  }
+ },
+ {
+  "name": "本文 Proposed",
+  "run": "640Grape_0YOLO8_C2FCA_ECA_2LSKP4_SGD_NoADD",
+  "family": "detect",
+  "val": {
+   "epoch": 275,
+   "P": 90.19,
+   "R": 94.04,
+   "mAP50": 96.73,
+   "mAP": 96.68,
+   "src": "results.csv"
+  },
+  "test": {
+   "P": 89.11,
+   "R": 91.83,
+   "mAP50": 96.0,
+   "mAP50-95": 95.84,
+   "per_class_AP50": {
+    "Fresh": 98.16,
+    "Stage-1": 95.84,
+    "Stage-2": 92.66,
+    "Stage-3": 97.36
+   },
+   "speed": {}
+  }
+ },
+ {
+  "name": "Faster R-CNN（R50-FPN）",
+  "run": "640Grape_0FRCNN-R50_SGD_NoADD",
+  "family": "fasterrcnn",
+  "val": {
+   "epoch": 115,
+   "P": 85.78,
+   "R": 90.21,
+   "mAP50": 93.62,
+   "mAP": 92.74,
+   "src": "test_eval_valid.json"
+  },
+  "test": {
+   "P": 88.68,
+   "R": 90.83,
+   "mAP50": 94.84,
+   "mAP50-95": 94.2,
+   "per_class_AP50": {
+    "Fresh": 97.29,
+    "Stage-1": 94.11,
+    "Stage-2": 90.84,
+    "Stage-3": 97.11
+   },
+   "speed": {
+    "n": 200,
+    "ms_per_image": 91.97,
+    "FPS": 10.87,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "note": "端到端含 letterbox 预处理+前向+NMS, 图像已预解码入内存"
+   }
+  }
+ },
+ {
+  "name": "RetinaNet（R50-FPN）",
+  "run": "640Grape_0RetinaNet-R50_SGD_NoADD",
+  "family": "retinanet",
+  "val": {
+   "epoch": 300,
+   "P": 89.39,
+   "R": 94.18,
+   "mAP50": 95.81,
+   "mAP": 95.29,
+   "src": "test_eval_valid.json"
+  },
+  "test": {
+   "P": 90.45,
+   "R": 93.79,
+   "mAP50": 95.81,
+   "mAP50-95": 95.39,
+   "per_class_AP50": {
+    "Fresh": 97.76,
+    "Stage-1": 96.76,
+    "Stage-2": 92.21,
+    "Stage-3": 96.51
+   },
+   "speed": {
+    "n": 200,
+    "ms_per_image": 91.8,
+    "FPS": 10.89,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "note": "端到端含 letterbox 预处理+前向+NMS, 图像已预解码入内存"
+   }
+  }
+ }
+]

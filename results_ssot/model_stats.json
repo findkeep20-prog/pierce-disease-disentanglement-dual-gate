@@ -1,0 +1,66 @@
+{
+ "YOLOv8n基线": {
+  "run": "640Grape_0YOLO8_SGD_A",
+  "params": 3011628,
+  "params_M": 3.0116,
+  "params_requires_grad": 0,
+  "GFLOPs": 8.197,
+  "reg_max": 16
+ },
+ "+C2fCA": {
+  "run": "640Grape_0YOLO8_C2fCA_NoADD",
+  "params": 3037100,
+  "params_M": 3.0371,
+  "params_requires_grad": 0,
+  "GFLOPs": 8.264,
+  "reg_max": 16
+ },
+ "+C2fCA+ECA": {
+  "run": "640Grape_0YOLO8_C2fCA_ECA_SGD_NoADD",
+  "params": 3037105,
+  "params_M": 3.0371,
+  "params_requires_grad": 0,
+  "GFLOPs": 8.266,
+  "reg_max": 16
+ },
+ "+C2fCA+ECA+LSK(本文)": {
+  "run": "640Grape_0YOLO8_C2FCA_ECA_2LSKP4_SGD_NoADD",
+  "params": 3089399,
+  "params_M": 3.0894,
+  "params_requires_grad": 0,
+  "GFLOPs": 8.434,
+  "reg_max": 16
+ },
+ "YOLOv5s": {
+  "run": "640Grape_0YOLOv5s_SGD_NoADD",
+  "params": 9123740,
+  "params_M": 9.1237,
+  "params_requires_grad": 0,
+  "GFLOPs": 24.05,
+  "reg_max": 16
+ },
+ "YOLOv10n": {
+  "run": "640Grape_0YOLOv10n_SGD_NoADD",
+  "params": 2708600,
+  "params_M": 2.7086,
+  "params_requires_grad": 0,
+  "GFLOPs": 8.399,
+  "reg_max": 16
+ },
+ "YOLO11n": {
+  "run": "640Grape_0YOLO11n_SGD_NoADD",
+  "params": 2590620,
+  "params_M": 2.5906,
+  "params_requires_grad": 0,
+  "GFLOPs": 6.444,
+  "reg_max": 16
+ },
+ "YOLO26n": {
+  "run": "640Grape_0YOLO26n_SGD_NoADD",
+  "params": 2505360,
+  "params_M": 2.5054,
+  "params_requires_grad": 0,
+  "GFLOPs": 5.778,
+  "reg_max": 1
+ }
+}

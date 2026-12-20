@@ -1,0 +1,30 @@
+{
+ "run": "640Grape_0FRCNN-R50_SGD_NoADD",
+ "arch": "fasterrcnn_resnet50_fpn",
+ "family": "fasterrcnn",
+ "label_offset": 1,
+ "imgsz": 640,
+ "split": "test",
+ "weights": "best.pt",
+ "ckpt_epoch": 115,
+ "P": 0.8868,
+ "R": 0.9083,
+ "mAP50": 0.9484,
+ "mAP50-95": 0.942,
+ "per_class_AP50": {
+  "Fresh": 0.9729,
+  "Stage-1": 0.9411,
+  "Stage-2": 0.9084,
+  "Stage-3": 0.9711
+ },
+ "eval_conf": 0.001,
+ "eval_iou": 0.7,
+ "max_det": 300,
+ "speed": {
+  "n": 200,
+  "ms_per_image": 91.21,
+  "FPS": 10.96,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "note": "端到端含 letterbox 预处理+前向+NMS, 图像已预解码入内存"
+ }
+}

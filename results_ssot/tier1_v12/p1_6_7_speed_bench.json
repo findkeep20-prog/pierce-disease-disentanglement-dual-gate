@@ -1,0 +1,679 @@
+{
+  "experiment": "P1-7_P1-6_controlled_speed_fp16_onnx_same_session_bgr_fixed",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "protocol": {
+    "n_images": 200,
+    "warmup": 50,
+    "repeats": 3,
+    "input_channel_order": "BGR_contiguous_uint8_matching_Ultralytics_predict",
+    "single_continuous_gpu_session": true,
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.7,
+    "max_det": 300,
+    "elapsed_sec": 66.1
+  },
+  "disk_checkpoint_audit": {
+    "YOLOv5s_requested": {
+      "path": "runs/detect/640Grape_0YOLOV5Spt_SGD_NoADD/weights/best.pt",
+      "exists": true,
+      "bytes": 0,
+      "status": "corrupted_0_bytes_2026_11_08",
+      "args_yaml_pretrained": true,
+      "table2_arch_ref": {
+        "run": "640Grape_0YOLOv5s_SGD_NoADD",
+        "nc": 4,
+        "head_class": "Detect",
+        "reg_max": 16,
+        "scale": "",
+        "n_layers": 25,
+        "module_counts": {
+          "Conv": 9,
+          "C3": 8,
+          "SPPF": 1,
+          "nn.Upsample": 2,
+          "Concat": 4,
+          "Detect": 1
+        },
+        "key_modules_present": {
+          "Conv": 9,
+          "C3": 8,
+          "SPPF": 1,
+          "Detect": 1
+        },
+        "modules_missing": [],
+        "params": 9123740,
+        "params_M": 9.1237,
+        "GFLOPs": 24.05
+      }
+    },
+    "YOLOv8n_seed0_requested": {
+      "path": "runs/detect/640Grape_0YOLO8_SGD_A/weights/best.pt",
+      "exists": true,
+      "bytes": 0,
+      "status": "corrupted_0_bytes_2026_11_08",
+      "substitute_used": "runs/detect/640Grape_0YOLOv8n_base_seed90/weights/best.pt",
+      "table2_arch_ref": {
+        "run": "640Grape_0YOLO8_SGD_A",
+        "nc": 4,
+        "head_class": "Detect",
+        "reg_max": 16,
+        "scale": "",
+        "n_layers": 23,
+        "module_counts": {
+          "Conv": 7,
+          "C2f": 8,
+          "SPPF": 1,
+          "nn.Upsample": 2,
+          "Concat": 4,
+          "Detect": 1
+        },
+        "key_modules_present": {
+          "Conv": 7,
+          "C2f": 8,
+          "SPPF": 1,
+          "Detect": 1
+        },
+        "modules_missing": [],
+        "params": 3011628,
+        "params_M": 3.0116,
+        "GFLOPs": 8.197,
+        "d_params_vs_prev": -6112112,
+        "d_flops_vs_prev": -15.853
+      }
+    },
+    "YOLOv10n_requested": {
+      "path": "runs/detect/640Grape_0YOLOv10n_SGD_NoADD/weights/best.pt",
+      "exists": true,
+      "bytes": 0,
+      "status": "corrupted_0_bytes_2026_11_08",
+      "table2_arch_ref": {
+        "run": "640Grape_0YOLOv10n_SGD_NoADD",
+        "nc": 4,
+        "head_class": "v10Detect",
+        "reg_max": 16,
+        "scale": "n",
+        "n_layers": 24,
+        "module_counts": {
+          "Conv": 4,
+          "C2f": 7,
+          "SCDown": 3,
+          "SPPF": 1,
+          "PSA": 1,
+          "nn.Upsample": 2,
+          "Concat": 4,
+          "C2fCIB": 1,
+          "v10Detect": 1
+        },
+        "key_modules_present": {
+          "C2f": 7,
+          "PSA": 1,
+          "C2fCIB": 1,
+          "SPPF": 1,
+          "v10Detect": 1
+        },
+        "modules_missing": [],
+        "params": 2708600,
+        "params_M": 2.7086,
+        "GFLOPs": 8.399,
+        "d_params_vs_prev": -303028,
+        "d_flops_vs_prev": 0.202
+      }
+    },
+    "YOLO11n_requested": {
+      "path": "runs/detect/640Grape_0YOLO11n_SGD_NoADD/weights/best.pt",
+      "exists": true,
+      "bytes": 0,
+      "status": "corrupted_0_bytes_2026_11_08",
+      "table2_arch_ref": {
+        "run": "640Grape_0YOLO11n_SGD_NoADD",
+        "nc": 4,
+        "head_class": "Detect",
+        "reg_max": 16,
+        "scale": "",
+        "n_layers": 24,
+        "module_counts": {
+          "Conv": 7,
+          "C3k2": 8,
+          "SPPF": 1,
+          "C2PSA": 1,
+          "nn.Upsample": 2,
+          "Concat": 4,
+          "Detect": 1
+        },
+        "key_modules_present": {
+          "C3k2": 8,
+          "C2PSA": 1,
+          "SPPF": 1,
+          "Detect": 1
+        },
+        "modules_missing": [],
+        "params": 2590620,
+        "params_M": 2.5906,
+        "GFLOPs": 6.444,
+        "d_params_vs_prev": -117980,
+        "d_flops_vs_prev": -1.955
+      }
+    },
+    "YOLO26n_seed0_requested": {
+      "path": "runs/detect/640Grape_0YOLO26n_SGD_NoADD/weights/best.pt",
+      "exists": true,
+      "bytes": 0,
+      "status": "corrupted_0_bytes_2026_11_08",
+      "substitute_used": "runs/detect/640Grape_0YOLO26_proposed_load26n_preFalse/weights/best.pt",
+      "table2_arch_ref": {
+        "run": "640Grape_0YOLO26n_SGD_NoADD",
+        "nc": 4,
+        "head_class": "Detect",
+        "reg_max": 1,
+        "scale": "",
+        "n_layers": 24,
+        "module_counts": {
+          "Conv": 7,
+          "C3k2": 8,
+          "SPPF": 1,
+          "C2PSA": 1,
+          "nn.Upsample": 2,
+          "Concat": 4,
+          "Detect": 1
+        },
+        "key_modules_present": {
+          "C3k2": 8,
+          "C2PSA": 1,
+          "SPPF": 1,
+          "Detect": 1
+        },
+        "modules_missing": [],
+        "params": 2505360,
+        "params_M": 2.5054,
+        "GFLOPs": 5.778,
+        "d_params_vs_prev": -85260,
+        "d_flops_vs_prev": -0.666
+      }
+    }
+  },
+  "e2e_n200_results": [
+    {
+      "name": "YOLOv5s",
+      "sppf_eca": 0,
+      "ms_per_image": 6.05,
+      "fps": 165.3,
+      "ms_all": [
+        6.02,
+        6.35,
+        6.05
+      ],
+      "ms_std": 0.15,
+      "ms_min": 6.02,
+      "ms_max": 6.35,
+      "avg_boxes_per_img": 0.0,
+      "repeats": 3,
+      "n_images": 200,
+      "warmup": 50,
+      "protocol": {
+        "imgsz": 640,
+        "conf": 0.25,
+        "iou": 0.7,
+        "max_det": 300
+      },
+      "run_requested": "640Grape_0YOLOV5Spt_SGD_NoADD",
+      "table2_run": "640Grape_0YOLOv5s_SGD_NoADD",
+      "disk_ckpt_bytes": 0,
+      "weight_source": "isomorphic_untrained_nc4_from_yolov5s_yaml",
+      "isomorphic_note": "Disk checkpoint 640Grape_0YOLOV5Spt_SGD_NoADD/weights/best.pt is 0 bytes (corrupted during 2026-11-08 file truncation; also its args.yaml had pretrained=true). Benchmarked exact architecture-isomorphic DetectionModel('yolov5s.yaml', nc=4) matching Table 2 / arch_verify.json (9,123,740 params, 24.05 GFLOPs, 25 layers, Detect head). Note: untrained cls bias outputs 0 boxes above conf=0.25; see YOLOv8n trained vs untrained NMS delta below.",
+      "arch_verified": {
+        "nc": -1,
+        "head_class": "Detect",
+        "reg_max": 16,
+        "n_layers": 25,
+        "params": 9123740,
+        "params_M": 9.1237,
+        "GFLOPs": 24.05,
+        "module_counts": {
+          "Conv": 9,
+          "C3": 8,
+          "SPPF": 1,
+          "Upsample": 2,
+          "Concat": 4,
+          "Detect": 1
+        }
+      },
+      "matches_table2_arch_exact": true
+    },
+    {
+      "name": "YOLOv8n_trained",
+      "sppf_eca": 0,
+      "ms_per_image": 6.17,
+      "fps": 162.08,
+      "ms_all": [
+        6.17,
+        6.1,
+        6.4
+      ],
+      "ms_std": 0.13,
+      "ms_min": 6.1,
+      "ms_max": 6.4,
+      "avg_boxes_per_img": 1.055,
+      "repeats": 3,
+      "n_images": 200,
+      "warmup": 50,
+      "protocol": {
+        "imgsz": 640,
+        "conf": 0.25,
+        "iou": 0.7,
+        "max_det": 300
+      },
+      "run": "640Grape_0YOLOv8n_base_seed90",
+      "seed0_disk_ckpt_bytes": 0,
+      "weight_source": "intact_trained_checkpoint",
+      "arch_verified": {
+        "nc": 4,
+        "head_class": "Detect",
+        "reg_max": 16,
+        "n_layers": 23,
+        "params": 3011628,
+        "params_M": 3.0116,
+        "GFLOPs": 8.197,
+        "module_counts": {
+          "Conv": 7,
+          "C2f": 8,
+          "SPPF": 1,
+          "Upsample": 2,
+          "Concat": 4,
+          "Detect": 1
+        }
+      },
+      "matches_table2_arch_exact": true,
+      "fps_v2_ref_ms": 6.37
+    },
+    {
+      "name": "YOLOv8n_isomorphic_untrained_ctrl",
+      "sppf_eca": 0,
+      "ms_per_image": 5.69,
+      "fps": 175.86,
+      "ms_all": [
+        5.62,
+        5.69,
+        5.7
+      ],
+      "ms_std": 0.03,
+      "ms_min": 5.62,
+      "ms_max": 5.7,
+      "avg_boxes_per_img": 0.0,
+      "repeats": 3,
+      "n_images": 200,
+      "warmup": 50,
+      "protocol": {
+        "imgsz": 640,
+        "conf": 0.25,
+        "iou": 0.7,
+        "max_det": 300
+      },
+      "weight_source": "isomorphic_untrained_nc4_from_yolov8n_yaml",
+      "arch_verified": {
+        "nc": -1,
+        "head_class": "Detect",
+        "reg_max": 16,
+        "n_layers": 23,
+        "params": 3011628,
+        "params_M": 3.0116,
+        "GFLOPs": 8.197,
+        "module_counts": {
+          "Conv": 7,
+          "C2f": 8,
+          "SPPF": 1,
+          "Upsample": 2,
+          "Concat": 4,
+          "Detect": 1
+        }
+      },
+      "purpose": "Quantifies end-to-end latency difference between ~1.0-1.1 boxes/img (trained) vs 0 boxes/img (untrained) under conf=0.25 Detect+NMS"
+    },
+    {
+      "name": "YOLOv10n",
+      "sppf_eca": 0,
+      "ms_per_image": 6.62,
+      "fps": 151.13,
+      "ms_all": [
+        6.62,
+        6.61,
+        6.79
+      ],
+      "ms_std": 0.08,
+      "ms_min": 6.61,
+      "ms_max": 6.79,
+      "avg_boxes_per_img": 0.0,
+      "repeats": 3,
+      "n_images": 200,
+      "warmup": 50,
+      "protocol": {
+        "imgsz": 640,
+        "conf": 0.25,
+        "iou": 0.7,
+        "max_det": 300
+      },
+      "run_requested": "640Grape_0YOLOv10n_SGD_NoADD",
+      "table2_run": "640Grape_0YOLOv10n_SGD_NoADD",
+      "disk_ckpt_bytes": 0,
+      "weight_source": "isomorphic_untrained_nc4_from_yolov10n_yaml",
+      "isomorphic_note": "Disk checkpoint 640Grape_0YOLOv10n_SGD_NoADD/weights/best.pt is 0 bytes (corrupted during 2026-11-08 file truncation). Benchmarked exact architecture-isomorphic DetectionModel('yolov10n.yaml', nc=4) matching Table 2 / arch_verify.json (2,708,600 params, 8.399 GFLOPs, 24 layers, NMS-free v10Detect head — latency is data-/weight-invariant because v10Detect executes fixed top-300 one-to-one decoding without NMS).",
+      "arch_verified": {
+        "nc": -1,
+        "head_class": "v10Detect",
+        "reg_max": 16,
+        "n_layers": 24,
+        "params": 2708600,
+        "params_M": 2.7086,
+        "GFLOPs": 8.399,
+        "module_counts": {
+          "Conv": 4,
+          "C2f": 7,
+          "SCDown": 3,
+          "SPPF": 1,
+          "PSA": 1,
+          "Upsample": 2,
+          "Concat": 4,
+          "C2fCIB": 1,
+          "v10Detect": 1
+        }
+      },
+      "matches_table2_arch_exact": true
+    },
+    {
+      "name": "YOLO11n",
+      "sppf_eca": 0,
+      "ms_per_image": 7.05,
+      "fps": 141.88,
+      "ms_all": [
+        6.96,
+        7.05,
+        7.18
+      ],
+      "ms_std": 0.09,
+      "ms_min": 6.96,
+      "ms_max": 7.18,
+      "avg_boxes_per_img": 0.0,
+      "repeats": 3,
+      "n_images": 200,
+      "warmup": 50,
+      "protocol": {
+        "imgsz": 640,
+        "conf": 0.25,
+        "iou": 0.7,
+        "max_det": 300
+      },
+      "run_requested": "640Grape_0YOLO11n_SGD_NoADD",
+      "table2_run": "640Grape_0YOLO11n_SGD_NoADD",
+      "disk_ckpt_bytes": 0,
+      "weight_source": "isomorphic_untrained_nc4_from_yolo11n_yaml",
+      "isomorphic_note": "Disk checkpoint 640Grape_0YOLO11n_SGD_NoADD/weights/best.pt is 0 bytes (corrupted during 2026-11-08 file truncation). Benchmarked exact architecture-isomorphic DetectionModel('yolo11n.yaml', nc=4) matching Table 2 / arch_verify.json (2,590,620 params, 6.444 GFLOPs, 24 layers, Detect head). NMS-adjusted estimate reported below.",
+      "arch_verified": {
+        "nc": -1,
+        "head_class": "Detect",
+        "reg_max": 16,
+        "n_layers": 24,
+        "params": 2590620,
+        "params_M": 2.5906,
+        "GFLOPs": 6.444,
+        "module_counts": {
+          "Conv": 7,
+          "C3k2": 8,
+          "SPPF": 1,
+          "C2PSA": 1,
+          "Upsample": 2,
+          "Concat": 4,
+          "Detect": 1
+        }
+      },
+      "matches_table2_arch_exact": true,
+      "fps_v2_ref_ms": 8.25
+    },
+    {
+      "name": "YOLO26n",
+      "sppf_eca": 0,
+      "ms_per_image": 8.34,
+      "fps": 119.84,
+      "ms_all": [
+        8.62,
+        8.29,
+        8.34
+      ],
+      "ms_std": 0.14,
+      "ms_min": 8.29,
+      "ms_max": 8.62,
+      "avg_boxes_per_img": 1.035,
+      "repeats": 3,
+      "n_images": 200,
+      "warmup": 50,
+      "protocol": {
+        "imgsz": 640,
+        "conf": 0.25,
+        "iou": 0.7,
+        "max_det": 300
+      },
+      "run_requested": "640Grape_0YOLO26n_SGD_NoADD",
+      "run_timed": "640Grape_0YOLO26_proposed_load26n_preFalse",
+      "seed0_disk_ckpt_bytes": 0,
+      "weight_source": "intact_trained_exact_arch_checkpoint",
+      "arch_verified": {
+        "nc": 4,
+        "head_class": "Detect",
+        "reg_max": 1,
+        "n_layers": 24,
+        "params": 2505360,
+        "params_M": 2.5054,
+        "GFLOPs": 5.778,
+        "module_counts": {
+          "Conv": 7,
+          "C3k2": 8,
+          "SPPF": 1,
+          "C2PSA": 1,
+          "Upsample": 2,
+          "Concat": 4,
+          "Detect": 1
+        }
+      },
+      "matches_table2_arch_exact": true,
+      "fps_v2_ref_ms": 9.21
+    },
+    {
+      "name": "YOLO26n_isomorphic_untrained_ctrl",
+      "sppf_eca": 0,
+      "ms_per_image": 8.24,
+      "fps": 121.42,
+      "ms_all": [
+        8.02,
+        8.44,
+        8.24
+      ],
+      "ms_std": 0.17,
+      "ms_min": 8.02,
+      "ms_max": 8.44,
+      "avg_boxes_per_img": 0.0,
+      "repeats": 3,
+      "n_images": 200,
+      "warmup": 50,
+      "protocol": {
+        "imgsz": 640,
+        "conf": 0.25,
+        "iou": 0.7,
+        "max_det": 300
+      },
+      "weight_source": "isomorphic_untrained_nc4_from_yolo26n_yaml",
+      "arch_verified": {
+        "nc": -1,
+        "head_class": "Detect",
+        "reg_max": 1,
+        "n_layers": 24,
+        "params": 2505360,
+        "params_M": 2.5054,
+        "GFLOPs": 5.778,
+        "module_counts": {
+          "Conv": 7,
+          "C3k2": 8,
+          "SPPF": 1,
+          "C2PSA": 1,
+          "Upsample": 2,
+          "Concat": 4,
+          "Detect": 1
+        }
+      },
+      "purpose": "Verifies latency invariance of NMS-free end2end=True YOLO26n head between trained and untrained weights"
+    },
+    {
+      "name": "Proposed",
+      "sppf_eca": 1,
+      "ms_per_image": 9.15,
+      "fps": 109.24,
+      "ms_all": [
+        9.15,
+        9.29,
+        9.14
+      ],
+      "ms_std": 0.07,
+      "ms_min": 9.14,
+      "ms_max": 9.29,
+      "avg_boxes_per_img": 1.05,
+      "repeats": 3,
+      "n_images": 200,
+      "warmup": 50,
+      "protocol": {
+        "imgsz": 640,
+        "conf": 0.25,
+        "iou": 0.7,
+        "max_det": 300
+      },
+      "run": "640Grape_0YOLO8_C2FCA_ECA_2LSKP4_SGD_NoADD",
+      "weight_source": "intact_trained_checkpoint",
+      "arch_verified": {
+        "nc": 4,
+        "head_class": "Detect",
+        "reg_max": 16,
+        "n_layers": 24,
+        "params": 3089399,
+        "params_M": 3.0894,
+        "GFLOPs": 8.434,
+        "module_counts": {
+          "Conv": 7,
+          "C2fCA": 8,
+          "SPPF": 1,
+          "Upsample": 2,
+          "Concat": 4,
+          "LSK": 1,
+          "Detect": 1
+        }
+      },
+      "matches_table2_arch_exact": true,
+      "fps_v2_ref_ms": 11.11
+    }
+  ],
+  "nms_overhead_calibration": {
+    "yolov8n_trained_ms": 6.17,
+    "yolov8n_untrained_ms": 5.69,
+    "delta_trained_minus_untrained_ms": 0.48,
+    "yolov5s_raw_ms": 6.05,
+    "yolov5s_nms_adjusted_estimate_ms": 6.53,
+    "yolov5s_nms_adjusted_fps": 153.14,
+    "yolo11n_raw_ms": 7.05,
+    "yolo11n_nms_adjusted_estimate_ms": 7.53,
+    "yolo11n_nms_adjusted_fps": 132.8,
+    "yolo26n_trained_ms": 8.34,
+    "yolo26n_untrained_ms": 8.24,
+    "yolo26n_delta_trained_minus_untrained_ms": 0.1
+  },
+  "derived_ratios_same_session": {
+    "proposed_ms": 9.15,
+    "proposed_fps": 109.24,
+    "proposed_vs_25fps_40ms_speedup_x": 4.37,
+    "proposed_vs_retinanet_78_64ms_speedup_x": 8.59,
+    "proposed_vs_frcnn_91_21ms_speedup_x": 9.97,
+    "proposed_vs_yolov8n_delta_ms": 2.98,
+    "proposed_vs_yolov8n_overhead_pct": 48.3
+  },
+  "proposed_forward_n200": {
+    "fwd_fp32_b1_n200": {
+      "ms_per_image": 7.02,
+      "fps": 142.46,
+      "ms_all": [
+        7.02,
+        6.99,
+        7.12
+      ],
+      "ms_std": 0.05,
+      "ms_min": 6.99,
+      "ms_max": 7.12,
+      "n_images": 200,
+      "warmup": 50,
+      "repeats": 3,
+      "batch": 1,
+      "precision": "FP32"
+    },
+    "fwd_fp16_b1_n200": {
+      "ms_per_image": 7.64,
+      "fps": 130.92,
+      "ms_all": [
+        7.56,
+        7.85,
+        7.64
+      ],
+      "ms_std": 0.12,
+      "ms_min": 7.56,
+      "ms_max": 7.85,
+      "n_images": 200,
+      "warmup": 50,
+      "repeats": 3,
+      "batch": 1,
+      "precision": "FP16"
+    },
+    "fwd_fp32_b32": {
+      "ms_per_image": 2.89,
+      "fps": 346.2,
+      "ms_all": [
+        2.88,
+        2.89,
+        2.89
+      ],
+      "ms_std": 0.0,
+      "n_images": 192,
+      "n_batches": 6,
+      "batch": 32,
+      "warmup_batches": 10,
+      "repeats": 3,
+      "precision": "FP32"
+    },
+    "fwd_fp16_b32": {
+      "ms_per_image": 1.62,
+      "fps": 617.64,
+      "ms_all": [
+        1.63,
+        1.62,
+        1.62
+      ],
+      "ms_std": 0.0,
+      "n_images": 192,
+      "n_batches": 6,
+      "batch": 32,
+      "warmup_batches": 10,
+      "repeats": 3,
+      "precision": "FP16"
+    },
+    "fp16_vs_fp32_b1_speedup_pct": -8.83,
+    "fp16_vs_fp32_b1_ratio": 0.919
+  },
+  "onnx_runtime_audit": {
+    "onnxruntime_installed": true,
+    "onnx_installed": false,
+    "onnxscript_installed": false,
+    "onnxslim_installed": false,
+    "tensorrt_installed": false,
+    "onnxruntime_version": "1.26.0",
+    "onnxruntime_providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "existing_onnx_files_in_Yolo11test": [],
+    "status": "not_run_missing_onnx_exporter_package",
+    "reason": "onnxruntime 1.26.0 is installed with CUDAExecutionProvider and CPUExecutionProvider, but Python package `onnx` (and `onnxscript`) is not installed in conda env `yolo11`, and no pre-exported `.onnx` file for Proposed exists on disk. `torch.onnx.export` (both dynamo and legacy TorchScript) fails with `OnnxExporterError: Module onnx is not installed!`. Per strict no-new-package-install constraint, no package was installed."
+  }
+}

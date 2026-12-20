@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.zip
+!docs/*.png
+runs/
+datasets/
+raw_data/

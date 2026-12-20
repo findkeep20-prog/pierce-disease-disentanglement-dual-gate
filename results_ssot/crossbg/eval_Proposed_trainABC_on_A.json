@@ -1,0 +1,29 @@
+{
+  "tag": "Proposed_trainABC",
+  "weights": "checkpoints/yolov8n_ca_eca_lsk_multiABC_seed0.pt",
+  "source": "crossbg",
+  "train_bg_hint": "AB",
+  "test_bg": "A",
+  "params": 3089399,
+  "sppf_eca": 0,
+  "sppf_eca_native": 1,
+  "P": 90.54,
+  "R": 95.47,
+  "mAP50": 97.63,
+  "mAP50-95": 97.51,
+  "per_class_AP50": {
+    "Fresh": 99.31,
+    "Stage-1": 97.73,
+    "Stage-2": 95.07,
+    "Stage-3": 98.4
+  },
+  "eval": {
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "split": "test",
+    "imgsz": 640,
+    "batch": 32
+  },
+  "elapsed_s": 13.5
+}

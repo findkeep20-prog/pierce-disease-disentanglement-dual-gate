@@ -1,0 +1,29 @@
+{
+  "tag": "Base_paperA",
+  "weights": "runs/detect/640Grape_0YOLO8_SGD_A/weights/best.pt",
+  "source": "paper",
+  "train_bg_hint": null,
+  "test_bg": "S",
+  "params": 3011628,
+  "sppf_eca": 0,
+  "sppf_eca_native": 0,
+  "P": 30.23,
+  "R": 62.22,
+  "mAP50": 36.74,
+  "mAP50-95": 19.15,
+  "per_class_AP50": {
+    "Fresh": 50.38,
+    "Stage-1": 32.78,
+    "Stage-2": 25.53,
+    "Stage-3": 38.27
+  },
+  "eval": {
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "split": "test",
+    "imgsz": 640,
+    "batch": 32
+  },
+  "elapsed_s": 21.1
+}

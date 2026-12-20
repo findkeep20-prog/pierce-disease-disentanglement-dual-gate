@@ -1,0 +1,58 @@
+{
+ "config": {
+  "n_per_split": 70,
+  "thr_src": 18,
+  "seed": 0,
+  "bg_image": "maddy-weiss-qqtOGC8RdAo-unsplash.jpg",
+  "interior_hole_frac": "叶片轮廓内空洞面积 / 叶片面积(真实误删)",
+  "residual_bg_frac": "叶片内部残留源背景面积 / 叶片面积(白斑)"
+ },
+ "n": 210,
+ "summary": {
+  "Fresh": {
+   "n": 61,
+   "hole_mean": 0.00025,
+   "hole_max": 0.00498,
+   "residual_mean": 0.003752,
+   "residual_max": 0.014089,
+   "n_with_holes": 5,
+   "n_with_residual": 49
+  },
+  "Stage-1": {
+   "n": 50,
+   "hole_mean": 0.000326,
+   "hole_max": 0.009223,
+   "residual_mean": 0.003754,
+   "residual_max": 0.034825,
+   "n_with_holes": 8,
+   "n_with_residual": 33
+  },
+  "Stage-2": {
+   "n": 46,
+   "hole_mean": 0.001194,
+   "hole_max": 0.020376,
+   "residual_mean": 0.008055,
+   "residual_max": 0.100107,
+   "n_with_holes": 8,
+   "n_with_residual": 42
+  },
+  "Stage-3": {
+   "n": 53,
+   "hole_mean": 0.000186,
+   "hole_max": 0.003262,
+   "residual_mean": 0.01071,
+   "residual_max": 0.138481,
+   "n_with_holes": 9,
+   "n_with_residual": 45
+  }
+ },
+ "overall": {
+  "hole_mean": 0.000459,
+  "hole_max": 0.020376,
+  "residual_mean": 0.006451,
+  "residual_max": 0.138481,
+  "n_with_holes": 30,
+  "n_with_residual": 169,
+  "verdict": "存在个别图像内部空洞, 建议人工复核"
+ }
+}

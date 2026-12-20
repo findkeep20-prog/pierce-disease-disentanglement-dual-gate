@@ -1,0 +1,157 @@
+{
+  "source": "Wikimedia Commons",
+  "categories": [
+    "Category:Vitis vinifera leaves",
+    "Category:Xylella fastidiosa"
+  ],
+  "n": 12,
+  "license_policy": "PD/CC0/CC BY/CC BY-SA；排除 NC/ND/不明",
+  "note": "真实拍摄的葡萄叶片照片；未提供皮尔斯病 4 级权威标注，仅用于定性观察",
+  "collected_at": "2026-10-21 13:01:16",
+  "items": [
+    {
+      "file": "raw_data/field_images/Backlit_common_grape_vine_Vitis_vinifera_leaves_intertwined_with_a_wire_fence_Ponte_de_Sor_Portugal_.jpg",
+      "title": "File:Backlit common grape vine (Vitis vinifera) leaves intertwined with a wire fence, Ponte de Sor, Portugal (approx. GPS location) julesvernex2.jpg",
+      "bytes": 23011038,
+      "sha256": "89fa6b1a8e1edfcaf6b27dd13f01619b45e4f575382ff5174f19bd9557c1d25d",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Jules Verne Times Two",
+      "page": "https://commons.wikimedia.org/wiki/File:Backlit_common_grape_vine_(Vitis_vinifera)_leaves_intertwined_with_a_wire_fence,_Ponte_de_Sor,_Portugal_(approx._GPS_location)_julesvernex2.jpg",
+      "width": 8314,
+      "height": 6314
+    },
+    {
+      "file": "raw_data/field_images/Beilstein_-_Maad_-_buntes_Weinlaub_im_Gegenlicht.jpg",
+      "title": "File:Beilstein - Maad - buntes Weinlaub im Gegenlicht.jpg",
+      "bytes": 222043,
+      "sha256": "412093b586e6310a19ee4533f8202ae7b76b769c141eac55ac2b95fd1c00be35",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Roman Eisele",
+      "page": "https://commons.wikimedia.org/wiki/File:Beilstein_-_Maad_-_buntes_Weinlaub_im_Gegenlicht.jpg",
+      "width": 6000,
+      "height": 4000
+    },
+    {
+      "file": "raw_data/field_images/DSC06582_Wine_Leaves_at_Sunset_Gumpoldskirchen_2023-10.jpg",
+      "title": "File:DSC06582 Wine Leaves at Sunset, Gumpoldskirchen, 2023-10.jpg",
+      "bytes": 10009230,
+      "sha256": "e8692ae1058ca4265957bf6f8cc94b8cd86b867f41e8809c777eaf8bad7435f3",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Aciarium",
+      "page": "https://commons.wikimedia.org/wiki/File:DSC06582_Wine_Leaves_at_Sunset,_Gumpoldskirchen,_2023-10.jpg",
+      "width": 5647,
+      "height": 4235
+    },
+    {
+      "file": "raw_data/field_images/Frostberegnung_2016_30_S_dtirol.JPG",
+      "title": "File:Frostberegnung 2016 (30) Südtirol.JPG",
+      "bytes": 229934,
+      "sha256": "d51f8ffcee039b2ada2a32bef1aa218bdb7b80640ed6475f76d3e14525c419d9",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Südtiroler Beratungsring für Obst- und Weinbau, 39057 St. Michael, Eppan/St. Michele, Appiano (BZ), Italien.  www.beratungsring.org",
+      "page": "https://commons.wikimedia.org/wiki/File:Frostberegnung_2016_(30)_S%C3%BCdtirol.JPG",
+      "width": 6000,
+      "height": 4000
+    },
+    {
+      "file": "raw_data/field_images/New_grape_vine_Vitis_vinifera_leaves_Ponte_de_Sor_Portugal_approx._GPS_location_julesvernex2.jpg",
+      "title": "File:New grape vine (Vitis vinifera) leaves, Ponte de Sor, Portugal (approx. GPS location) julesvernex2.jpg",
+      "bytes": 6328821,
+      "sha256": "bc3ef94603c6b17a51e0ea6aa256c7d9ff8e3897b78872a33a983973f28921ae",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Jules Verne Times Two",
+      "page": "https://commons.wikimedia.org/wiki/File:New_grape_vine_(Vitis_vinifera)_leaves,_Ponte_de_Sor,_Portugal_(approx._GPS_location)_julesvernex2.jpg",
+      "width": 5290,
+      "height": 4104
+    },
+    {
+      "file": "raw_data/field_images/Vine_leaf_in_the_afternoon_sun.jpg",
+      "title": "File:Vine leaf in the afternoon sun.jpg",
+      "bytes": 17820052,
+      "sha256": "758b3305d1f14311fd69f872f8334e8146b6c644125771787250f3993caa6239",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "August Geyler",
+      "page": "https://commons.wikimedia.org/wiki/File:Vine_leaf_in_the_afternoon_sun.jpg",
+      "width": 5739,
+      "height": 3880
+    },
+    {
+      "file": "raw_data/field_images/Vitis_vinifera_Wildbacher_Herbstbl_tter_01.jpg",
+      "title": "File:Vitis vinifera Wildbacher Herbstblätter 01.jpg",
+      "bytes": 422907,
+      "sha256": "e2558f30b994106a8bc696af7aba7576d2e2762467285b083c4e80da7e2b5700",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Uoaei1",
+      "page": "https://commons.wikimedia.org/wiki/File:Vitis_vinifera_Wildbacher_Herbstbl%C3%A4tter_01.jpg",
+      "width": 5262,
+      "height": 3508
+    },
+    {
+      "file": "raw_data/field_images/Vitis_vinifera_Wildbacher_Herbstbl_tter_und_Trauben_01.jpg",
+      "title": "File:Vitis vinifera Wildbacher Herbstblätter und Trauben 01.jpg",
+      "bytes": 8772854,
+      "sha256": "3a025cf0f8b6cb4d9967ce7b945119211aa41e11de4fa55ed9d6e9a372390bd5",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Uoaei1",
+      "page": "https://commons.wikimedia.org/wiki/File:Vitis_vinifera_Wildbacher_Herbstbl%C3%A4tter_und_Trauben_01.jpg",
+      "width": 6000,
+      "height": 4000
+    },
+    {
+      "file": "raw_data/field_images/Weinblatt-P7089806PS.jpg",
+      "title": "File:Weinblatt-P7089806PS.jpg",
+      "bytes": 29419842,
+      "sha256": "821011cda91cbb95d76e7f770afdcd76b72aee137817a0544c7b89cb5da81742",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "ermell",
+      "page": "https://commons.wikimedia.org/wiki/File:Weinblatt-P7089806PS.jpg",
+      "width": 9105,
+      "height": 6800
+    },
+    {
+      "file": "raw_data/field_images/Wilder_Wein_Am_H_uslesacker_Neuendettelsau_20250626_143917.jpg",
+      "title": "File:Wilder Wein (Am Häuslesacker, Neuendettelsau) 20250626 143917.jpg",
+      "bytes": 11978025,
+      "sha256": "2e02c53b8d2b86736828339eb69c591473b2f43ef36803798456e67fd5d63275",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Alexander Rahm",
+      "page": "https://commons.wikimedia.org/wiki/File:Wilder_Wein_(Am_H%C3%A4uslesacker,_Neuendettelsau)_20250626_143917.jpg",
+      "width": 6120,
+      "height": 8160
+    },
+    {
+      "file": "raw_data/field_images/Wine-leafes-autumn.jpg",
+      "title": "File:Wine-leafes-autumn.jpg",
+      "bytes": 2622520,
+      "sha256": "77c3573db4daaab7da28e7eeac14e9ecf421f2d58dc0031d193d7f8cea35f76f",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Kmtextor",
+      "page": "https://commons.wikimedia.org/wiki/File:Wine-leafes-autumn.jpg",
+      "width": 5472,
+      "height": 3648
+    },
+    {
+      "file": "raw_data/field_images/Yellow_common_grape_vine_leaf_Vitis_vinifera_Ponte_de_Sor_Portugal_approx._GPS_location_julesvernex2.jpg",
+      "title": "File:Yellow common grape vine leaf (Vitis vinifera), Ponte de Sor, Portugal (approx. GPS location) julesvernex2.jpg",
+      "bytes": 5898686,
+      "sha256": "9687d70aacbd8b0c4009f6e835f890af394b747a3c81bcfdba06bbdd2f988d29",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Jules Verne Times Two",
+      "page": "https://commons.wikimedia.org/wiki/File:Yellow_common_grape_vine_leaf_(Vitis_vinifera),_Ponte_de_Sor,_Portugal_(approx._GPS_location)_julesvernex2.jpg",
+      "width": 5196,
+      "height": 4032
+    }
+  ]
+}

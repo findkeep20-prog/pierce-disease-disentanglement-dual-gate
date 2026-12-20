@@ -1,0 +1,5804 @@
+{
+  "experiment": "P1-10b_full_testA_N800_gradcam_layercam_audit",
+  "protocol": {
+    "dataset": "Test A (N=800)",
+    "imgsz": 640,
+    "target_scalar": "Sum of pre-sigmoid class logits over positive-confidence anchors (p>=0.25) for predicted class (100% aligned with run_p0_3_lsk_p4_cam_audit.py)",
+    "aggregation_dual": "Both per_image_mean (mean ± SD across N=800) and raw_pixel_sum (pooled numerator/denominator across N=800)",
+    "baseline_checkpoint_audit": {
+      "requested_seed0_path": "runs/detect/640Grape_0YOLO8_SGD_A/weights/best.pt",
+      "requested_seed0_bytes": 0,
+      "status": "corrupted_0_bytes_2026_11_08",
+      "substitute_used": "runs/detect/640Grape_0YOLOv8n_base_seed90/weights/best.pt",
+      "note": "640Grape_0YOLO8_SGD_A/weights/best.pt is 0 bytes on disk (2026-11-08 file truncation). Used intact Single-A trained YOLOv8n baseline seed90 (Test A mAP@0.5 = 92.88%), and additionally ran Proposed seed90 for an exact same-seed (seed90 vs seed90) paired comparison."
+    },
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "total_elapsed_sec": 334.1
+  },
+  "models": {
+    "Proposed_seed0": {
+      "checkpoint": "checkpoints/yolov8n_ca_eca_lsk_singleA_seed0.pt",
+      "layers": {
+        "B15_P3": {
+          "index": 15,
+          "module": "C2fCA"
+        },
+        "B18_P4_preLSK": {
+          "index": 18,
+          "module": "C2fCA"
+        },
+        "B19_P4_LSK": {
+          "index": 19,
+          "module": "LSK"
+        }
+      },
+      "n_images": 800,
+      "n_fallback_no_conf025_box": 0,
+      "n_pos_anchors_ge_025_mean": 9.78,
+      "n_pos_anchors_ge_025_median": 10.0,
+      "top_anchor_scale_dist": {
+        "P3 (80x80)": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "P4 (40x40)": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "P5 (20x20)": {
+          "count": 800,
+          "pct": 100.0
+        }
+      },
+      "top_anchor_scale_by_class": {
+        "Fresh": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 186
+        },
+        "Stage-1": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 211
+        },
+        "Stage-2": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 194
+        },
+        "Stage-3": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 209
+        }
+      },
+      "metrics_all_800": {
+        "gradcam_B15_P3": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 2.9381,
+              "sd": 5.2168,
+              "median": 1.0508
+            },
+            "active_area_ge_050_pct": {
+              "mean": 0.4511,
+              "sd": 0.9451,
+              "median": 0.1823
+            },
+            "in_box_energy_pct": {
+              "mean": 77.723,
+              "sd": 14.4024,
+              "median": 79.6865
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 77.723,
+              "sd": 14.4024,
+              "median": 79.6865
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 81.0134,
+              "sd": 23.3011,
+              "median": 91.5187
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 81.0134,
+              "sd": 23.3011,
+              "median": 91.5187
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 79.5733,
+              "sd": 30.6751,
+              "median": 97.1576
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 79.5733,
+              "sd": 30.6751,
+              "median": 97.1576
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 25384795,
+            "hot_pixels_ge_050": 3897160,
+            "in_box_hot_pixels_ge_030": 23706938,
+            "in_box_hot_pixels_ge_050": 3589871,
+            "active_area_ge_030_pct": 2.9381,
+            "active_area_ge_050_pct": 0.4511,
+            "in_box_energy_pct": 84.2061,
+            "in_box_hot_ge_030_pct": 93.3903,
+            "in_box_hot_ge_050_pct": 92.1151
+          }
+        },
+        "gradcam_B18_P4_preLSK": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 12.5376,
+              "sd": 10.4043,
+              "median": 9.2595
+            },
+            "active_area_ge_050_pct": {
+              "mean": 2.1201,
+              "sd": 2.6294,
+              "median": 1.2619
+            },
+            "in_box_energy_pct": {
+              "mean": 81.4448,
+              "sd": 15.5577,
+              "median": 83.4649
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 81.4448,
+              "sd": 15.5577,
+              "median": 83.4649
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 88.7561,
+              "sd": 17.4495,
+              "median": 96.9685
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 88.7561,
+              "sd": 17.4495,
+              "median": 96.9685
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 93.6885,
+              "sd": 14.7037,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 93.6885,
+              "sd": 14.7037,
+              "median": 100.0
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 108324460,
+            "hot_pixels_ge_050": 18317306,
+            "in_box_hot_pixels_ge_030": 92878570,
+            "in_box_hot_pixels_ge_050": 16915540,
+            "active_area_ge_030_pct": 12.5376,
+            "active_area_ge_050_pct": 2.1201,
+            "in_box_energy_pct": 80.4827,
+            "in_box_hot_ge_030_pct": 85.7411,
+            "in_box_hot_ge_050_pct": 92.3473
+          }
+        },
+        "gradcam_B19_P4_LSK": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 23.6558,
+              "sd": 13.7378,
+              "median": 20.5312
+            },
+            "active_area_ge_050_pct": {
+              "mean": 9.7916,
+              "sd": 6.7422,
+              "median": 7.7395
+            },
+            "in_box_energy_pct": {
+              "mean": 89.2234,
+              "sd": 9.6841,
+              "median": 91.515
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 89.2234,
+              "sd": 9.6841,
+              "median": 91.515
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 93.1315,
+              "sd": 10.2531,
+              "median": 98.5494
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 93.1315,
+              "sd": 10.2531,
+              "median": 98.5494
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 97.2196,
+              "sd": 7.7235,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 97.2196,
+              "sd": 7.7235,
+              "median": 100.0
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 204386284,
+            "hot_pixels_ge_050": 84599448,
+            "in_box_hot_pixels_ge_030": 185503268,
+            "in_box_hot_pixels_ge_050": 81669369,
+            "active_area_ge_030_pct": 23.6558,
+            "active_area_ge_050_pct": 9.7916,
+            "in_box_energy_pct": 86.5806,
+            "in_box_hot_ge_030_pct": 90.7611,
+            "in_box_hot_ge_050_pct": 96.5365
+          }
+        },
+        "layercam_B15_P3": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 0.6145,
+              "sd": 0.7273,
+              "median": 0.3705
+            },
+            "active_area_ge_050_pct": {
+              "mean": 0.1353,
+              "sd": 0.1286,
+              "median": 0.0944
+            },
+            "in_box_energy_pct": {
+              "mean": 86.0772,
+              "sd": 6.2704,
+              "median": 85.8591
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 86.0772,
+              "sd": 6.2704,
+              "median": 85.8591
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 97.4231,
+              "sd": 6.798,
+              "median": 99.9371
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 97.4231,
+              "sd": 6.798,
+              "median": 99.9371
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 98.3382,
+              "sd": 8.6379,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 98.3382,
+              "sd": 8.6379,
+              "median": 100.0
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 5309132,
+            "hot_pixels_ge_050": 1168903,
+            "in_box_hot_pixels_ge_030": 5191548,
+            "in_box_hot_pixels_ge_050": 1152015,
+            "active_area_ge_030_pct": 0.6145,
+            "active_area_ge_050_pct": 0.1353,
+            "in_box_energy_pct": 87.0399,
+            "in_box_hot_ge_030_pct": 97.7853,
+            "in_box_hot_ge_050_pct": 98.5552
+          }
+        },
+        "layercam_B18_P4_preLSK": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 4.3068,
+              "sd": 3.7625,
+              "median": 2.899
+            },
+            "active_area_ge_050_pct": {
+              "mean": 1.0725,
+              "sd": 0.9732,
+              "median": 0.7976
+            },
+            "in_box_energy_pct": {
+              "mean": 86.8387,
+              "sd": 7.6167,
+              "median": 87.9915
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 86.8387,
+              "sd": 7.6167,
+              "median": 87.9915
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 99.4609,
+              "sd": 2.1041,
+              "median": 100.0
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 99.4609,
+              "sd": 2.1041,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 99.9061,
+              "sd": 1.3738,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 99.9061,
+              "sd": 1.3738,
+              "median": 100.0
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 37210762,
+            "hot_pixels_ge_050": 9265974,
+            "in_box_hot_pixels_ge_030": 36989186,
+            "in_box_hot_pixels_ge_050": 9254077,
+            "active_area_ge_030_pct": 4.3068,
+            "active_area_ge_050_pct": 1.0725,
+            "in_box_energy_pct": 87.0089,
+            "in_box_hot_ge_030_pct": 99.4045,
+            "in_box_hot_ge_050_pct": 99.8716
+          }
+        },
+        "layercam_B19_P4_LSK": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 4.4695,
+              "sd": 1.0319,
+              "median": 4.4282
+            },
+            "active_area_ge_050_pct": {
+              "mean": 1.2976,
+              "sd": 0.385,
+              "median": 1.288
+            },
+            "in_box_energy_pct": {
+              "mean": 96.7571,
+              "sd": 0.9124,
+              "median": 96.7451
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 96.7571,
+              "sd": 0.9124,
+              "median": 96.7451
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 100.0,
+              "sd": 0.0,
+              "median": 100.0
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 100.0,
+              "sd": 0.0,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 100.0,
+              "sd": 0.0,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 100.0,
+              "sd": 0.0,
+              "median": 100.0
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 38616320,
+            "hot_pixels_ge_050": 11211608,
+            "in_box_hot_pixels_ge_030": 38616320,
+            "in_box_hot_pixels_ge_050": 11211608,
+            "active_area_ge_030_pct": 4.4695,
+            "active_area_ge_050_pct": 1.2976,
+            "in_box_energy_pct": 96.7397,
+            "in_box_hot_ge_030_pct": 100.0,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        }
+      },
+      "layer_ratios_all_800": {
+        "B19_over_B15": {
+          "gradcam": {
+            "per_image_mean_area30_x": 8.05,
+            "per_image_mean_area50_x": 21.71,
+            "raw_pixel_sum_area30_x": 8.05,
+            "raw_pixel_sum_area50_x": 21.71,
+            "per_image_mean_in_box_energy_delta_pp": 11.5,
+            "raw_pixel_sum_in_box_energy_delta_pp": 2.37
+          },
+          "layercam": {
+            "per_image_mean_area30_x": 7.27,
+            "per_image_mean_area50_x": 9.59,
+            "raw_pixel_sum_area30_x": 7.27,
+            "raw_pixel_sum_area50_x": 9.59,
+            "per_image_mean_in_box_energy_delta_pp": 10.68,
+            "raw_pixel_sum_in_box_energy_delta_pp": 9.7
+          }
+        },
+        "B19_over_B18": {
+          "gradcam": {
+            "per_image_mean_area30_x": 1.89,
+            "per_image_mean_area50_x": 4.62,
+            "raw_pixel_sum_area30_x": 1.89,
+            "raw_pixel_sum_area50_x": 4.62,
+            "per_image_mean_in_box_energy_delta_pp": 7.78,
+            "raw_pixel_sum_in_box_energy_delta_pp": 6.1
+          },
+          "layercam": {
+            "per_image_mean_area30_x": 1.04,
+            "per_image_mean_area50_x": 1.21,
+            "raw_pixel_sum_area30_x": 1.04,
+            "raw_pixel_sum_area50_x": 1.21,
+            "per_image_mean_in_box_energy_delta_pp": 9.92,
+            "raw_pixel_sum_in_box_energy_delta_pp": 9.73
+          }
+        },
+        "B18_over_B15": {
+          "gradcam": {
+            "per_image_mean_area30_x": 4.27,
+            "per_image_mean_area50_x": 4.7,
+            "raw_pixel_sum_area30_x": 4.27,
+            "raw_pixel_sum_area50_x": 4.7,
+            "per_image_mean_in_box_energy_delta_pp": 3.72,
+            "raw_pixel_sum_in_box_energy_delta_pp": -3.72
+          },
+          "layercam": {
+            "per_image_mean_area30_x": 7.01,
+            "per_image_mean_area50_x": 7.93,
+            "raw_pixel_sum_area30_x": 7.01,
+            "raw_pixel_sum_area50_x": 7.93,
+            "per_image_mean_in_box_energy_delta_pp": 0.76,
+            "raw_pixel_sum_in_box_energy_delta_pp": -0.03
+          }
+        }
+      },
+      "metrics_by_class": {
+        "Fresh": {
+          "gradcam_B15_P3": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 1.6442,
+                "sd": 1.9032,
+                "median": 1.0343
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.2436,
+                "sd": 0.2622,
+                "median": 0.1656
+              },
+              "in_box_energy_pct": {
+                "mean": 80.7138,
+                "sd": 13.3824,
+                "median": 84.53
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 80.7138,
+                "sd": 13.3824,
+                "median": 84.53
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 76.1418,
+                "sd": 21.0802,
+                "median": 81.5327
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 76.1418,
+                "sd": 21.0802,
+                "median": 81.5327
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 70.8396,
+                "sd": 27.5816,
+                "median": 79.6337
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 70.8396,
+                "sd": 27.5816,
+                "median": 79.6337
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 3302892,
+              "hot_pixels_ge_050": 489252,
+              "in_box_hot_pixels_ge_030": 2856602,
+              "in_box_hot_pixels_ge_050": 395035,
+              "active_area_ge_030_pct": 1.6442,
+              "active_area_ge_050_pct": 0.2436,
+              "in_box_energy_pct": 85.8129,
+              "in_box_hot_ge_030_pct": 86.4879,
+              "in_box_hot_ge_050_pct": 80.7426
+            }
+          },
+          "gradcam_B18_P4_preLSK": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 15.8966,
+                "sd": 10.5912,
+                "median": 13.5444
+              },
+              "active_area_ge_050_pct": {
+                "mean": 2.7043,
+                "sd": 2.5868,
+                "median": 1.8933
+              },
+              "in_box_energy_pct": {
+                "mean": 89.9543,
+                "sd": 8.9378,
+                "median": 93.2742
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 89.9543,
+                "sd": 8.9378,
+                "median": 93.2742
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 96.8633,
+                "sd": 7.4265,
+                "median": 99.8024
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 96.8633,
+                "sd": 7.4265,
+                "median": 99.8024
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 97.6082,
+                "sd": 11.1313,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 97.6082,
+                "sd": 11.1313,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 31933026,
+              "hot_pixels_ge_050": 5432315,
+              "in_box_hot_pixels_ge_030": 31411204,
+              "in_box_hot_pixels_ge_050": 5400075,
+              "active_area_ge_030_pct": 15.8966,
+              "active_area_ge_050_pct": 2.7043,
+              "in_box_energy_pct": 91.5683,
+              "in_box_hot_ge_030_pct": 98.3659,
+              "in_box_hot_ge_050_pct": 99.4065
+            }
+          },
+          "gradcam_B19_P4_LSK": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 17.5413,
+                "sd": 12.1717,
+                "median": 13.9749
+              },
+              "active_area_ge_050_pct": {
+                "mean": 6.6849,
+                "sd": 4.6902,
+                "median": 5.2306
+              },
+              "in_box_energy_pct": {
+                "mean": 92.0641,
+                "sd": 8.9582,
+                "median": 96.1071
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 92.0641,
+                "sd": 8.9582,
+                "median": 96.1071
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 95.5594,
+                "sd": 8.9966,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 95.5594,
+                "sd": 8.9966,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 98.5406,
+                "sd": 4.8882,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 98.5406,
+                "sd": 4.8882,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 35236946,
+              "hot_pixels_ge_050": 13428726,
+              "in_box_hot_pixels_ge_030": 32035294,
+              "in_box_hot_pixels_ge_050": 13041710,
+              "active_area_ge_030_pct": 17.5413,
+              "active_area_ge_050_pct": 6.6849,
+              "in_box_energy_pct": 87.5691,
+              "in_box_hot_ge_030_pct": 90.9139,
+              "in_box_hot_ge_050_pct": 97.118
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 0.3889,
+                "sd": 0.3264,
+                "median": 0.3013
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.1093,
+                "sd": 0.0836,
+                "median": 0.0849
+              },
+              "in_box_energy_pct": {
+                "mean": 81.9302,
+                "sd": 5.4669,
+                "median": 80.8677
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 81.9302,
+                "sd": 5.4669,
+                "median": 80.8677
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 96.8435,
+                "sd": 7.559,
+                "median": 99.2631
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 96.8435,
+                "sd": 7.559,
+                "median": 99.2631
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 98.0044,
+                "sd": 11.004,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 98.0044,
+                "sd": 11.004,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 781188,
+              "hot_pixels_ge_050": 219471,
+              "in_box_hot_pixels_ge_030": 757485,
+              "in_box_hot_pixels_ge_050": 216359,
+              "active_area_ge_030_pct": 0.3889,
+              "active_area_ge_050_pct": 0.1093,
+              "in_box_energy_pct": 82.7654,
+              "in_box_hot_ge_030_pct": 96.9658,
+              "in_box_hot_ge_050_pct": 98.582
+            }
+          },
+          "layercam_B18_P4_preLSK": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 2.8792,
+                "sd": 1.5402,
+                "median": 2.6568
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.882,
+                "sd": 0.4411,
+                "median": 0.8577
+              },
+              "in_box_energy_pct": {
+                "mean": 81.4267,
+                "sd": 5.6827,
+                "median": 80.1555
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 81.4267,
+                "sd": 5.6827,
+                "median": 80.1555
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 99.0517,
+                "sd": 2.6875,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 99.0517,
+                "sd": 2.6875,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 99.821,
+                "sd": 2.3494,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 99.821,
+                "sd": 2.3494,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 5783764,
+              "hot_pixels_ge_050": 1771715,
+              "in_box_hot_pixels_ge_030": 5708382,
+              "in_box_hot_pixels_ge_050": 1769362,
+              "active_area_ge_030_pct": 2.8792,
+              "active_area_ge_050_pct": 0.882,
+              "in_box_energy_pct": 81.6167,
+              "in_box_hot_ge_030_pct": 98.6967,
+              "in_box_hot_ge_050_pct": 99.8672
+            }
+          },
+          "layercam_B19_P4_LSK": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 4.7741,
+                "sd": 0.8911,
+                "median": 4.8227
+              },
+              "active_area_ge_050_pct": {
+                "mean": 1.377,
+                "sd": 0.3689,
+                "median": 1.37
+              },
+              "in_box_energy_pct": {
+                "mean": 96.3093,
+                "sd": 0.8382,
+                "median": 96.437
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 96.3093,
+                "sd": 0.8382,
+                "median": 96.437
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 9590268,
+              "hot_pixels_ge_050": 2766040,
+              "in_box_hot_pixels_ge_030": 9590268,
+              "in_box_hot_pixels_ge_050": 2766040,
+              "active_area_ge_030_pct": 4.7741,
+              "active_area_ge_050_pct": 1.377,
+              "in_box_energy_pct": 96.315,
+              "in_box_hot_ge_030_pct": 100.0,
+              "in_box_hot_ge_050_pct": 100.0
+            }
+          }
+        },
+        "Stage-1": {
+          "gradcam_B15_P3": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 6.4792,
+                "sd": 7.5082,
+                "median": 3.9341
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.974,
+                "sd": 1.5272,
+                "median": 0.4946
+              },
+              "in_box_energy_pct": {
+                "mean": 84.3324,
+                "sd": 10.7816,
+                "median": 89.34
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 84.3324,
+                "sd": 10.7816,
+                "median": 89.34
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 91.211,
+                "sd": 14.7524,
+                "median": 96.1421
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 91.211,
+                "sd": 14.7524,
+                "median": 96.1421
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 92.3295,
+                "sd": 20.8301,
+                "median": 99.2781
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 92.3295,
+                "sd": 20.8301,
+                "median": 99.2781
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 14764743,
+              "hot_pixels_ge_050": 2219467,
+              "in_box_hot_pixels_ge_030": 14273577,
+              "in_box_hot_pixels_ge_050": 2169858,
+              "active_area_ge_030_pct": 6.4792,
+              "active_area_ge_050_pct": 0.974,
+              "in_box_energy_pct": 88.0359,
+              "in_box_hot_ge_030_pct": 96.6734,
+              "in_box_hot_ge_050_pct": 97.7648
+            }
+          },
+          "gradcam_B18_P4_preLSK": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 14.1477,
+                "sd": 10.9058,
+                "median": 11.072
+              },
+              "active_area_ge_050_pct": {
+                "mean": 2.411,
+                "sd": 3.4324,
+                "median": 1.4231
+              },
+              "in_box_energy_pct": {
+                "mean": 72.0675,
+                "sd": 7.2541,
+                "median": 72.0479
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 72.0675,
+                "sd": 7.2541,
+                "median": 72.0479
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 85.0825,
+                "sd": 15.4976,
+                "median": 91.1562
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 85.0825,
+                "sd": 15.4976,
+                "median": 91.1562
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 92.6329,
+                "sd": 15.5181,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 92.6329,
+                "sd": 15.5181,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 32239769,
+              "hot_pixels_ge_050": 5494286,
+              "in_box_hot_pixels_ge_030": 25274686,
+              "in_box_hot_pixels_ge_050": 4927296,
+              "active_area_ge_030_pct": 14.1477,
+              "active_area_ge_050_pct": 2.411,
+              "in_box_energy_pct": 71.2255,
+              "in_box_hot_ge_030_pct": 78.396,
+              "in_box_hot_ge_050_pct": 89.6804
+            }
+          },
+          "gradcam_B19_P4_LSK": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 36.3327,
+                "sd": 11.4356,
+                "median": 38.0139
+              },
+              "active_area_ge_050_pct": {
+                "mean": 16.2612,
+                "sd": 6.9705,
+                "median": 16.6493
+              },
+              "in_box_energy_pct": {
+                "mean": 86.3644,
+                "sd": 7.9381,
+                "median": 87.9131
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 86.3644,
+                "sd": 7.9381,
+                "median": 87.9131
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 91.6236,
+                "sd": 9.4003,
+                "median": 94.8858
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 91.6236,
+                "sd": 9.4003,
+                "median": 94.8858
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 96.7148,
+                "sd": 9.1605,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 96.7148,
+                "sd": 9.1605,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 82794944,
+              "hot_pixels_ge_050": 37055987,
+              "in_box_hot_pixels_ge_030": 75688039,
+              "in_box_hot_pixels_ge_050": 36084613,
+              "active_area_ge_030_pct": 36.3327,
+              "active_area_ge_050_pct": 16.2612,
+              "in_box_energy_pct": 85.9395,
+              "in_box_hot_ge_030_pct": 91.4163,
+              "in_box_hot_ge_050_pct": 97.3786
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 0.7143,
+                "sd": 0.7451,
+                "median": 0.4806
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.144,
+                "sd": 0.1324,
+                "median": 0.0987
+              },
+              "in_box_energy_pct": {
+                "mean": 86.8047,
+                "sd": 4.3009,
+                "median": 86.5919
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 86.8047,
+                "sd": 4.3009,
+                "median": 86.5919
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 97.5959,
+                "sd": 7.186,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 97.5959,
+                "sd": 7.186,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 98.0944,
+                "sd": 9.5765,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 98.0944,
+                "sd": 9.5765,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 1627843,
+              "hot_pixels_ge_050": 328128,
+              "in_box_hot_pixels_ge_030": 1585183,
+              "in_box_hot_pixels_ge_050": 322383,
+              "active_area_ge_030_pct": 0.7143,
+              "active_area_ge_050_pct": 0.144,
+              "in_box_energy_pct": 86.1681,
+              "in_box_hot_ge_030_pct": 97.3794,
+              "in_box_hot_ge_050_pct": 98.2492
+            }
+          },
+          "layercam_B18_P4_preLSK": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 7.0912,
+                "sd": 4.8576,
+                "median": 6.5227
+              },
+              "active_area_ge_050_pct": {
+                "mean": 1.5647,
+                "sd": 1.4087,
+                "median": 1.0178
+              },
+              "in_box_energy_pct": {
+                "mean": 91.1085,
+                "sd": 3.7066,
+                "median": 90.5739
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 91.1085,
+                "sd": 3.7066,
+                "median": 90.5739
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 99.7251,
+                "sd": 1.8947,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 99.7251,
+                "sd": 1.8947,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 99.8725,
+                "sd": 1.3687,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 99.8725,
+                "sd": 1.3687,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 16159332,
+              "hot_pixels_ge_050": 3565723,
+              "in_box_hot_pixels_ge_030": 16089922,
+              "in_box_hot_pixels_ge_050": 3558048,
+              "active_area_ge_030_pct": 7.0912,
+              "active_area_ge_050_pct": 1.5647,
+              "in_box_energy_pct": 90.2376,
+              "in_box_hot_ge_030_pct": 99.5705,
+              "in_box_hot_ge_050_pct": 99.7848
+            }
+          },
+          "layercam_B19_P4_LSK": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 4.3661,
+                "sd": 0.6621,
+                "median": 4.4281
+              },
+              "active_area_ge_050_pct": {
+                "mean": 1.3661,
+                "sd": 0.3291,
+                "median": 1.3474
+              },
+              "in_box_energy_pct": {
+                "mean": 96.7437,
+                "sd": 0.973,
+                "median": 96.7201
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 96.7437,
+                "sd": 0.973,
+                "median": 96.7201
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 9949417,
+              "hot_pixels_ge_050": 3113070,
+              "in_box_hot_pixels_ge_030": 9949417,
+              "in_box_hot_pixels_ge_050": 3113070,
+              "active_area_ge_030_pct": 4.3661,
+              "active_area_ge_050_pct": 1.3661,
+              "in_box_energy_pct": 96.7164,
+              "in_box_hot_ge_030_pct": 100.0,
+              "in_box_hot_ge_050_pct": 100.0
+            }
+          }
+        },
+        "Stage-2": {
+          "gradcam_B15_P3": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 2.5455,
+                "sd": 5.2209,
+                "median": 0.7201
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.3861,
+                "sd": 0.8023,
+                "median": 0.1567
+              },
+              "in_box_energy_pct": {
+                "mean": 69.4146,
+                "sd": 16.36,
+                "median": 72.888
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 69.4146,
+                "sd": 16.36,
+                "median": 72.888
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 71.6696,
+                "sd": 30.6211,
+                "median": 86.682
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 71.6696,
+                "sd": 30.6211,
+                "median": 86.682
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 66.7784,
+                "sd": 39.2671,
+                "median": 97.0312
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 66.7784,
+                "sd": 39.2671,
+                "median": 97.0312
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 5333358,
+              "hot_pixels_ge_050": 808979,
+              "in_box_hot_pixels_ge_030": 4895498,
+              "in_box_hot_pixels_ge_050": 697441,
+              "active_area_ge_030_pct": 2.5455,
+              "active_area_ge_050_pct": 0.3861,
+              "in_box_energy_pct": 79.5953,
+              "in_box_hot_ge_030_pct": 91.7902,
+              "in_box_hot_ge_050_pct": 86.2125
+            }
+          },
+          "gradcam_B18_P4_preLSK": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 9.1959,
+                "sd": 8.7734,
+                "median": 5.371
+              },
+              "active_area_ge_050_pct": {
+                "mean": 1.4378,
+                "sd": 1.8845,
+                "median": 0.9156
+              },
+              "in_box_energy_pct": {
+                "mean": 72.7247,
+                "sd": 14.6673,
+                "median": 72.7496
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 72.7247,
+                "sd": 14.6673,
+                "median": 72.7496
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 79.0229,
+                "sd": 20.9223,
+                "median": 88.4664
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 79.0229,
+                "sd": 20.9223,
+                "median": 88.4664
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 88.219,
+                "sd": 16.0214,
+                "median": 93.1971
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 88.219,
+                "sd": 16.0214,
+                "median": 93.1971
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 19267171,
+              "hot_pixels_ge_050": 3012421,
+              "in_box_hot_pixels_ge_030": 13007027,
+              "in_box_hot_pixels_ge_050": 2453703,
+              "active_area_ge_030_pct": 9.1959,
+              "active_area_ge_050_pct": 1.4378,
+              "in_box_energy_pct": 68.0345,
+              "in_box_hot_ge_030_pct": 67.5088,
+              "in_box_hot_ge_050_pct": 81.4529
+            }
+          },
+          "gradcam_B19_P4_LSK": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 24.6061,
+                "sd": 11.5097,
+                "median": 24.0854
+              },
+              "active_area_ge_050_pct": {
+                "mean": 9.0281,
+                "sd": 5.7297,
+                "median": 7.7592
+              },
+              "in_box_energy_pct": {
+                "mean": 85.0828,
+                "sd": 9.5465,
+                "median": 86.6661
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 85.0828,
+                "sd": 9.5465,
+                "median": 86.6661
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 89.6334,
+                "sd": 11.804,
+                "median": 92.6313
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 89.6334,
+                "sd": 11.804,
+                "median": 92.6313
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 95.3753,
+                "sd": 9.5792,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 95.3753,
+                "sd": 9.5792,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 51554647,
+              "hot_pixels_ge_050": 18915595,
+              "in_box_hot_pixels_ge_030": 45332228,
+              "in_box_hot_pixels_ge_050": 17714659,
+              "active_area_ge_030_pct": 24.6061,
+              "active_area_ge_050_pct": 9.0281,
+              "in_box_energy_pct": 83.8245,
+              "in_box_hot_ge_030_pct": 87.9304,
+              "in_box_hot_ge_050_pct": 93.6511
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 0.5941,
+                "sd": 0.5613,
+                "median": 0.4044
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.1288,
+                "sd": 0.1089,
+                "median": 0.0968
+              },
+              "in_box_energy_pct": {
+                "mean": 89.475,
+                "sd": 5.2941,
+                "median": 89.4955
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 89.475,
+                "sd": 5.2941,
+                "median": 89.4955
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 98.7771,
+                "sd": 2.6642,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 98.7771,
+                "sd": 2.6642,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 99.4808,
+                "sd": 2.4317,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 99.4808,
+                "sd": 2.4317,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 1244764,
+              "hot_pixels_ge_050": 269946,
+              "in_box_hot_pixels_ge_030": 1223109,
+              "in_box_hot_pixels_ge_050": 266949,
+              "active_area_ge_030_pct": 0.5941,
+              "active_area_ge_050_pct": 0.1288,
+              "in_box_energy_pct": 89.252,
+              "in_box_hot_ge_030_pct": 98.2603,
+              "in_box_hot_ge_050_pct": 98.8898
+            }
+          },
+          "layercam_B18_P4_preLSK": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 3.4525,
+                "sd": 3.3308,
+                "median": 2.2834
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.7738,
+                "sd": 0.7298,
+                "median": 0.6009
+              },
+              "in_box_energy_pct": {
+                "mean": 90.0931,
+                "sd": 5.7111,
+                "median": 89.4615
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 90.0931,
+                "sd": 5.7111,
+                "median": 89.4615
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 99.63,
+                "sd": 1.5428,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 99.63,
+                "sd": 1.5428,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 99.9879,
+                "sd": 0.1679,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 99.9879,
+                "sd": 0.1679,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 7233626,
+              "hot_pixels_ge_050": 1621198,
+              "in_box_hot_pixels_ge_030": 7200056,
+              "in_box_hot_pixels_ge_050": 1620585,
+              "active_area_ge_030_pct": 3.4525,
+              "active_area_ge_050_pct": 0.7738,
+              "in_box_energy_pct": 88.843,
+              "in_box_hot_ge_030_pct": 99.5359,
+              "in_box_hot_ge_050_pct": 99.9622
+            }
+          },
+          "layercam_B19_P4_LSK": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 3.9233,
+                "sd": 0.9938,
+                "median": 4.0023
+              },
+              "active_area_ge_050_pct": {
+                "mean": 1.1121,
+                "sd": 0.3907,
+                "median": 1.0899
+              },
+              "in_box_energy_pct": {
+                "mean": 96.9804,
+                "sd": 0.8573,
+                "median": 97.1847
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 96.9804,
+                "sd": 0.8573,
+                "median": 97.1847
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 8220029,
+              "hot_pixels_ge_050": 2330000,
+              "in_box_hot_pixels_ge_030": 8220029,
+              "in_box_hot_pixels_ge_050": 2330000,
+              "active_area_ge_030_pct": 3.9233,
+              "active_area_ge_050_pct": 1.1121,
+              "in_box_energy_pct": 96.9693,
+              "in_box_hot_ge_030_pct": 100.0,
+              "in_box_hot_ge_050_pct": 100.0
+            }
+          }
+        },
+        "Stage-3": {
+          "gradcam_B15_P3": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 0.8789,
+                "sd": 0.7009,
+                "median": 0.6611
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.1681,
+                "sd": 0.1325,
+                "median": 0.1306
+              },
+              "in_box_energy_pct": {
+                "mean": 76.1008,
+                "sd": 12.3478,
+                "median": 78.747
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 76.1008,
+                "sd": 12.3478,
+                "median": 78.747
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 83.727,
+                "sd": 19.6235,
+                "median": 92.0068
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 83.727,
+                "sd": 19.6235,
+                "median": 92.0068
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 86.3442,
+                "sd": 25.2414,
+                "median": 99.513
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 86.3442,
+                "sd": 25.2414,
+                "median": 99.513
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 1983802,
+              "hot_pixels_ge_050": 379462,
+              "in_box_hot_pixels_ge_030": 1681261,
+              "in_box_hot_pixels_ge_050": 327537,
+              "active_area_ge_030_pct": 0.8789,
+              "active_area_ge_050_pct": 0.1681,
+              "in_box_energy_pct": 77.8215,
+              "in_box_hot_ge_030_pct": 84.7494,
+              "in_box_hot_ge_050_pct": 86.3162
+            }
+          },
+          "gradcam_B18_P4_preLSK": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 11.0245,
+                "sd": 9.9558,
+                "median": 7.8065
+              },
+              "active_area_ge_050_pct": {
+                "mean": 1.9397,
+                "sd": 2.135,
+                "median": 1.0462
+              },
+              "in_box_energy_pct": {
+                "mean": 91.4331,
+                "sd": 16.7587,
+                "median": 98.6214
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 91.4331,
+                "sd": 16.7587,
+                "median": 98.6214
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 94.2844,
+                "sd": 16.7448,
+                "median": 99.9865
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 94.2844,
+                "sd": 16.7448,
+                "median": 99.9865
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 96.3426,
+                "sd": 13.7528,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 96.3426,
+                "sd": 13.7528,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 24884494,
+              "hot_pixels_ge_050": 4378284,
+              "in_box_hot_pixels_ge_030": 23185653,
+              "in_box_hot_pixels_ge_050": 4134466,
+              "active_area_ge_030_pct": 11.0245,
+              "active_area_ge_050_pct": 1.9397,
+              "in_box_energy_pct": 92.097,
+              "in_box_hot_ge_030_pct": 93.1731,
+              "in_box_hot_ge_050_pct": 94.4312
+            }
+          },
+          "gradcam_B19_P4_LSK": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 15.4172,
+                "sd": 8.5295,
+                "median": 14.1988
+              },
+              "active_area_ge_050_pct": {
+                "mean": 6.7336,
+                "sd": 3.8087,
+                "median": 5.9982
+              },
+              "in_box_energy_pct": {
+                "mean": 93.4252,
+                "sd": 9.563,
+                "median": 97.9524
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 93.4252,
+                "sd": 9.563,
+                "median": 97.9524
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 95.74,
+                "sd": 9.3543,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 95.74,
+                "sd": 9.3543,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 98.2656,
+                "sd": 5.6514,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 98.2656,
+                "sd": 5.6514,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 34799747,
+              "hot_pixels_ge_050": 15199140,
+              "in_box_hot_pixels_ge_030": 32447707,
+              "in_box_hot_pixels_ge_050": 14828387,
+              "active_area_ge_030_pct": 15.4172,
+              "active_area_ge_050_pct": 6.7336,
+              "in_box_energy_pct": 90.9888,
+              "in_box_hot_ge_030_pct": 93.2412,
+              "in_box_hot_ge_050_pct": 97.5607
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 0.7334,
+                "sd": 1.0069,
+                "median": 0.3343
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.1557,
+                "sd": 0.1659,
+                "median": 0.0944
+              },
+              "in_box_energy_pct": {
+                "mean": 85.8794,
+                "sd": 7.2834,
+                "median": 84.7333
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 85.8794,
+                "sd": 7.2834,
+                "median": 84.7333
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 96.5076,
+                "sd": 8.0682,
+                "median": 99.5775
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 96.5076,
+                "sd": 8.0682,
+                "median": 99.5775
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 97.821,
+                "sd": 8.8989,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 97.821,
+                "sd": 8.8989,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 1655337,
+              "hot_pixels_ge_050": 351358,
+              "in_box_hot_pixels_ge_030": 1625771,
+              "in_box_hot_pixels_ge_050": 346324,
+              "active_area_ge_030_pct": 0.7334,
+              "active_area_ge_050_pct": 0.1557,
+              "in_box_energy_pct": 89.3303,
+              "in_box_hot_ge_030_pct": 98.2139,
+              "in_box_hot_ge_050_pct": 98.5673
+            }
+          },
+          "layercam_B18_P4_preLSK": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 3.5593,
+                "sd": 2.6879,
+                "median": 2.5979
+              },
+              "active_area_ge_050_pct": {
+                "mean": 1.0222,
+                "sd": 0.7765,
+                "median": 0.8786
+              },
+              "in_box_energy_pct": {
+                "mean": 84.3236,
+                "sd": 9.438,
+                "median": 83.1384
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 84.3236,
+                "sd": 9.438,
+                "median": 83.1384
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 99.4015,
+                "sd": 2.1209,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 99.4015,
+                "sd": 2.1209,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 99.9398,
+                "sd": 0.6383,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 99.9398,
+                "sd": 0.6383,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 8034040,
+              "hot_pixels_ge_050": 2307338,
+              "in_box_hot_pixels_ge_030": 7990826,
+              "in_box_hot_pixels_ge_050": 2306082,
+              "active_area_ge_030_pct": 3.5593,
+              "active_area_ge_050_pct": 1.0222,
+              "in_box_energy_pct": 85.7928,
+              "in_box_hot_ge_030_pct": 99.4621,
+              "in_box_hot_ge_050_pct": 99.9456
+            }
+          },
+          "layercam_B19_P4_LSK": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 4.8098,
+                "sd": 1.2397,
+                "median": 4.7496
+              },
+              "active_area_ge_050_pct": {
+                "mean": 1.3302,
+                "sd": 0.392,
+                "median": 1.304
+              },
+              "in_box_energy_pct": {
+                "mean": 96.9618,
+                "sd": 0.8169,
+                "median": 96.9513
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 96.9618,
+                "sd": 0.8169,
+                "median": 96.9513
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 10856606,
+              "hot_pixels_ge_050": 3002498,
+              "in_box_hot_pixels_ge_030": 10856606,
+              "in_box_hot_pixels_ge_050": 3002498,
+              "active_area_ge_030_pct": 4.8098,
+              "active_area_ge_050_pct": 1.3302,
+              "in_box_energy_pct": 96.9497,
+              "in_box_hot_ge_030_pct": 100.0,
+              "in_box_hot_ge_050_pct": 100.0
+            }
+          }
+        }
+      },
+      "probes_4leaf_parity": {
+        "Fresh_64.jpg": {
+          "file": "Fresh_64.jpg",
+          "gt_class": "Fresh",
+          "pred_class": "Fresh",
+          "pred_conf": 0.9888,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 0.68,
+            "active_area_ge_050_pct": 0.13,
+            "in_box_energy_pct": 46.18,
+            "in_box_hot_ge_050_pct": 67.64
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 0.08,
+            "active_area_ge_050_pct": 0.03,
+            "in_box_energy_pct": 78.71,
+            "in_box_hot_ge_050_pct": 83.97
+          },
+          "gradcam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 11.8,
+            "active_area_ge_050_pct": 1.37,
+            "in_box_energy_pct": 87.55,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 1.79,
+            "active_area_ge_050_pct": 0.67,
+            "in_box_energy_pct": 81.83,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "gradcam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 18.31,
+            "active_area_ge_050_pct": 5.98,
+            "in_box_energy_pct": 86.81,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 5.24,
+            "active_area_ge_050_pct": 1.33,
+            "in_box_energy_pct": 96.26,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        },
+        "Stage-1_697.jpg": {
+          "file": "Stage-1_697.jpg",
+          "gt_class": "Stage-1",
+          "pred_class": "Stage-1",
+          "pred_conf": 0.9971,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 3.87,
+            "active_area_ge_050_pct": 0.6,
+            "in_box_energy_pct": 77.15,
+            "in_box_hot_ge_050_pct": 73.14
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 0.38,
+            "active_area_ge_050_pct": 0.13,
+            "in_box_energy_pct": 71.02,
+            "in_box_hot_ge_050_pct": 75.21
+          },
+          "gradcam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 13.53,
+            "active_area_ge_050_pct": 2.26,
+            "in_box_energy_pct": 62.22,
+            "in_box_hot_ge_050_pct": 96.62
+          },
+          "layercam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 1.25,
+            "active_area_ge_050_pct": 0.63,
+            "in_box_energy_pct": 79.97,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "gradcam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 16.58,
+            "active_area_ge_050_pct": 4.4,
+            "in_box_energy_pct": 82.45,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 3.44,
+            "active_area_ge_050_pct": 0.98,
+            "in_box_energy_pct": 91.25,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        },
+        "Stage-2_685.jpg": {
+          "file": "Stage-2_685.jpg",
+          "gt_class": "Stage-2",
+          "pred_class": "Stage-2",
+          "pred_conf": 0.9779,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 1.08,
+            "active_area_ge_050_pct": 0.26,
+            "in_box_energy_pct": 74.13,
+            "in_box_hot_ge_050_pct": 47.4
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 0.22,
+            "active_area_ge_050_pct": 0.05,
+            "in_box_energy_pct": 90.27,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "gradcam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 14.29,
+            "active_area_ge_050_pct": 1.18,
+            "in_box_energy_pct": 48.22,
+            "in_box_hot_ge_050_pct": 86.95
+          },
+          "layercam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 4.77,
+            "active_area_ge_050_pct": 1.11,
+            "in_box_energy_pct": 87.86,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "gradcam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 27.07,
+            "active_area_ge_050_pct": 9.83,
+            "in_box_energy_pct": 75.1,
+            "in_box_hot_ge_050_pct": 82.1
+          },
+          "layercam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 4.55,
+            "active_area_ge_050_pct": 1.51,
+            "in_box_energy_pct": 96.61,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        },
+        "Stage-3_600.jpg": {
+          "file": "Stage-3_600.jpg",
+          "gt_class": "Stage-3",
+          "pred_class": "Stage-3",
+          "pred_conf": 0.9757,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 1.28,
+            "active_area_ge_050_pct": 0.3,
+            "in_box_energy_pct": 77.83,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 0.5,
+            "active_area_ge_050_pct": 0.06,
+            "in_box_energy_pct": 95.35,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "gradcam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 6.27,
+            "active_area_ge_050_pct": 0.91,
+            "in_box_energy_pct": 96.44,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 7.0,
+            "active_area_ge_050_pct": 1.69,
+            "in_box_energy_pct": 96.73,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "gradcam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 23.09,
+            "active_area_ge_050_pct": 11.34,
+            "in_box_energy_pct": 97.5,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 3.88,
+            "active_area_ge_050_pct": 1.3,
+            "in_box_energy_pct": 97.33,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        }
+      },
+      "elapsed_sec": 126.2
+    },
+    "Baseline_YOLOv8n_seed90": {
+      "checkpoint": "runs/detect/640Grape_0YOLOv8n_base_seed90/weights/best.pt",
+      "layers": {
+        "B15_P3": {
+          "index": 15,
+          "module": "C2f"
+        },
+        "B18_P4": {
+          "index": 18,
+          "module": "C2f"
+        }
+      },
+      "n_images": 800,
+      "n_fallback_no_conf025_box": 0,
+      "n_pos_anchors_ge_025_mean": 9.88,
+      "n_pos_anchors_ge_025_median": 10.0,
+      "top_anchor_scale_dist": {
+        "P3 (80x80)": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "P4 (40x40)": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "P5 (20x20)": {
+          "count": 800,
+          "pct": 100.0
+        }
+      },
+      "top_anchor_scale_by_class": {
+        "Fresh": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 186
+        },
+        "Stage-1": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 211
+        },
+        "Stage-2": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 194
+        },
+        "Stage-3": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 209
+        }
+      },
+      "metrics_all_800": {
+        "gradcam_B15_P3": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 17.0361,
+              "sd": 5.9981,
+              "median": 17.3664
+            },
+            "active_area_ge_050_pct": {
+              "mean": 5.3844,
+              "sd": 3.108,
+              "median": 4.8047
+            },
+            "in_box_energy_pct": {
+              "mean": 80.8112,
+              "sd": 12.9116,
+              "median": 83.294
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 80.8112,
+              "sd": 12.9116,
+              "median": 83.294
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 82.5419,
+              "sd": 14.9625,
+              "median": 87.1452
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 82.5419,
+              "sd": 14.9625,
+              "median": 87.1452
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 81.878,
+              "sd": 20.4129,
+              "median": 88.3607
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 81.878,
+              "sd": 20.4129,
+              "median": 88.3607
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 147192171,
+            "hot_pixels_ge_050": 46520821,
+            "in_box_hot_pixels_ge_030": 120789062,
+            "in_box_hot_pixels_ge_050": 39788419,
+            "active_area_ge_030_pct": 17.0361,
+            "active_area_ge_050_pct": 5.3844,
+            "in_box_energy_pct": 79.4417,
+            "in_box_hot_ge_030_pct": 82.0622,
+            "in_box_hot_ge_050_pct": 85.5282
+          }
+        },
+        "gradcam_B18_P4": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 19.3305,
+              "sd": 9.2038,
+              "median": 17.9287
+            },
+            "active_area_ge_050_pct": {
+              "mean": 6.3004,
+              "sd": 4.3864,
+              "median": 5.1791
+            },
+            "in_box_energy_pct": {
+              "mean": 71.0061,
+              "sd": 15.1026,
+              "median": 72.2852
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 71.0061,
+              "sd": 15.1026,
+              "median": 72.2852
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 73.2206,
+              "sd": 20.2936,
+              "median": 75.6254
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 73.2206,
+              "sd": 20.2936,
+              "median": 75.6254
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 77.0937,
+              "sd": 24.6861,
+              "median": 85.9605
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 77.0937,
+              "sd": 24.6861,
+              "median": 85.9605
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 167015632,
+            "hot_pixels_ge_050": 54435788,
+            "in_box_hot_pixels_ge_030": 115468229,
+            "in_box_hot_pixels_ge_050": 36722530,
+            "active_area_ge_030_pct": 19.3305,
+            "active_area_ge_050_pct": 6.3004,
+            "in_box_energy_pct": 68.9292,
+            "in_box_hot_ge_030_pct": 69.1362,
+            "in_box_hot_ge_050_pct": 67.4603
+          }
+        },
+        "layercam_B15_P3": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 1.4719,
+              "sd": 0.8236,
+              "median": 1.3281
+            },
+            "active_area_ge_050_pct": {
+              "mean": 0.3377,
+              "sd": 0.2109,
+              "median": 0.2782
+            },
+            "in_box_energy_pct": {
+              "mean": 96.0599,
+              "sd": 2.6172,
+              "median": 96.5279
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 96.0599,
+              "sd": 2.6172,
+              "median": 96.5279
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 98.7486,
+              "sd": 3.8228,
+              "median": 100.0
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 98.7486,
+              "sd": 3.8228,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 99.2695,
+              "sd": 5.1599,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 99.2695,
+              "sd": 5.1599,
+              "median": 100.0
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 12717215,
+            "hot_pixels_ge_050": 2917635,
+            "in_box_hot_pixels_ge_030": 12567817,
+            "in_box_hot_pixels_ge_050": 2900330,
+            "active_area_ge_030_pct": 1.4719,
+            "active_area_ge_050_pct": 0.3377,
+            "in_box_energy_pct": 96.0748,
+            "in_box_hot_ge_030_pct": 98.8252,
+            "in_box_hot_ge_050_pct": 99.4069
+          }
+        },
+        "layercam_B18_P4": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 2.5019,
+              "sd": 1.1719,
+              "median": 2.2516
+            },
+            "active_area_ge_050_pct": {
+              "mean": 0.6665,
+              "sd": 0.3624,
+              "median": 0.5749
+            },
+            "in_box_energy_pct": {
+              "mean": 99.956,
+              "sd": 0.0731,
+              "median": 99.9641
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 99.956,
+              "sd": 0.0731,
+              "median": 99.9641
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 100.0,
+              "sd": 0.0,
+              "median": 100.0
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 100.0,
+              "sd": 0.0,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 100.0,
+              "sd": 0.0,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 100.0,
+              "sd": 0.0,
+              "median": 100.0
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 21616783,
+            "hot_pixels_ge_050": 5758294,
+            "in_box_hot_pixels_ge_030": 21616783,
+            "in_box_hot_pixels_ge_050": 5758294,
+            "active_area_ge_030_pct": 2.5019,
+            "active_area_ge_050_pct": 0.6665,
+            "in_box_energy_pct": 99.9533,
+            "in_box_hot_ge_030_pct": 100.0,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        }
+      },
+      "layer_ratios_all_800": {
+        "B18_over_B15": {
+          "gradcam": {
+            "per_image_mean_area30_x": 1.13,
+            "per_image_mean_area50_x": 1.17,
+            "raw_pixel_sum_area30_x": 1.13,
+            "raw_pixel_sum_area50_x": 1.17,
+            "per_image_mean_in_box_energy_delta_pp": -9.81,
+            "raw_pixel_sum_in_box_energy_delta_pp": -10.51
+          },
+          "layercam": {
+            "per_image_mean_area30_x": 1.7,
+            "per_image_mean_area50_x": 1.97,
+            "raw_pixel_sum_area30_x": 1.7,
+            "raw_pixel_sum_area50_x": 1.97,
+            "per_image_mean_in_box_energy_delta_pp": 3.9,
+            "raw_pixel_sum_in_box_energy_delta_pp": 3.88
+          }
+        }
+      },
+      "metrics_by_class": {
+        "Fresh": {
+          "gradcam_B15_P3": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 15.7941,
+                "sd": 4.8422,
+                "median": 16.313
+              },
+              "active_area_ge_050_pct": {
+                "mean": 5.1334,
+                "sd": 2.902,
+                "median": 4.5414
+              },
+              "in_box_energy_pct": {
+                "mean": 84.5567,
+                "sd": 12.1124,
+                "median": 88.7948
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 84.5567,
+                "sd": 12.1124,
+                "median": 88.7948
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 86.7368,
+                "sd": 13.1459,
+                "median": 91.7746
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 86.7368,
+                "sd": 13.1459,
+                "median": 91.7746
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 86.1803,
+                "sd": 17.3392,
+                "median": 90.6055
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 86.1803,
+                "sd": 17.3392,
+                "median": 90.6055
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 31727252,
+              "hot_pixels_ge_050": 10312074,
+              "in_box_hot_pixels_ge_030": 27647038,
+              "in_box_hot_pixels_ge_050": 9274822,
+              "active_area_ge_030_pct": 15.7941,
+              "active_area_ge_050_pct": 5.1334,
+              "in_box_energy_pct": 83.5908,
+              "in_box_hot_ge_030_pct": 87.1397,
+              "in_box_hot_ge_050_pct": 89.9414
+            }
+          },
+          "gradcam_B18_P4": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 13.1218,
+                "sd": 5.2122,
+                "median": 13.1202
+              },
+              "active_area_ge_050_pct": {
+                "mean": 4.5164,
+                "sd": 2.3978,
+                "median": 4.3231
+              },
+              "in_box_energy_pct": {
+                "mean": 79.8735,
+                "sd": 13.4924,
+                "median": 79.7636
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 79.8735,
+                "sd": 13.4924,
+                "median": 79.7636
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 87.1648,
+                "sd": 15.8926,
+                "median": 92.2287
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 87.1648,
+                "sd": 15.8926,
+                "median": 92.2287
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 92.4126,
+                "sd": 17.1264,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 92.4126,
+                "sd": 17.1264,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 26359089,
+              "hot_pixels_ge_050": 9072479,
+              "in_box_hot_pixels_ge_030": 22067501,
+              "in_box_hot_pixels_ge_050": 7847804,
+              "active_area_ge_030_pct": 13.1218,
+              "active_area_ge_050_pct": 4.5164,
+              "in_box_energy_pct": 77.8098,
+              "in_box_hot_ge_030_pct": 83.7188,
+              "in_box_hot_ge_050_pct": 86.5012
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 1.3462,
+                "sd": 0.6077,
+                "median": 1.2753
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.331,
+                "sd": 0.159,
+                "median": 0.3145
+              },
+              "in_box_energy_pct": {
+                "mean": 95.4754,
+                "sd": 2.8411,
+                "median": 96.2053
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 95.4754,
+                "sd": 2.8411,
+                "median": 96.2053
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 98.5268,
+                "sd": 3.4613,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 98.5268,
+                "sd": 3.4613,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 99.5963,
+                "sd": 1.8011,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 99.5963,
+                "sd": 1.8011,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 2704245,
+              "hot_pixels_ge_050": 664841,
+              "in_box_hot_pixels_ge_030": 2667151,
+              "in_box_hot_pixels_ge_050": 662151,
+              "active_area_ge_030_pct": 1.3462,
+              "active_area_ge_050_pct": 0.331,
+              "in_box_energy_pct": 95.5464,
+              "in_box_hot_ge_030_pct": 98.6283,
+              "in_box_hot_ge_050_pct": 99.5954
+            }
+          },
+          "layercam_B18_P4": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 1.9191,
+                "sd": 0.8345,
+                "median": 1.6995
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.5427,
+                "sd": 0.2758,
+                "median": 0.4717
+              },
+              "in_box_energy_pct": {
+                "mean": 99.9598,
+                "sd": 0.0253,
+                "median": 99.9636
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 99.9598,
+                "sd": 0.0253,
+                "median": 99.9636
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 3855143,
+              "hot_pixels_ge_050": 1090131,
+              "in_box_hot_pixels_ge_030": 3855143,
+              "in_box_hot_pixels_ge_050": 1090131,
+              "active_area_ge_030_pct": 1.9191,
+              "active_area_ge_050_pct": 0.5427,
+              "in_box_energy_pct": 99.9558,
+              "in_box_hot_ge_030_pct": 100.0,
+              "in_box_hot_ge_050_pct": 100.0
+            }
+          }
+        },
+        "Stage-1": {
+          "gradcam_B15_P3": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 15.931,
+                "sd": 5.5248,
+                "median": 15.7843
+              },
+              "active_area_ge_050_pct": {
+                "mean": 5.3461,
+                "sd": 3.128,
+                "median": 4.6025
+              },
+              "in_box_energy_pct": {
+                "mean": 78.4568,
+                "sd": 14.5523,
+                "median": 79.4112
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 78.4568,
+                "sd": 14.5523,
+                "median": 79.4112
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 80.2862,
+                "sd": 17.6558,
+                "median": 84.5201
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 80.2862,
+                "sd": 17.6558,
+                "median": 84.5201
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 81.0324,
+                "sd": 23.5021,
+                "median": 88.9988
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 81.0324,
+                "sd": 23.5021,
+                "median": 88.9988
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 36303590,
+              "hot_pixels_ge_050": 12182654,
+              "in_box_hot_pixels_ge_030": 28966752,
+              "in_box_hot_pixels_ge_050": 10416381,
+              "active_area_ge_030_pct": 15.931,
+              "active_area_ge_050_pct": 5.3461,
+              "in_box_energy_pct": 76.7598,
+              "in_box_hot_ge_030_pct": 79.7903,
+              "in_box_hot_ge_050_pct": 85.5017
+            }
+          },
+          "gradcam_B18_P4": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 18.1989,
+                "sd": 8.22,
+                "median": 17.3744
+              },
+              "active_area_ge_050_pct": {
+                "mean": 6.8276,
+                "sd": 4.9785,
+                "median": 5.6425
+              },
+              "in_box_energy_pct": {
+                "mean": 63.1148,
+                "sd": 15.8943,
+                "median": 64.6146
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 63.1148,
+                "sd": 15.8943,
+                "median": 64.6146
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 63.7265,
+                "sd": 21.4709,
+                "median": 62.5885
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 63.7265,
+                "sd": 21.4709,
+                "median": 62.5885
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 69.3552,
+                "sd": 28.7385,
+                "median": 77.5009
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 69.3552,
+                "sd": 28.7385,
+                "median": 77.5009
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 41471725,
+              "hot_pixels_ge_050": 15558704,
+              "in_box_hot_pixels_ge_030": 24177109,
+              "in_box_hot_pixels_ge_050": 8502158,
+              "active_area_ge_030_pct": 18.1989,
+              "active_area_ge_050_pct": 6.8276,
+              "in_box_energy_pct": 60.3412,
+              "in_box_hot_ge_030_pct": 58.2978,
+              "in_box_hot_ge_050_pct": 54.6457
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 1.7391,
+                "sd": 0.849,
+                "median": 1.5743
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.4108,
+                "sd": 0.2289,
+                "median": 0.3519
+              },
+              "in_box_energy_pct": {
+                "mean": 96.5512,
+                "sd": 2.0983,
+                "median": 96.8954
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 96.5512,
+                "sd": 2.0983,
+                "median": 96.8954
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 99.0971,
+                "sd": 2.201,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 99.0971,
+                "sd": 2.201,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 99.6083,
+                "sd": 2.1126,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 99.6083,
+                "sd": 2.1126,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 3962956,
+              "hot_pixels_ge_050": 936221,
+              "in_box_hot_pixels_ge_030": 3916434,
+              "in_box_hot_pixels_ge_050": 931669,
+              "active_area_ge_030_pct": 1.7391,
+              "active_area_ge_050_pct": 0.4108,
+              "in_box_energy_pct": 96.2718,
+              "in_box_hot_ge_030_pct": 98.8261,
+              "in_box_hot_ge_050_pct": 99.5138
+            }
+          },
+          "layercam_B18_P4": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 2.4373,
+                "sd": 1.1862,
+                "median": 2.1731
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.7342,
+                "sd": 0.3763,
+                "median": 0.6265
+              },
+              "in_box_energy_pct": {
+                "mean": 99.9581,
+                "sd": 0.0269,
+                "median": 99.9616
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 99.9581,
+                "sd": 0.0269,
+                "median": 99.9616
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 5554017,
+              "hot_pixels_ge_050": 1673167,
+              "in_box_hot_pixels_ge_030": 5554017,
+              "in_box_hot_pixels_ge_050": 1673167,
+              "active_area_ge_030_pct": 2.4373,
+              "active_area_ge_050_pct": 0.7342,
+              "in_box_energy_pct": 99.9528,
+              "in_box_hot_ge_030_pct": 100.0,
+              "in_box_hot_ge_050_pct": 100.0
+            }
+          }
+        },
+        "Stage-2": {
+          "gradcam_B15_P3": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 16.9395,
+                "sd": 6.9587,
+                "median": 17.77
+              },
+              "active_area_ge_050_pct": {
+                "mean": 5.1533,
+                "sd": 3.2062,
+                "median": 4.5519
+              },
+              "in_box_energy_pct": {
+                "mean": 77.3675,
+                "sd": 11.0289,
+                "median": 78.334
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 77.3675,
+                "sd": 11.0289,
+                "median": 78.334
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 79.2533,
+                "sd": 13.7226,
+                "median": 81.9323
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 79.2533,
+                "sd": 13.7226,
+                "median": 81.9323
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 79.6434,
+                "sd": 20.2405,
+                "median": 86.731
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 79.6434,
+                "sd": 20.2405,
+                "median": 86.731
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 35491673,
+              "hot_pixels_ge_050": 10797121,
+              "in_box_hot_pixels_ge_030": 27819336,
+              "in_box_hot_pixels_ge_050": 8906195,
+              "active_area_ge_030_pct": 16.9395,
+              "active_area_ge_050_pct": 5.1533,
+              "in_box_energy_pct": 76.2719,
+              "in_box_hot_ge_030_pct": 78.3827,
+              "in_box_hot_ge_050_pct": 82.4868
+            }
+          },
+          "gradcam_B18_P4": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 21.3408,
+                "sd": 10.1826,
+                "median": 21.6068
+              },
+              "active_area_ge_050_pct": {
+                "mean": 7.195,
+                "sd": 5.2913,
+                "median": 5.359
+              },
+              "in_box_energy_pct": {
+                "mean": 64.1282,
+                "sd": 11.2018,
+                "median": 62.117
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 64.1282,
+                "sd": 11.2018,
+                "median": 62.117
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 62.7405,
+                "sd": 17.2893,
+                "median": 57.3639
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 62.7405,
+                "sd": 17.2893,
+                "median": 57.3639
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 67.9398,
+                "sd": 24.1131,
+                "median": 67.1497
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 67.9398,
+                "sd": 24.1131,
+                "median": 67.1497
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 44713207,
+              "hot_pixels_ge_050": 15075065,
+              "in_box_hot_pixels_ge_030": 26195462,
+              "in_box_hot_pixels_ge_050": 8669577,
+              "active_area_ge_030_pct": 21.3408,
+              "active_area_ge_050_pct": 7.195,
+              "in_box_energy_pct": 62.07,
+              "in_box_hot_ge_030_pct": 58.5855,
+              "in_box_hot_ge_050_pct": 57.5094
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 1.6608,
+                "sd": 0.805,
+                "median": 1.5862
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.3527,
+                "sd": 0.2229,
+                "median": 0.2897
+              },
+              "in_box_energy_pct": {
+                "mean": 96.5983,
+                "sd": 2.5804,
+                "median": 97.2082
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 96.5983,
+                "sd": 2.5804,
+                "median": 97.2082
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 98.6086,
+                "sd": 4.8454,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 98.6086,
+                "sd": 4.8454,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 98.484,
+                "sd": 9.1371,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 98.484,
+                "sd": 9.1371,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 3479614,
+              "hot_pixels_ge_050": 739025,
+              "in_box_hot_pixels_ge_030": 3438880,
+              "in_box_hot_pixels_ge_050": 732323,
+              "active_area_ge_030_pct": 1.6608,
+              "active_area_ge_050_pct": 0.3527,
+              "in_box_energy_pct": 96.4172,
+              "in_box_hot_ge_030_pct": 98.8294,
+              "in_box_hot_ge_050_pct": 99.0931
+            }
+          },
+          "layercam_B18_P4": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 2.886,
+                "sd": 1.1509,
+                "median": 2.7262
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.7426,
+                "sd": 0.3587,
+                "median": 0.6788
+              },
+              "in_box_energy_pct": {
+                "mean": 99.9591,
+                "sd": 0.0289,
+                "median": 99.9657
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 99.9591,
+                "sd": 0.0289,
+                "median": 99.9657
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 6046664,
+              "hot_pixels_ge_050": 1555803,
+              "in_box_hot_pixels_ge_030": 6046664,
+              "in_box_hot_pixels_ge_050": 1555803,
+              "active_area_ge_030_pct": 2.886,
+              "active_area_ge_050_pct": 0.7426,
+              "in_box_energy_pct": 99.958,
+              "in_box_hot_ge_030_pct": 100.0,
+              "in_box_hot_ge_050_pct": 100.0
+            }
+          }
+        },
+        "Stage-3": {
+          "gradcam_B15_P3": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 19.3468,
+                "sd": 5.7972,
+                "median": 19.7347
+              },
+              "active_area_ge_050_pct": {
+                "mean": 5.8608,
+                "sd": 3.1405,
+                "median": 5.2468
+              },
+              "in_box_energy_pct": {
+                "mean": 83.0512,
+                "sd": 12.205,
+                "median": 87.3772
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 83.0512,
+                "sd": 12.205,
+                "median": 87.3772
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 84.1383,
+                "sd": 13.5381,
+                "median": 88.6068
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 84.1383,
+                "sd": 13.5381,
+                "median": 88.6068
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 80.9771,
+                "sd": 19.3053,
+                "median": 87.176
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 80.9771,
+                "sd": 19.3053,
+                "median": 87.176
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 43669656,
+              "hot_pixels_ge_050": 13228972,
+              "in_box_hot_pixels_ge_030": 36355936,
+              "in_box_hot_pixels_ge_050": 11191021,
+              "active_area_ge_030_pct": 19.3468,
+              "active_area_ge_050_pct": 5.8608,
+              "in_box_energy_pct": 81.5359,
+              "in_box_hot_ge_030_pct": 83.2522,
+              "in_box_hot_ge_050_pct": 84.5948
+            }
+          },
+          "gradcam_B18_P4": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 24.1324,
+                "sd": 8.6083,
+                "median": 24.2994
+              },
+              "active_area_ge_050_pct": {
+                "mean": 6.5256,
+                "sd": 3.7241,
+                "median": 5.6068
+              },
+              "in_box_energy_pct": {
+                "mean": 77.4656,
+                "sd": 11.101,
+                "median": 76.796
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 77.4656,
+                "sd": 11.101,
+                "median": 76.796
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 80.1238,
+                "sd": 14.1032,
+                "median": 81.9663
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 80.1238,
+                "sd": 14.1032,
+                "median": 81.9663
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 79.7702,
+                "sd": 18.7281,
+                "median": 86.4097
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 79.7702,
+                "sd": 18.7281,
+                "median": 86.4097
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 54471611,
+              "hot_pixels_ge_050": 14729540,
+              "in_box_hot_pixels_ge_030": 43028157,
+              "in_box_hot_pixels_ge_050": 11702991,
+              "active_area_ge_030_pct": 24.1324,
+              "active_area_ge_050_pct": 6.5256,
+              "in_box_energy_pct": 76.3746,
+              "in_box_hot_ge_030_pct": 78.9919,
+              "in_box_hot_ge_050_pct": 79.4525
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 1.1388,
+                "sd": 0.8467,
+                "median": 0.7923
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.2559,
+                "sd": 0.1922,
+                "median": 0.1919
+              },
+              "in_box_energy_pct": {
+                "mean": 95.5843,
+                "sd": 2.7315,
+                "median": 95.7237
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 95.5843,
+                "sd": 2.7315,
+                "median": 95.7237
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 98.7243,
+                "sd": 4.315,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 98.7243,
+                "sd": 4.315,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 99.3659,
+                "sd": 4.0765,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 99.3659,
+                "sd": 4.0765,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 2570400,
+              "hot_pixels_ge_050": 577548,
+              "in_box_hot_pixels_ge_030": 2545352,
+              "in_box_hot_pixels_ge_050": 574187,
+              "active_area_ge_030_pct": 1.1388,
+              "active_area_ge_050_pct": 0.2559,
+              "in_box_energy_pct": 95.8916,
+              "in_box_hot_ge_030_pct": 99.0255,
+              "in_box_hot_ge_050_pct": 99.4181
+            }
+          },
+          "layercam_B18_P4": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 2.7295,
+                "sd": 1.2286,
+                "median": 2.354
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.6376,
+                "sd": 0.3872,
+                "median": 0.5529
+              },
+              "in_box_energy_pct": {
+                "mean": 99.9476,
+                "sd": 0.1354,
+                "median": 99.9649
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 99.9476,
+                "sd": 0.1354,
+                "median": 99.9649
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 6160959,
+              "hot_pixels_ge_050": 1439193,
+              "in_box_hot_pixels_ge_030": 6160959,
+              "in_box_hot_pixels_ge_050": 1439193,
+              "active_area_ge_030_pct": 2.7295,
+              "active_area_ge_050_pct": 0.6376,
+              "in_box_energy_pct": 99.9477,
+              "in_box_hot_ge_030_pct": 100.0,
+              "in_box_hot_ge_050_pct": 100.0
+            }
+          }
+        }
+      },
+      "probes_4leaf_parity": {
+        "Fresh_64.jpg": {
+          "file": "Fresh_64.jpg",
+          "gt_class": "Fresh",
+          "pred_class": "Fresh",
+          "pred_conf": 0.9835,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 14.46,
+            "active_area_ge_050_pct": 4.88,
+            "in_box_energy_pct": 88.46,
+            "in_box_hot_ge_050_pct": 85.42
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 1.76,
+            "active_area_ge_050_pct": 0.31,
+            "in_box_energy_pct": 94.23,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "gradcam_B18_P4": {
+            "active_area_ge_030_pct": 14.02,
+            "active_area_ge_050_pct": 4.89,
+            "in_box_energy_pct": 78.98,
+            "in_box_hot_ge_050_pct": 99.92
+          },
+          "layercam_B18_P4": {
+            "active_area_ge_030_pct": 1.63,
+            "active_area_ge_050_pct": 0.57,
+            "in_box_energy_pct": 99.95,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        },
+        "Stage-1_697.jpg": {
+          "file": "Stage-1_697.jpg",
+          "gt_class": "Stage-1",
+          "pred_class": "Stage-1",
+          "pred_conf": 0.9825,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 11.5,
+            "active_area_ge_050_pct": 2.49,
+            "in_box_energy_pct": 72.45,
+            "in_box_hot_ge_050_pct": 80.46
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 0.75,
+            "active_area_ge_050_pct": 0.15,
+            "in_box_energy_pct": 95.78,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "gradcam_B18_P4": {
+            "active_area_ge_030_pct": 12.39,
+            "active_area_ge_050_pct": 2.85,
+            "in_box_energy_pct": 52.36,
+            "in_box_hot_ge_050_pct": 83.79
+          },
+          "layercam_B18_P4": {
+            "active_area_ge_030_pct": 1.87,
+            "active_area_ge_050_pct": 0.6,
+            "in_box_energy_pct": 99.94,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        },
+        "Stage-2_685.jpg": {
+          "file": "Stage-2_685.jpg",
+          "gt_class": "Stage-2",
+          "pred_class": "Stage-2",
+          "pred_conf": 0.9801,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 16.26,
+            "active_area_ge_050_pct": 6.42,
+            "in_box_energy_pct": 77.36,
+            "in_box_hot_ge_050_pct": 90.16
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 1.88,
+            "active_area_ge_050_pct": 0.23,
+            "in_box_energy_pct": 95.06,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "gradcam_B18_P4": {
+            "active_area_ge_030_pct": 30.52,
+            "active_area_ge_050_pct": 9.98,
+            "in_box_energy_pct": 61.04,
+            "in_box_hot_ge_050_pct": 68.61
+          },
+          "layercam_B18_P4": {
+            "active_area_ge_030_pct": 3.02,
+            "active_area_ge_050_pct": 0.49,
+            "in_box_energy_pct": 99.96,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        },
+        "Stage-3_600.jpg": {
+          "file": "Stage-3_600.jpg",
+          "gt_class": "Stage-3",
+          "pred_class": "Stage-3",
+          "pred_conf": 0.982,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 22.12,
+            "active_area_ge_050_pct": 4.83,
+            "in_box_energy_pct": 92.76,
+            "in_box_hot_ge_050_pct": 86.85
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 0.4,
+            "active_area_ge_050_pct": 0.11,
+            "in_box_energy_pct": 94.56,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "gradcam_B18_P4": {
+            "active_area_ge_030_pct": 34.4,
+            "active_area_ge_050_pct": 13.93,
+            "in_box_energy_pct": 88.91,
+            "in_box_hot_ge_050_pct": 92.96
+          },
+          "layercam_B18_P4": {
+            "active_area_ge_030_pct": 1.37,
+            "active_area_ge_050_pct": 0.35,
+            "in_box_energy_pct": 99.97,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        }
+      },
+      "elapsed_sec": 81.1
+    },
+    "Proposed_seed90": {
+      "checkpoint": "runs/detect/640Grape_0YOLOv8n_CA_ECA_LSK_seed90/weights/best.pt",
+      "layers": {
+        "B15_P3": {
+          "index": 15,
+          "module": "C2fCA"
+        },
+        "B18_P4_preLSK": {
+          "index": 18,
+          "module": "C2fCA"
+        },
+        "B19_P4_LSK": {
+          "index": 19,
+          "module": "LSK"
+        }
+      },
+      "n_images": 800,
+      "n_fallback_no_conf025_box": 0,
+      "n_pos_anchors_ge_025_mean": 9.72,
+      "n_pos_anchors_ge_025_median": 10.0,
+      "top_anchor_scale_dist": {
+        "P3 (80x80)": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "P4 (40x40)": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "P5 (20x20)": {
+          "count": 800,
+          "pct": 100.0
+        }
+      },
+      "top_anchor_scale_by_class": {
+        "Fresh": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 186
+        },
+        "Stage-1": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 211
+        },
+        "Stage-2": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 194
+        },
+        "Stage-3": {
+          "P3 (80x80)": 0,
+          "P4 (40x40)": 0,
+          "P5 (20x20)": 209
+        }
+      },
+      "metrics_all_800": {
+        "gradcam_B15_P3": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 3.2233,
+              "sd": 2.8973,
+              "median": 2.1133
+            },
+            "active_area_ge_050_pct": {
+              "mean": 0.4662,
+              "sd": 0.5187,
+              "median": 0.2906
+            },
+            "in_box_energy_pct": {
+              "mean": 76.1451,
+              "sd": 21.5136,
+              "median": 82.8432
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 76.1451,
+              "sd": 21.5136,
+              "median": 82.8432
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 79.1031,
+              "sd": 28.2027,
+              "median": 94.7909
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 79.1031,
+              "sd": 28.2027,
+              "median": 94.7909
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 80.4081,
+              "sd": 30.9711,
+              "median": 98.7654
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 80.4081,
+              "sd": 30.9711,
+              "median": 98.7654
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 27849292,
+            "hot_pixels_ge_050": 4027826,
+            "in_box_hot_pixels_ge_030": 24135544,
+            "in_box_hot_pixels_ge_050": 3482148,
+            "active_area_ge_030_pct": 3.2233,
+            "active_area_ge_050_pct": 0.4662,
+            "in_box_energy_pct": 81.7468,
+            "in_box_hot_ge_030_pct": 86.6648,
+            "in_box_hot_ge_050_pct": 86.4523
+          }
+        },
+        "gradcam_B18_P4_preLSK": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 8.3326,
+              "sd": 7.8827,
+              "median": 5.8488
+            },
+            "active_area_ge_050_pct": {
+              "mean": 1.6912,
+              "sd": 1.9334,
+              "median": 1.0387
+            },
+            "in_box_energy_pct": {
+              "mean": 82.3211,
+              "sd": 19.359,
+              "median": 90.6172
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 82.3211,
+              "sd": 19.359,
+              "median": 90.6172
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 76.4785,
+              "sd": 33.2954,
+              "median": 97.0792
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 76.4785,
+              "sd": 33.2954,
+              "median": 97.0792
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 72.6296,
+              "sd": 38.0014,
+              "median": 98.6049
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 72.6296,
+              "sd": 38.0014,
+              "median": 98.6049
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 71993738,
+            "hot_pixels_ge_050": 14611774,
+            "in_box_hot_pixels_ge_030": 60340335,
+            "in_box_hot_pixels_ge_050": 11926658,
+            "active_area_ge_030_pct": 8.3326,
+            "active_area_ge_050_pct": 1.6912,
+            "in_box_energy_pct": 84.693,
+            "in_box_hot_ge_030_pct": 83.8133,
+            "in_box_hot_ge_050_pct": 81.6236
+          }
+        },
+        "gradcam_B19_P4_LSK": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 11.0552,
+              "sd": 6.6489,
+              "median": 9.8566
+            },
+            "active_area_ge_050_pct": {
+              "mean": 4.2787,
+              "sd": 2.6801,
+              "median": 3.6068
+            },
+            "in_box_energy_pct": {
+              "mean": 88.7311,
+              "sd": 10.4571,
+              "median": 91.4036
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 88.7311,
+              "sd": 10.4571,
+              "median": 91.4036
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 94.874,
+              "sd": 10.5491,
+              "median": 99.5707
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 94.874,
+              "sd": 10.5491,
+              "median": 99.5707
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 97.5173,
+              "sd": 8.974,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 97.5173,
+              "sd": 8.974,
+              "median": 100.0
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 95516647,
+            "hot_pixels_ge_050": 36968236,
+            "in_box_hot_pixels_ge_030": 88695475,
+            "in_box_hot_pixels_ge_050": 35915318,
+            "active_area_ge_030_pct": 11.0552,
+            "active_area_ge_050_pct": 4.2787,
+            "in_box_energy_pct": 86.7794,
+            "in_box_hot_ge_030_pct": 92.8587,
+            "in_box_hot_ge_050_pct": 97.1518
+          }
+        },
+        "layercam_B15_P3": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 0.4923,
+              "sd": 0.3829,
+              "median": 0.3799
+            },
+            "active_area_ge_050_pct": {
+              "mean": 0.1152,
+              "sd": 0.0831,
+              "median": 0.0898
+            },
+            "in_box_energy_pct": {
+              "mean": 78.9727,
+              "sd": 11.6157,
+              "median": 78.8067
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 78.9727,
+              "sd": 11.6157,
+              "median": 78.8067
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 82.5312,
+              "sd": 17.7085,
+              "median": 87.1732
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 82.5312,
+              "sd": 17.7085,
+              "median": 87.1732
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 88.2964,
+              "sd": 17.1486,
+              "median": 97.2566
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 88.2964,
+              "sd": 17.1486,
+              "median": 97.2566
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 4253559,
+            "hot_pixels_ge_050": 995720,
+            "in_box_hot_pixels_ge_030": 3609627,
+            "in_box_hot_pixels_ge_050": 862421,
+            "active_area_ge_030_pct": 0.4923,
+            "active_area_ge_050_pct": 0.1152,
+            "in_box_energy_pct": 81.0969,
+            "in_box_hot_ge_030_pct": 84.8613,
+            "in_box_hot_ge_050_pct": 86.6128
+          }
+        },
+        "layercam_B18_P4_preLSK": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 3.41,
+              "sd": 2.4494,
+              "median": 2.7588
+            },
+            "active_area_ge_050_pct": {
+              "mean": 0.8688,
+              "sd": 0.7324,
+              "median": 0.6526
+            },
+            "in_box_energy_pct": {
+              "mean": 77.9971,
+              "sd": 12.6452,
+              "median": 78.2212
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 77.9971,
+              "sd": 12.6452,
+              "median": 78.2212
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 81.0458,
+              "sd": 22.2496,
+              "median": 93.6377
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 81.0458,
+              "sd": 22.2496,
+              "median": 93.6377
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 83.0765,
+              "sd": 23.8315,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 83.0765,
+              "sd": 23.8315,
+              "median": 100.0
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 29462375,
+            "hot_pixels_ge_050": 7506332,
+            "in_box_hot_pixels_ge_030": 22379290,
+            "in_box_hot_pixels_ge_050": 5525678,
+            "active_area_ge_030_pct": 3.41,
+            "active_area_ge_050_pct": 0.8688,
+            "in_box_energy_pct": 75.6525,
+            "in_box_hot_ge_030_pct": 75.9589,
+            "in_box_hot_ge_050_pct": 73.6136
+          }
+        },
+        "layercam_B19_P4_LSK": {
+          "n_images": 800,
+          "n_nonempty_cam": 800,
+          "n_nonempty_hot30": 800,
+          "n_nonempty_hot50": 800,
+          "per_image_mean": {
+            "active_area_ge_030_pct": {
+              "mean": 3.0788,
+              "sd": 1.7251,
+              "median": 2.7936
+            },
+            "active_area_ge_050_pct": {
+              "mean": 0.8252,
+              "sd": 0.58,
+              "median": 0.58
+            },
+            "in_box_energy_pct": {
+              "mean": 96.5604,
+              "sd": 2.6498,
+              "median": 97.4791
+            },
+            "in_box_energy_pct_nonempty_only": {
+              "mean": 96.5604,
+              "sd": 2.6498,
+              "median": 97.4791
+            },
+            "in_box_hot_ge_030_pct": {
+              "mean": 99.8693,
+              "sd": 1.032,
+              "median": 100.0
+            },
+            "in_box_hot_ge_030_pct_nonempty_only": {
+              "mean": 99.8693,
+              "sd": 1.032,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct": {
+              "mean": 99.9936,
+              "sd": 0.121,
+              "median": 100.0
+            },
+            "in_box_hot_ge_050_pct_nonempty_only": {
+              "mean": 99.9936,
+              "sd": 0.121,
+              "median": 100.0
+            },
+            "centroid_in_gt_box_pct": 100.0
+          },
+          "raw_pixel_sum": {
+            "total_pixels": 864000000,
+            "gt_box_area_pct": 69.4505,
+            "hot_pixels_ge_030": 26601006,
+            "hot_pixels_ge_050": 7129701,
+            "in_box_hot_pixels_ge_030": 26561400,
+            "in_box_hot_pixels_ge_050": 7129308,
+            "active_area_ge_030_pct": 3.0788,
+            "active_area_ge_050_pct": 0.8252,
+            "in_box_energy_pct": 96.1094,
+            "in_box_hot_ge_030_pct": 99.8511,
+            "in_box_hot_ge_050_pct": 99.9945
+          }
+        }
+      },
+      "layer_ratios_all_800": {
+        "B19_over_B15": {
+          "gradcam": {
+            "per_image_mean_area30_x": 3.43,
+            "per_image_mean_area50_x": 9.18,
+            "raw_pixel_sum_area30_x": 3.43,
+            "raw_pixel_sum_area50_x": 9.18,
+            "per_image_mean_in_box_energy_delta_pp": 12.59,
+            "raw_pixel_sum_in_box_energy_delta_pp": 5.03
+          },
+          "layercam": {
+            "per_image_mean_area30_x": 6.25,
+            "per_image_mean_area50_x": 7.16,
+            "raw_pixel_sum_area30_x": 6.25,
+            "raw_pixel_sum_area50_x": 7.16,
+            "per_image_mean_in_box_energy_delta_pp": 17.59,
+            "raw_pixel_sum_in_box_energy_delta_pp": 15.01
+          }
+        },
+        "B19_over_B18": {
+          "gradcam": {
+            "per_image_mean_area30_x": 1.33,
+            "per_image_mean_area50_x": 2.53,
+            "raw_pixel_sum_area30_x": 1.33,
+            "raw_pixel_sum_area50_x": 2.53,
+            "per_image_mean_in_box_energy_delta_pp": 6.41,
+            "raw_pixel_sum_in_box_energy_delta_pp": 2.09
+          },
+          "layercam": {
+            "per_image_mean_area30_x": 0.9,
+            "per_image_mean_area50_x": 0.95,
+            "raw_pixel_sum_area30_x": 0.9,
+            "raw_pixel_sum_area50_x": 0.95,
+            "per_image_mean_in_box_energy_delta_pp": 18.56,
+            "raw_pixel_sum_in_box_energy_delta_pp": 20.46
+          }
+        },
+        "B18_over_B15": {
+          "gradcam": {
+            "per_image_mean_area30_x": 2.59,
+            "per_image_mean_area50_x": 3.63,
+            "raw_pixel_sum_area30_x": 2.59,
+            "raw_pixel_sum_area50_x": 3.63,
+            "per_image_mean_in_box_energy_delta_pp": 6.18,
+            "raw_pixel_sum_in_box_energy_delta_pp": 2.95
+          },
+          "layercam": {
+            "per_image_mean_area30_x": 6.93,
+            "per_image_mean_area50_x": 7.54,
+            "raw_pixel_sum_area30_x": 6.93,
+            "raw_pixel_sum_area50_x": 7.54,
+            "per_image_mean_in_box_energy_delta_pp": -0.98,
+            "raw_pixel_sum_in_box_energy_delta_pp": -5.44
+          }
+        }
+      },
+      "metrics_by_class": {
+        "Fresh": {
+          "gradcam_B15_P3": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 2.1389,
+                "sd": 2.1252,
+                "median": 1.5466
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.2685,
+                "sd": 0.3041,
+                "median": 0.1819
+              },
+              "in_box_energy_pct": {
+                "mean": 83.6788,
+                "sd": 16.5869,
+                "median": 91.613
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 83.6788,
+                "sd": 16.5869,
+                "median": 91.613
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 75.0548,
+                "sd": 30.8282,
+                "median": 94.3134
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 75.0548,
+                "sd": 30.8282,
+                "median": 94.3134
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 70.9427,
+                "sd": 37.6432,
+                "median": 96.0078
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 70.9427,
+                "sd": 37.6432,
+                "median": 96.0078
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 4296605,
+              "hot_pixels_ge_050": 539355,
+              "in_box_hot_pixels_ge_030": 3579819,
+              "in_box_hot_pixels_ge_050": 392026,
+              "active_area_ge_030_pct": 2.1389,
+              "active_area_ge_050_pct": 0.2685,
+              "in_box_energy_pct": 88.3017,
+              "in_box_hot_ge_030_pct": 83.3174,
+              "in_box_hot_ge_050_pct": 72.6842
+            }
+          },
+          "gradcam_B18_P4_preLSK": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 16.2647,
+                "sd": 10.0981,
+                "median": 15.281
+              },
+              "active_area_ge_050_pct": {
+                "mean": 3.35,
+                "sd": 2.9521,
+                "median": 2.4084
+              },
+              "in_box_energy_pct": {
+                "mean": 89.5158,
+                "sd": 17.1745,
+                "median": 96.0889
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 89.5158,
+                "sd": 17.1745,
+                "median": 96.0889
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 88.3248,
+                "sd": 25.9011,
+                "median": 98.8305
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 88.3248,
+                "sd": 25.9011,
+                "median": 98.8305
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 88.065,
+                "sd": 27.1373,
+                "median": 99.4501
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 88.065,
+                "sd": 27.1373,
+                "median": 99.4501
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 32672597,
+              "hot_pixels_ge_050": 6729470,
+              "in_box_hot_pixels_ge_030": 31101975,
+              "in_box_hot_pixels_ge_050": 6407983,
+              "active_area_ge_030_pct": 16.2647,
+              "active_area_ge_050_pct": 3.35,
+              "in_box_energy_pct": 92.6904,
+              "in_box_hot_ge_030_pct": 95.1928,
+              "in_box_hot_ge_050_pct": 95.2227
+            }
+          },
+          "gradcam_B19_P4_LSK": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 8.7242,
+                "sd": 4.3992,
+                "median": 7.3525
+              },
+              "active_area_ge_050_pct": {
+                "mean": 3.8425,
+                "sd": 2.0919,
+                "median": 2.8792
+              },
+              "in_box_energy_pct": {
+                "mean": 91.2124,
+                "sd": 6.8629,
+                "median": 94.3136
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 91.2124,
+                "sd": 6.8629,
+                "median": 94.3136
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 98.3389,
+                "sd": 4.5812,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 98.3389,
+                "sd": 4.5812,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 99.6867,
+                "sd": 2.581,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 99.6867,
+                "sd": 2.581,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 17525232,
+              "hot_pixels_ge_050": 7718906,
+              "in_box_hot_pixels_ge_030": 17029735,
+              "in_box_hot_pixels_ge_050": 7669148,
+              "active_area_ge_030_pct": 8.7242,
+              "active_area_ge_050_pct": 3.8425,
+              "in_box_energy_pct": 89.1535,
+              "in_box_hot_ge_030_pct": 97.1727,
+              "in_box_hot_ge_050_pct": 99.3554
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 0.3828,
+                "sd": 0.3128,
+                "median": 0.2695
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.1031,
+                "sd": 0.0757,
+                "median": 0.0741
+              },
+              "in_box_energy_pct": {
+                "mean": 69.0157,
+                "sd": 8.0798,
+                "median": 67.1296
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 69.0157,
+                "sd": 8.0798,
+                "median": 67.1296
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 71.6434,
+                "sd": 16.9159,
+                "median": 71.6936
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 71.6434,
+                "sd": 16.9159,
+                "median": 71.6936
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 84.033,
+                "sd": 18.7521,
+                "median": 89.9717
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 84.033,
+                "sd": 18.7521,
+                "median": 89.9717
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 769056,
+              "hot_pixels_ge_050": 207032,
+              "in_box_hot_pixels_ge_030": 540302,
+              "in_box_hot_pixels_ge_050": 164748,
+              "active_area_ge_030_pct": 0.3828,
+              "active_area_ge_050_pct": 0.1031,
+              "in_box_energy_pct": 70.15,
+              "in_box_hot_ge_030_pct": 70.2552,
+              "in_box_hot_ge_050_pct": 79.5761
+            }
+          },
+          "layercam_B18_P4_preLSK": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 4.2382,
+                "sd": 2.2985,
+                "median": 4.2458
+              },
+              "active_area_ge_050_pct": {
+                "mean": 1.0415,
+                "sd": 0.6313,
+                "median": 0.9934
+              },
+              "in_box_energy_pct": {
+                "mean": 73.407,
+                "sd": 9.6872,
+                "median": 72.4123
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 73.407,
+                "sd": 9.6872,
+                "median": 72.4123
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 74.7695,
+                "sd": 18.5467,
+                "median": 70.147
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 74.7695,
+                "sd": 18.5467,
+                "median": 70.147
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 74.7172,
+                "sd": 20.2428,
+                "median": 70.2393
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 74.7172,
+                "sd": 20.2428,
+                "median": 70.2393
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 8513617,
+              "hot_pixels_ge_050": 2092081,
+              "in_box_hot_pixels_ge_030": 6248511,
+              "in_box_hot_pixels_ge_050": 1500595,
+              "active_area_ge_030_pct": 4.2382,
+              "active_area_ge_050_pct": 1.0415,
+              "in_box_energy_pct": 73.0921,
+              "in_box_hot_ge_030_pct": 73.3943,
+              "in_box_hot_ge_050_pct": 71.7274
+            }
+          },
+          "layercam_B19_P4_LSK": {
+            "n_images": 186,
+            "n_nonempty_cam": 186,
+            "n_nonempty_hot30": 186,
+            "n_nonempty_hot50": 186,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 2.6788,
+                "sd": 1.4276,
+                "median": 2.2474
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.671,
+                "sd": 0.4074,
+                "median": 0.4964
+              },
+              "in_box_energy_pct": {
+                "mean": 97.5286,
+                "sd": 0.6349,
+                "median": 97.5164
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 97.5286,
+                "sd": 0.6349,
+                "median": 97.5164
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 200880000,
+              "gt_box_area_pct": 69.4332,
+              "hot_pixels_ge_030": 5381212,
+              "hot_pixels_ge_050": 1347931,
+              "in_box_hot_pixels_ge_030": 5381212,
+              "in_box_hot_pixels_ge_050": 1347931,
+              "active_area_ge_030_pct": 2.6788,
+              "active_area_ge_050_pct": 0.671,
+              "in_box_energy_pct": 97.4428,
+              "in_box_hot_ge_030_pct": 100.0,
+              "in_box_hot_ge_050_pct": 100.0
+            }
+          }
+        },
+        "Stage-1": {
+          "gradcam_B15_P3": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 3.6277,
+                "sd": 2.5013,
+                "median": 3.5753
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.5237,
+                "sd": 0.4295,
+                "median": 0.4283
+              },
+              "in_box_energy_pct": {
+                "mean": 83.3328,
+                "sd": 19.5648,
+                "median": 93.6019
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 83.3328,
+                "sd": 19.5648,
+                "median": 93.6019
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 89.5883,
+                "sd": 23.6001,
+                "median": 99.3766
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 89.5883,
+                "sd": 23.6001,
+                "median": 99.3766
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 90.1749,
+                "sd": 25.1218,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 90.1749,
+                "sd": 25.1218,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 8266725,
+              "hot_pixels_ge_050": 1193414,
+              "in_box_hot_pixels_ge_030": 7764368,
+              "in_box_hot_pixels_ge_050": 1107291,
+              "active_area_ge_030_pct": 3.6277,
+              "active_area_ge_050_pct": 0.5237,
+              "in_box_energy_pct": 88.5329,
+              "in_box_hot_ge_030_pct": 93.9231,
+              "in_box_hot_ge_050_pct": 92.7835
+            }
+          },
+          "gradcam_B18_P4_preLSK": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 6.4853,
+                "sd": 5.0841,
+                "median": 5.2696
+              },
+              "active_area_ge_050_pct": {
+                "mean": 1.2778,
+                "sd": 1.091,
+                "median": 0.9328
+              },
+              "in_box_energy_pct": {
+                "mean": 73.8808,
+                "sd": 20.7924,
+                "median": 80.6968
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 73.8808,
+                "sd": 20.7924,
+                "median": 80.6968
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 65.7738,
+                "sd": 37.1026,
+                "median": 91.9245
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 65.7738,
+                "sd": 37.1026,
+                "median": 91.9245
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 58.7177,
+                "sd": 41.1763,
+                "median": 81.4605
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 58.7177,
+                "sd": 41.1763,
+                "median": 81.4605
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 14778786,
+              "hot_pixels_ge_050": 2911756,
+              "in_box_hot_pixels_ge_030": 10504708,
+              "in_box_hot_pixels_ge_050": 1864201,
+              "active_area_ge_030_pct": 6.4853,
+              "active_area_ge_050_pct": 1.2778,
+              "in_box_energy_pct": 76.8045,
+              "in_box_hot_ge_030_pct": 71.0796,
+              "in_box_hot_ge_050_pct": 64.0233
+            }
+          },
+          "gradcam_B19_P4_LSK": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 13.2197,
+                "sd": 6.7093,
+                "median": 11.7994
+              },
+              "active_area_ge_050_pct": {
+                "mean": 5.2048,
+                "sd": 2.5464,
+                "median": 4.8174
+              },
+              "in_box_energy_pct": {
+                "mean": 88.9928,
+                "sd": 10.1083,
+                "median": 90.1667
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 88.9928,
+                "sd": 10.1083,
+                "median": 90.1667
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 95.0463,
+                "sd": 10.5062,
+                "median": 99.4938
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 95.0463,
+                "sd": 10.5062,
+                "median": 99.4938
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 97.8128,
+                "sd": 9.7777,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 97.8128,
+                "sd": 9.7777,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 30125132,
+              "hot_pixels_ge_050": 11860719,
+              "in_box_hot_pixels_ge_030": 28049880,
+              "in_box_hot_pixels_ge_050": 11577357,
+              "active_area_ge_030_pct": 13.2197,
+              "active_area_ge_050_pct": 5.2048,
+              "in_box_energy_pct": 87.3288,
+              "in_box_hot_ge_030_pct": 93.1112,
+              "in_box_hot_ge_050_pct": 97.6109
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 0.438,
+                "sd": 0.3765,
+                "median": 0.3063
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.1015,
+                "sd": 0.0741,
+                "median": 0.0766
+              },
+              "in_box_energy_pct": {
+                "mean": 81.11,
+                "sd": 10.2218,
+                "median": 82.291
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 81.11,
+                "sd": 10.2218,
+                "median": 82.291
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 84.7265,
+                "sd": 16.251,
+                "median": 89.3432
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 84.7265,
+                "sd": 16.251,
+                "median": 89.3432
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 89.0554,
+                "sd": 16.305,
+                "median": 97.1854
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 89.0554,
+                "sd": 16.305,
+                "median": 97.1854
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 998150,
+              "hot_pixels_ge_050": 231196,
+              "in_box_hot_pixels_ge_030": 881811,
+              "in_box_hot_pixels_ge_050": 205915,
+              "active_area_ge_030_pct": 0.438,
+              "active_area_ge_050_pct": 0.1015,
+              "in_box_energy_pct": 83.5123,
+              "in_box_hot_ge_030_pct": 88.3445,
+              "in_box_hot_ge_050_pct": 89.0651
+            }
+          },
+          "layercam_B18_P4_preLSK": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 3.3795,
+                "sd": 2.5345,
+                "median": 2.4723
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.8248,
+                "sd": 0.7107,
+                "median": 0.5759
+              },
+              "in_box_energy_pct": {
+                "mean": 79.8161,
+                "sd": 11.3205,
+                "median": 80.4339
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 79.8161,
+                "sd": 11.3205,
+                "median": 80.4339
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 80.5707,
+                "sd": 23.8157,
+                "median": 96.9619
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 80.5707,
+                "sd": 23.8157,
+                "median": 96.9619
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 83.6429,
+                "sd": 25.7047,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 83.6429,
+                "sd": 25.7047,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 7701256,
+              "hot_pixels_ge_050": 1879640,
+              "in_box_hot_pixels_ge_030": 5783473,
+              "in_box_hot_pixels_ge_050": 1350296,
+              "active_area_ge_030_pct": 3.3795,
+              "active_area_ge_050_pct": 0.8248,
+              "in_box_energy_pct": 78.0272,
+              "in_box_hot_ge_030_pct": 75.0978,
+              "in_box_hot_ge_050_pct": 71.838
+            }
+          },
+          "layercam_B19_P4_LSK": {
+            "n_images": 211,
+            "n_nonempty_cam": 211,
+            "n_nonempty_hot30": 211,
+            "n_nonempty_hot50": 211,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 3.0947,
+                "sd": 1.8155,
+                "median": 2.4762
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.789,
+                "sd": 0.6203,
+                "median": 0.4827
+              },
+              "in_box_energy_pct": {
+                "mean": 97.3968,
+                "sd": 1.5181,
+                "median": 97.7257
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 97.3968,
+                "sd": 1.5181,
+                "median": 97.7257
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 100.0,
+                "sd": 0.0,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 227880000,
+              "gt_box_area_pct": 69.2256,
+              "hot_pixels_ge_030": 7052136,
+              "hot_pixels_ge_050": 1798016,
+              "in_box_hot_pixels_ge_030": 7052136,
+              "in_box_hot_pixels_ge_050": 1798016,
+              "active_area_ge_030_pct": 3.0947,
+              "active_area_ge_050_pct": 0.789,
+              "in_box_energy_pct": 97.1385,
+              "in_box_hot_ge_030_pct": 100.0,
+              "in_box_hot_ge_050_pct": 100.0
+            }
+          }
+        },
+        "Stage-2": {
+          "gradcam_B15_P3": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 3.2199,
+                "sd": 2.4401,
+                "median": 2.3447
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.4493,
+                "sd": 0.3944,
+                "median": 0.3029
+              },
+              "in_box_energy_pct": {
+                "mean": 63.0748,
+                "sd": 26.5074,
+                "median": 72.4655
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 63.0748,
+                "sd": 26.5074,
+                "median": 72.4655
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 70.2997,
+                "sd": 30.3782,
+                "median": 85.2112
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 70.2997,
+                "sd": 30.3782,
+                "median": 85.2112
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 75.0184,
+                "sd": 29.7022,
+                "median": 95.7385
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 75.0184,
+                "sd": 29.7022,
+                "median": 95.7385
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 6746302,
+              "hot_pixels_ge_050": 941404,
+              "in_box_hot_pixels_ge_030": 5663326,
+              "in_box_hot_pixels_ge_050": 804810,
+              "active_area_ge_030_pct": 3.2199,
+              "active_area_ge_050_pct": 0.4493,
+              "in_box_energy_pct": 72.4189,
+              "in_box_hot_ge_030_pct": 83.9471,
+              "in_box_hot_ge_050_pct": 85.4904
+            }
+          },
+          "gradcam_B18_P4_preLSK": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 4.2349,
+                "sd": 4.8372,
+                "median": 2.6823
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.8521,
+                "sd": 0.9479,
+                "median": 0.557
+              },
+              "in_box_energy_pct": {
+                "mean": 84.7964,
+                "sd": 12.9196,
+                "median": 88.5813
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 84.7964,
+                "sd": 12.9196,
+                "median": 88.5813
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 78.398,
+                "sd": 29.4466,
+                "median": 96.7614
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 78.398,
+                "sd": 29.4466,
+                "median": 96.7614
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 70.8674,
+                "sd": 38.7663,
+                "median": 98.944
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 70.8674,
+                "sd": 38.7663,
+                "median": 98.944
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 8872861,
+              "hot_pixels_ge_050": 1785282,
+              "in_box_hot_pixels_ge_030": 7273185,
+              "in_box_hot_pixels_ge_050": 1374231,
+              "active_area_ge_030_pct": 4.2349,
+              "active_area_ge_050_pct": 0.8521,
+              "in_box_energy_pct": 84.7438,
+              "in_box_hot_ge_030_pct": 81.9711,
+              "in_box_hot_ge_050_pct": 76.9756
+            }
+          },
+          "gradcam_B19_P4_LSK": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 11.2587,
+                "sd": 7.4083,
+                "median": 9.1548
+              },
+              "active_area_ge_050_pct": {
+                "mean": 4.0281,
+                "sd": 2.7331,
+                "median": 3.2425
+              },
+              "in_box_energy_pct": {
+                "mean": 85.31,
+                "sd": 13.5286,
+                "median": 90.0244
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 85.31,
+                "sd": 13.5286,
+                "median": 90.0244
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 90.0296,
+                "sd": 14.4327,
+                "median": 97.1184
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 90.0296,
+                "sd": 14.4327,
+                "median": 97.1184
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 94.2791,
+                "sd": 12.5182,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 94.2791,
+                "sd": 12.5182,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 23589183,
+              "hot_pixels_ge_050": 8439641,
+              "in_box_hot_pixels_ge_030": 20503349,
+              "in_box_hot_pixels_ge_050": 7870982,
+              "active_area_ge_030_pct": 11.2587,
+              "active_area_ge_050_pct": 4.0281,
+              "in_box_energy_pct": 82.6084,
+              "in_box_hot_ge_030_pct": 86.9184,
+              "in_box_hot_ge_050_pct": 93.262
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 0.5888,
+                "sd": 0.4071,
+                "median": 0.5015
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.1229,
+                "sd": 0.0887,
+                "median": 0.1033
+              },
+              "in_box_energy_pct": {
+                "mean": 86.1049,
+                "sd": 8.5031,
+                "median": 88.2798
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 86.1049,
+                "sd": 8.5031,
+                "median": 88.2798
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 90.7609,
+                "sd": 12.7437,
+                "median": 97.1624
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 90.7609,
+                "sd": 12.7437,
+                "median": 97.1624
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 92.1846,
+                "sd": 14.4537,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 92.1846,
+                "sd": 14.4537,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 1233648,
+              "hot_pixels_ge_050": 257433,
+              "in_box_hot_pixels_ge_030": 1116496,
+              "in_box_hot_pixels_ge_050": 231569,
+              "active_area_ge_030_pct": 0.5888,
+              "active_area_ge_050_pct": 0.1229,
+              "in_box_energy_pct": 86.1824,
+              "in_box_hot_ge_030_pct": 90.5036,
+              "in_box_hot_ge_050_pct": 89.9531
+            }
+          },
+          "layercam_B18_P4_preLSK": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 3.143,
+                "sd": 2.634,
+                "median": 2.0547
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.7924,
+                "sd": 0.7617,
+                "median": 0.5391
+              },
+              "in_box_energy_pct": {
+                "mean": 82.4287,
+                "sd": 11.5591,
+                "median": 84.5991
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 82.4287,
+                "sd": 11.5591,
+                "median": 84.5991
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 89.8335,
+                "sd": 18.8767,
+                "median": 99.9113
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 89.8335,
+                "sd": 18.8767,
+                "median": 99.9113
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 91.9917,
+                "sd": 19.2167,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 91.9917,
+                "sd": 19.2167,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 6585140,
+              "hot_pixels_ge_050": 1660193,
+              "in_box_hot_pixels_ge_030": 5514990,
+              "in_box_hot_pixels_ge_050": 1392641,
+              "active_area_ge_030_pct": 3.143,
+              "active_area_ge_050_pct": 0.7924,
+              "in_box_energy_pct": 78.5539,
+              "in_box_hot_ge_030_pct": 83.749,
+              "in_box_hot_ge_050_pct": 83.8843
+            }
+          },
+          "layercam_B19_P4_LSK": {
+            "n_images": 194,
+            "n_nonempty_cam": 194,
+            "n_nonempty_hot30": 194,
+            "n_nonempty_hot50": 194,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 3.3981,
+                "sd": 1.4594,
+                "median": 3.3931
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.8731,
+                "sd": 0.5141,
+                "median": 0.6912
+              },
+              "in_box_energy_pct": {
+                "mean": 94.2924,
+                "sd": 3.3832,
+                "median": 95.2228
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 94.2924,
+                "sd": 3.3832,
+                "median": 95.2228
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 99.6196,
+                "sd": 1.7242,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 99.6196,
+                "sd": 1.7242,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 99.9897,
+                "sd": 0.1036,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 99.9897,
+                "sd": 0.1036,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 209520000,
+              "gt_box_area_pct": 69.6375,
+              "hot_pixels_ge_030": 7119660,
+              "hot_pixels_ge_050": 1829232,
+              "in_box_hot_pixels_ge_030": 7089993,
+              "in_box_hot_pixels_ge_050": 1829079,
+              "active_area_ge_030_pct": 3.3981,
+              "active_area_ge_050_pct": 0.8731,
+              "in_box_energy_pct": 93.8128,
+              "in_box_hot_ge_030_pct": 99.5833,
+              "in_box_hot_ge_050_pct": 99.9916
+            }
+          }
+        },
+        "Stage-3": {
+          "gradcam_B15_P3": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 3.7833,
+                "sd": 3.8542,
+                "median": 1.949
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.5997,
+                "sd": 0.7513,
+                "median": 0.3019
+              },
+              "in_box_energy_pct": {
+                "mean": 74.3161,
+                "sd": 15.1299,
+                "median": 77.4067
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 74.3161,
+                "sd": 15.1299,
+                "median": 77.4067
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 80.2918,
+                "sd": 24.3228,
+                "median": 89.9779
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 80.2918,
+                "sd": 24.3228,
+                "median": 89.9779
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 83.9745,
+                "sd": 27.419,
+                "median": 96.073
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 83.9745,
+                "sd": 27.419,
+                "median": 96.073
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 8539660,
+              "hot_pixels_ge_050": 1353653,
+              "in_box_hot_pixels_ge_030": 7128031,
+              "in_box_hot_pixels_ge_050": 1178021,
+              "active_area_ge_030_pct": 3.7833,
+              "active_area_ge_050_pct": 0.5997,
+              "in_box_energy_pct": 76.8991,
+              "in_box_hot_ge_030_pct": 83.4697,
+              "in_box_hot_ge_050_pct": 87.0253
+            }
+          },
+          "gradcam_B18_P4_preLSK": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 6.942,
+                "sd": 4.7806,
+                "median": 6.0194
+              },
+              "active_area_ge_050_pct": {
+                "mean": 1.4112,
+                "sd": 1.0968,
+                "median": 1.1911
+              },
+              "in_box_energy_pct": {
+                "mean": 82.1417,
+                "sd": 21.4852,
+                "median": 95.3719
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 82.1417,
+                "sd": 21.4852,
+                "median": 95.3719
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 74.9611,
+                "sd": 34.9265,
+                "median": 99.2815
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 74.9611,
+                "sd": 34.9265,
+                "median": 99.2815
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 74.5736,
+                "sd": 37.0133,
+                "median": 99.9956
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 74.5736,
+                "sd": 37.0133,
+                "median": 99.9956
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 15669494,
+              "hot_pixels_ge_050": 3185266,
+              "in_box_hot_pixels_ge_030": 11460467,
+              "in_box_hot_pixels_ge_050": 2280243,
+              "active_area_ge_030_pct": 6.942,
+              "active_area_ge_050_pct": 1.4112,
+              "in_box_energy_pct": 81.5292,
+              "in_box_hot_ge_030_pct": 73.1387,
+              "in_box_hot_ge_050_pct": 71.5872
+            }
+          },
+          "gradcam_B19_P4_LSK": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 10.7554,
+                "sd": 6.8184,
+                "median": 10.619
+              },
+              "active_area_ge_050_pct": {
+                "mean": 3.9646,
+                "sd": 3.004,
+                "median": 3.4112
+              },
+              "in_box_energy_pct": {
+                "mean": 89.4341,
+                "sd": 9.3911,
+                "median": 91.4148
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 89.4341,
+                "sd": 9.3911,
+                "median": 91.4148
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 96.1132,
+                "sd": 8.3603,
+                "median": 99.3374
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 96.1132,
+                "sd": 8.3603,
+                "median": 99.3374
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 98.294,
+                "sd": 6.8424,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 98.294,
+                "sd": 6.8424,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 24277100,
+              "hot_pixels_ge_050": 8948970,
+              "in_box_hot_pixels_ge_030": 23112511,
+              "in_box_hot_pixels_ge_050": 8797831,
+              "active_area_ge_030_pct": 10.7554,
+              "active_area_ge_050_pct": 3.9646,
+              "in_box_energy_pct": 88.1833,
+              "in_box_hot_ge_030_pct": 95.2029,
+              "in_box_hot_ge_050_pct": 98.3111
+            }
+          },
+          "layercam_B15_P3": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 0.555,
+                "sd": 0.3909,
+                "median": 0.4516
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.1329,
+                "sd": 0.0889,
+                "median": 0.1012
+              },
+              "in_box_energy_pct": {
+                "mean": 79.0559,
+                "sd": 12.1204,
+                "median": 75.6633
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 79.0559,
+                "sd": 12.1204,
+                "median": 75.6633
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 82.3652,
+                "sd": 18.9389,
+                "median": 87.3597
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 82.3652,
+                "sd": 18.9389,
+                "median": 87.3597
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 87.7152,
+                "sd": 17.9821,
+                "median": 97.7456
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 87.7152,
+                "sd": 17.9821,
+                "median": 97.7456
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 1252705,
+              "hot_pixels_ge_050": 300059,
+              "in_box_hot_pixels_ge_030": 1071018,
+              "in_box_hot_pixels_ge_050": 260189,
+              "active_area_ge_030_pct": 0.555,
+              "active_area_ge_050_pct": 0.1329,
+              "in_box_energy_pct": 82.0041,
+              "in_box_hot_ge_030_pct": 85.4964,
+              "in_box_hot_ge_050_pct": 86.7126
+            }
+          },
+          "layercam_B18_P4_preLSK": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 2.9516,
+                "sd": 2.1289,
+                "median": 2.3931
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.8304,
+                "sd": 0.7889,
+                "median": 0.591
+              },
+              "in_box_energy_pct": {
+                "mean": 76.132,
+                "sd": 15.2773,
+                "median": 74.1656
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 76.132,
+                "sd": 15.2773,
+                "median": 74.1656
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 78.9542,
+                "sd": 24.0943,
+                "median": 91.4002
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 78.9542,
+                "sd": 24.0943,
+                "median": 91.4002
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 81.6687,
+                "sd": 25.8559,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 81.6687,
+                "sd": 25.8559,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 6662362,
+              "hot_pixels_ge_050": 1874418,
+              "in_box_hot_pixels_ge_030": 4832316,
+              "in_box_hot_pixels_ge_050": 1282146,
+              "active_area_ge_030_pct": 2.9516,
+              "active_area_ge_050_pct": 0.8304,
+              "in_box_energy_pct": 73.1872,
+              "in_box_hot_ge_030_pct": 72.5316,
+              "in_box_hot_ge_050_pct": 68.4024
+            }
+          },
+          "layercam_B19_P4_LSK": {
+            "n_images": 209,
+            "n_nonempty_cam": 209,
+            "n_nonempty_hot30": 209,
+            "n_nonempty_hot50": 209,
+            "per_image_mean": {
+              "active_area_ge_030_pct": {
+                "mean": 3.1225,
+                "sd": 2.0187,
+                "median": 2.9506
+              },
+              "active_area_ge_050_pct": {
+                "mean": 0.9545,
+                "sd": 0.6852,
+                "median": 0.7317
+              },
+              "in_box_energy_pct": {
+                "mean": 96.9597,
+                "sd": 2.6757,
+                "median": 98.0226
+              },
+              "in_box_energy_pct_nonempty_only": {
+                "mean": 96.9597,
+                "sd": 2.6757,
+                "median": 98.0226
+              },
+              "in_box_hot_ge_030_pct": {
+                "mean": 99.8528,
+                "sd": 1.1142,
+                "median": 100.0
+              },
+              "in_box_hot_ge_030_pct_nonempty_only": {
+                "mean": 99.8528,
+                "sd": 1.1142,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct": {
+                "mean": 99.9852,
+                "sd": 0.2147,
+                "median": 100.0
+              },
+              "in_box_hot_ge_050_pct_nonempty_only": {
+                "mean": 99.9852,
+                "sd": 0.2147,
+                "median": 100.0
+              },
+              "centroid_in_gt_box_pct": 100.0
+            },
+            "raw_pixel_sum": {
+              "total_pixels": 225720000,
+              "gt_box_area_pct": 69.5192,
+              "hot_pixels_ge_030": 7047998,
+              "hot_pixels_ge_050": 2154522,
+              "in_box_hot_pixels_ge_030": 7038059,
+              "in_box_hot_pixels_ge_050": 2154282,
+              "active_area_ge_030_pct": 3.1225,
+              "active_area_ge_050_pct": 0.9545,
+              "in_box_energy_pct": 96.6087,
+              "in_box_hot_ge_030_pct": 99.859,
+              "in_box_hot_ge_050_pct": 99.9889
+            }
+          }
+        }
+      },
+      "probes_4leaf_parity": {
+        "Fresh_64.jpg": {
+          "file": "Fresh_64.jpg",
+          "gt_class": "Fresh",
+          "pred_class": "Fresh",
+          "pred_conf": 0.9919,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 1.37,
+            "active_area_ge_050_pct": 0.12,
+            "in_box_energy_pct": 97.45,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 0.22,
+            "active_area_ge_050_pct": 0.07,
+            "in_box_energy_pct": 62.53,
+            "in_box_hot_ge_050_pct": 94.05
+          },
+          "gradcam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 22.06,
+            "active_area_ge_050_pct": 1.37,
+            "in_box_energy_pct": 96.29,
+            "in_box_hot_ge_050_pct": 98.93
+          },
+          "layercam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 4.37,
+            "active_area_ge_050_pct": 0.98,
+            "in_box_energy_pct": 61.56,
+            "in_box_hot_ge_050_pct": 45.46
+          },
+          "gradcam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 5.53,
+            "active_area_ge_050_pct": 2.81,
+            "in_box_energy_pct": 96.82,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 2.39,
+            "active_area_ge_050_pct": 0.52,
+            "in_box_energy_pct": 96.84,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        },
+        "Stage-1_697.jpg": {
+          "file": "Stage-1_697.jpg",
+          "gt_class": "Stage-1",
+          "pred_class": "Stage-1",
+          "pred_conf": 0.9951,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 6.42,
+            "active_area_ge_050_pct": 1.13,
+            "in_box_energy_pct": 92.27,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 0.64,
+            "active_area_ge_050_pct": 0.07,
+            "in_box_energy_pct": 63.58,
+            "in_box_hot_ge_050_pct": 44.01
+          },
+          "gradcam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 6.7,
+            "active_area_ge_050_pct": 2.0,
+            "in_box_energy_pct": 92.09,
+            "in_box_hot_ge_050_pct": 95.98
+          },
+          "layercam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 7.2,
+            "active_area_ge_050_pct": 2.48,
+            "in_box_energy_pct": 52.83,
+            "in_box_hot_ge_050_pct": 14.37
+          },
+          "gradcam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 11.51,
+            "active_area_ge_050_pct": 5.05,
+            "in_box_energy_pct": 90.28,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 2.33,
+            "active_area_ge_050_pct": 0.82,
+            "in_box_energy_pct": 96.07,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        },
+        "Stage-2_685.jpg": {
+          "file": "Stage-2_685.jpg",
+          "gt_class": "Stage-2",
+          "pred_class": "Stage-2",
+          "pred_conf": 0.9903,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 5.82,
+            "active_area_ge_050_pct": 0.76,
+            "in_box_energy_pct": 87.7,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 1.63,
+            "active_area_ge_050_pct": 0.32,
+            "in_box_energy_pct": 87.07,
+            "in_box_hot_ge_050_pct": 82.84
+          },
+          "gradcam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 1.94,
+            "active_area_ge_050_pct": 0.41,
+            "in_box_energy_pct": 84.09,
+            "in_box_hot_ge_050_pct": 49.33
+          },
+          "layercam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 5.46,
+            "active_area_ge_050_pct": 0.93,
+            "in_box_energy_pct": 78.57,
+            "in_box_hot_ge_050_pct": 99.7
+          },
+          "gradcam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 12.5,
+            "active_area_ge_050_pct": 2.81,
+            "in_box_energy_pct": 64.99,
+            "in_box_hot_ge_050_pct": 83.98
+          },
+          "layercam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 3.79,
+            "active_area_ge_050_pct": 0.97,
+            "in_box_energy_pct": 91.1,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        },
+        "Stage-3_600.jpg": {
+          "file": "Stage-3_600.jpg",
+          "gt_class": "Stage-3",
+          "pred_class": "Stage-3",
+          "pred_conf": 0.9875,
+          "top_anchor_scale": "P5 (20x20)",
+          "n_pos_anchors_ge_025": 10,
+          "gradcam_B15_P3": {
+            "active_area_ge_030_pct": 9.75,
+            "active_area_ge_050_pct": 1.58,
+            "in_box_energy_pct": 91.72,
+            "in_box_hot_ge_050_pct": 97.79
+          },
+          "layercam_B15_P3": {
+            "active_area_ge_030_pct": 0.2,
+            "active_area_ge_050_pct": 0.08,
+            "in_box_energy_pct": 67.06,
+            "in_box_hot_ge_050_pct": 97.7
+          },
+          "gradcam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 10.28,
+            "active_area_ge_050_pct": 1.89,
+            "in_box_energy_pct": 54.74,
+            "in_box_hot_ge_050_pct": 20.82
+          },
+          "layercam_B18_P4_preLSK": {
+            "active_area_ge_030_pct": 6.48,
+            "active_area_ge_050_pct": 3.34,
+            "in_box_energy_pct": 53.93,
+            "in_box_hot_ge_050_pct": 14.85
+          },
+          "gradcam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 15.15,
+            "active_area_ge_050_pct": 4.66,
+            "in_box_energy_pct": 81.89,
+            "in_box_hot_ge_050_pct": 100.0
+          },
+          "layercam_B19_P4_LSK": {
+            "active_area_ge_030_pct": 0.94,
+            "active_area_ge_050_pct": 0.32,
+            "in_box_energy_pct": 98.0,
+            "in_box_hot_ge_050_pct": 100.0
+          }
+        }
+      },
+      "elapsed_sec": 120.6
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "checkpoint": "checkpoints/yolov8n_ca_eca_lsk_multiABC_seed0.pt",
+  "maha_fit_note": "Global single-Gaussian shrinkage-regularized Mahalanobis (lambda=0.1, matching Reject/reject_experiment.py) and class-conditional regularized Mahalanobis (lambda=0.1) fitted on full ABC_train (n=8400).",
+  "sppf_covariance_spread": {
+    "MultiABC_train_n": 8400,
+    "MultiABC_cov_trace": 3.035,
+    "SingleA_train_n": 800,
+    "SingleA_cov_trace": 5.0406,
+    "trace_ratio_MultiABC_over_SingleA": 0.6
+  },
+  "multiabc_id_ABC": {
+    "regime": "Multi-ABC ID (ABC_test n=2400, cal ABC_valid n=1200)",
+    "ID_test_img_acc_pct": 93.58,
+    "S_test_img_acc_pct": 88.75,
+    "auroc": {
+      "max_conf": {
+        "vs_S": 0.8834,
+        "vs_field": 0.9539,
+        "thr@95": 0.7623,
+        "reject_S_pct": 31.37,
+        "reject_field_pct": 63.64,
+        "coverage_ID_pct": 94.79
+      },
+      "neg_entropy": {
+        "vs_S": 0.7756,
+        "vs_field": 0.9335,
+        "thr@95": -0.4349,
+        "reject_S_pct": 19.75,
+        "reject_field_pct": 63.64,
+        "coverage_ID_pct": 94.5
+      },
+      "neg_energy": {
+        "vs_S": 0.8847,
+        "vs_field": 0.955,
+        "thr@95": 1.2044,
+        "reject_S_pct": 31.5,
+        "reject_field_pct": 63.64,
+        "coverage_ID_pct": 94.83
+      },
+      "neg_maha": {
+        "vs_S": 1.0,
+        "vs_field": 1.0,
+        "thr@95": -156.2652,
+        "reject_S_pct": 100.0,
+        "reject_field_pct": 100.0,
+        "coverage_ID_pct": 94.17
+      },
+      "neg_maha_cls": {
+        "vs_S": 1.0,
+        "vs_field": 1.0,
+        "thr@95": -202.8131,
+        "reject_S_pct": 100.0,
+        "reject_field_pct": 100.0,
+        "coverage_ID_pct": 93.62
+      }
+    },
+    "risk_coverage_ID": {
+      "max_conf": {
+        "1.00": 93.58,
+        "0.95": 95.39,
+        "0.90": 96.81,
+        "0.80": 98.39,
+        "0.70": 98.93,
+        "0.50": 99.42
+      },
+      "neg_energy": {
+        "1.00": 93.58,
+        "0.95": 95.39,
+        "0.90": 96.81,
+        "0.80": 98.39,
+        "0.70": 98.93,
+        "0.50": 99.42
+      },
+      "neg_maha": {
+        "1.00": 93.58,
+        "0.95": 93.64,
+        "0.90": 93.52,
+        "0.80": 93.44,
+        "0.70": 93.63,
+        "0.50": 93.17
+      },
+      "neg_maha_cls": {
+        "1.00": 93.58,
+        "0.95": 93.77,
+        "0.90": 93.75,
+        "0.80": 94.17,
+        "0.70": 94.46,
+        "0.50": 95.08
+      }
+    },
+    "risk_coverage_S": {
+      "max_conf": {
+        "1.00": 88.75,
+        "0.95": 90.13,
+        "0.90": 91.25,
+        "0.80": 94.84,
+        "0.70": 97.5,
+        "0.50": 98.75
+      },
+      "neg_energy": {
+        "1.00": 88.75,
+        "0.95": 89.61,
+        "0.90": 90.97,
+        "0.80": 94.53,
+        "0.70": 97.5,
+        "0.50": 98.75
+      },
+      "neg_maha": {
+        "1.00": 88.75,
+        "0.95": 88.82,
+        "0.90": 89.31,
+        "0.80": 88.59,
+        "0.70": 88.39,
+        "0.50": 88.5
+      },
+      "neg_maha_cls": {
+        "1.00": 88.75,
+        "0.95": 88.82,
+        "0.90": 89.58,
+        "0.80": 88.59,
+        "0.70": 88.39,
+        "0.50": 88.75
+      }
+    }
+  },
+  "multiabc_id_A_slice": {
+    "regime": "Multi-ABC on A_test (n=800, cal A_valid n=400)",
+    "ID_test_img_acc_pct": 92.88,
+    "S_test_img_acc_pct": 88.75,
+    "auroc": {
+      "max_conf": {
+        "vs_S": 0.877,
+        "vs_field": 0.9497,
+        "thr@95": 0.7503,
+        "reject_S_pct": 30.38,
+        "reject_field_pct": 63.64,
+        "coverage_ID_pct": 94.88
+      },
+      "neg_entropy": {
+        "vs_S": 0.7702,
+        "vs_field": 0.9298,
+        "thr@95": -0.3998,
+        "reject_S_pct": 21.75,
+        "reject_field_pct": 72.73,
+        "coverage_ID_pct": 94.0
+      },
+      "neg_energy": {
+        "vs_S": 0.8783,
+        "vs_field": 0.9508,
+        "thr@95": 1.1399,
+        "reject_S_pct": 30.38,
+        "reject_field_pct": 63.64,
+        "coverage_ID_pct": 95.0
+      },
+      "neg_maha": {
+        "vs_S": 1.0,
+        "vs_field": 1.0,
+        "thr@95": -150.003,
+        "reject_S_pct": 100.0,
+        "reject_field_pct": 100.0,
+        "coverage_ID_pct": 93.25
+      },
+      "neg_maha_cls": {
+        "vs_S": 1.0,
+        "vs_field": 1.0,
+        "thr@95": -197.1576,
+        "reject_S_pct": 100.0,
+        "reject_field_pct": 100.0,
+        "coverage_ID_pct": 92.62
+      }
+    },
+    "risk_coverage_ID": {
+      "max_conf": {
+        "1.00": 92.88,
+        "0.95": 95.13,
+        "0.90": 96.39,
+        "0.80": 98.75,
+        "0.70": 98.75,
+        "0.50": 99.5
+      },
+      "neg_energy": {
+        "1.00": 92.88,
+        "0.95": 95.13,
+        "0.90": 96.39,
+        "0.80": 98.75,
+        "0.70": 98.75,
+        "0.50": 99.5
+      },
+      "neg_maha": {
+        "1.00": 92.88,
+        "0.95": 93.03,
+        "0.90": 92.92,
+        "0.80": 92.66,
+        "0.70": 92.5,
+        "0.50": 92.5
+      },
+      "neg_maha_cls": {
+        "1.00": 92.88,
+        "0.95": 93.03,
+        "0.90": 93.33,
+        "0.80": 93.28,
+        "0.70": 93.93,
+        "0.50": 94.5
+      }
+    },
+    "risk_coverage_S": {
+      "max_conf": {
+        "1.00": 88.75,
+        "0.95": 90.13,
+        "0.90": 91.25,
+        "0.80": 94.84,
+        "0.70": 97.5,
+        "0.50": 98.75
+      },
+      "neg_energy": {
+        "1.00": 88.75,
+        "0.95": 89.61,
+        "0.90": 90.97,
+        "0.80": 94.53,
+        "0.70": 97.5,
+        "0.50": 98.75
+      },
+      "neg_maha": {
+        "1.00": 88.75,
+        "0.95": 88.82,
+        "0.90": 89.31,
+        "0.80": 88.59,
+        "0.70": 88.39,
+        "0.50": 88.5
+      },
+      "neg_maha_cls": {
+        "1.00": 88.75,
+        "0.95": 88.82,
+        "0.90": 89.58,
+        "0.80": 88.59,
+        "0.70": 88.39,
+        "0.50": 88.75
+      }
+    }
+  },
+  "multiabc_field_detections_conf025": {
+    "n_images": 11,
+    "n_with_detection": 11,
+    "detect_rate_pct": 100.0,
+    "n_multi_det": 0,
+    "conf_median": 0.684,
+    "conf_min": 0.37,
+    "conf_max": 0.95,
+    "class_distribution": {
+      "Stage-2": 3,
+      "Stage-3": 5,
+      "Stage-1": 2,
+      "Fresh": 1
+    },
+    "records": [
+      {
+        "file": "Backlit_common_grape_vine_Vitis_vinifera_leaves_intertwined_with_a_wire_fence_Ponte_de_Sor_Portugal_.jpg",
+        "n_det": 1,
+        "top_cls": "Stage-2",
+        "top_conf": 0.481
+      },
+      {
+        "file": "Beilstein_-_Maad_-_buntes_Weinlaub_im_Gegenlicht.jpg",
+        "n_det": 1,
+        "top_cls": "Stage-3",
+        "top_conf": 0.826
+      },
+      {
+        "file": "DSC06582_Wine_Leaves_at_Sunset_Gumpoldskirchen_2023-10.jpg",
+        "n_det": 1,
+        "top_cls": "Stage-3",
+        "top_conf": 0.584
+      },
+      {
+        "file": "Frostberegnung_2016_30_S_dtirol.JPG",
+        "n_det": 1,
+        "top_cls": "Stage-2",
+        "top_conf": 0.37
+      },
+      {
+        "file": "New_grape_vine_Vitis_vinifera_leaves_Ponte_de_Sor_Portugal_approx._GPS_location_julesvernex2.jpg",
+        "n_det": 1,
+        "top_cls": "Stage-2",
+        "top_conf": 0.579
+      },
+      {
+        "file": "Vine_leaf_in_the_afternoon_sun.jpg",
+        "n_det": 1,
+        "top_cls": "Stage-3",
+        "top_conf": 0.944
+      },
+      {
+        "file": "Vitis_vinifera_Wildbacher_Herbstbl_tter_und_Trauben_01.jpg",
+        "n_det": 1,
+        "top_cls": "Stage-3",
+        "top_conf": 0.721
+      },
+      {
+        "file": "Weinblatt-P7089806PS.jpg",
+        "n_det": 1,
+        "top_cls": "Stage-1",
+        "top_conf": 0.684
+      },
+      {
+        "file": "Wilder_Wein_Am_H_uslesacker_Neuendettelsau_20250626_143917.jpg",
+        "n_det": 1,
+        "top_cls": "Fresh",
+        "top_conf": 0.863
+      },
+      {
+        "file": "Wine-leafes-autumn.jpg",
+        "n_det": 1,
+        "top_cls": "Stage-3",
+        "top_conf": 0.95
+      },
+      {
+        "file": "Yellow_common_grape_vine_leaf_Vitis_vinifera_Ponte_de_Sor_Portugal_approx._GPS_location_julesvernex2.jpg",
+        "n_det": 1,
+        "top_cls": "Stage-1",
+        "top_conf": 0.646
+      }
+    ]
+  }
+}

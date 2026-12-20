@@ -1,0 +1,1022 @@
+{
+  "protocol": {
+    "split": "Test A (N=800)",
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "note": "seed=0 from frozen pre-2026-11-08 all_models_summary.json; seeds 90, 99, 100, 200 evaluated directly from intact disk checkpoints; CA+ECA seeds 90 and 200 updated 2026-12-25 from strict non-residual SPPF_ECA[1024,5,3,False] retrains (640Grape_0YOLOv8n_CA_ECA_NoADD_seed90/seed200)."
+  },
+  "val_parity_check": {
+    "640Grape_0YOLOv8n_base_seed90": {
+      "recomputed_val_mAP50": 93.34,
+      "recorded_csv_val_mAP50": 93.35,
+      "diff_pp": -0.01,
+      "recomputed_val_mAP50_95": 92.9
+    },
+    "640Grape_0YOLOv8n_base_seed99": {
+      "recomputed_val_mAP50": 93.46,
+      "recorded_csv_val_mAP50": 93.46,
+      "diff_pp": 0.0,
+      "recomputed_val_mAP50_95": 93.27
+    },
+    "640Grape_0YOLOv8n_base_seed100": {
+      "recomputed_val_mAP50": 94.77,
+      "recorded_csv_val_mAP50": 94.78,
+      "diff_pp": -0.01,
+      "recomputed_val_mAP50_95": 94.41
+    },
+    "640Grape_0YOLOV8_base_seed200": {
+      "recomputed_val_mAP50": 94.36,
+      "recorded_csv_val_mAP50": 94.37,
+      "diff_pp": -0.01,
+      "recomputed_val_mAP50_95": 94.1
+    },
+    "640Grape_0YOLOv8n_CA_seed90": {
+      "recomputed_val_mAP50": 94.2,
+      "recorded_csv_val_mAP50": 94.23,
+      "diff_pp": -0.03,
+      "recomputed_val_mAP50_95": 93.91
+    },
+    "640Grape_0YOLOv8n_CA_seed200": {
+      "recomputed_val_mAP50": 94.42,
+      "recorded_csv_val_mAP50": 94.51,
+      "diff_pp": -0.09,
+      "recomputed_val_mAP50_95": 94.18
+    },
+    "640Grape_0YOLOv8n_CA_ECA_NoADD_seed90": {
+      "recomputed_val_mAP50": 93.3,
+      "recorded_csv_val_mAP50": 93.38,
+      "diff_pp": -0.08,
+      "recomputed_val_mAP50_95": 93.06,
+      "per_class_AP50": {
+        "Fresh": 98.84,
+        "Stage-1": 92.35,
+        "Stage-2": 85.5,
+        "Stage-3": 96.52
+      }
+    },
+    "640Grape_0YOLOv8n_CA_ECA_NoADD_seed200": {
+      "recomputed_val_mAP50": 93.65,
+      "recorded_csv_val_mAP50": 93.64,
+      "diff_pp": 0.01,
+      "recomputed_val_mAP50_95": 93.3,
+      "per_class_AP50": {
+        "Fresh": 98.96,
+        "Stage-1": 92.22,
+        "Stage-2": 87.27,
+        "Stage-3": 96.16
+      }
+    },
+    "640Grape_0YOLOv8n_CA_ECA_LSK_seed90": {
+      "recomputed_val_mAP50": 97.03,
+      "recorded_csv_val_mAP50": 97.04,
+      "diff_pp": -0.01,
+      "recomputed_val_mAP50_95": 96.85
+    },
+    "640Grape_0YOLOv8n_CA_ECA_LSK_seed200": {
+      "recomputed_val_mAP50": 95.98,
+      "recorded_csv_val_mAP50": 96.08,
+      "diff_pp": -0.1,
+      "recomputed_val_mAP50_95": 95.73
+    }
+  },
+  "testA_multiseed": {
+    "base": {
+      "n": 5,
+      "seeds": [
+        0,
+        90,
+        99,
+        100,
+        200
+      ],
+      "per_seed": {
+        "0": {
+          "source": "frozen all_models_summary.json (pre-2026-11-08)",
+          "P": 80.86,
+          "R": 89.59,
+          "mAP50": 91.31,
+          "mAP50_95": 91.05,
+          "per_class_AP50": {
+            "Fresh": 95.54,
+            "Stage-1": 90.06,
+            "Stage-2": 83.39,
+            "Stage-3": 96.24
+          }
+        },
+        "90": {
+          "source": "direct GPU eval of 640Grape_0YOLOv8n_base_seed90/weights/best.pt",
+          "P": 81.7,
+          "R": 92.2,
+          "mAP50": 92.88,
+          "mAP50_95": 92.57,
+          "per_class_AP50": {
+            "Fresh": 97.17,
+            "Stage-1": 92.47,
+            "Stage-2": 85.2,
+            "Stage-3": 96.7
+          }
+        },
+        "99": {
+          "source": "direct GPU eval of 640Grape_0YOLOv8n_base_seed99/weights/best.pt",
+          "P": 83.16,
+          "R": 87.94,
+          "mAP50": 92.86,
+          "mAP50_95": 92.42,
+          "per_class_AP50": {
+            "Fresh": 97.48,
+            "Stage-1": 92.51,
+            "Stage-2": 85.43,
+            "Stage-3": 96.03
+          }
+        },
+        "100": {
+          "source": "direct GPU eval of 640Grape_0YOLOv8n_base_seed100/weights/best.pt",
+          "P": 86.27,
+          "R": 86.79,
+          "mAP50": 92.98,
+          "mAP50_95": 92.63,
+          "per_class_AP50": {
+            "Fresh": 97.25,
+            "Stage-1": 92.01,
+            "Stage-2": 85.93,
+            "Stage-3": 96.73
+          }
+        },
+        "200": {
+          "source": "direct GPU eval of 640Grape_0YOLOV8_base_seed200/weights/best.pt",
+          "P": 84.89,
+          "R": 85.56,
+          "mAP50": 91.83,
+          "mAP50_95": 91.49,
+          "per_class_AP50": {
+            "Fresh": 96.0,
+            "Stage-1": 90.69,
+            "Stage-2": 84.41,
+            "Stage-3": 96.21
+          }
+        }
+      },
+      "mAP50_mean": 92.37,
+      "mAP50_std": 0.76,
+      "mAP50_95_mean": 92.03,
+      "mAP50_95_std": 0.72,
+      "P_mean": 83.38,
+      "P_std": 2.23,
+      "R_mean": 88.42,
+      "R_std": 2.58,
+      "Stage2_AP50_mean": 84.87,
+      "Stage2_AP50_std": 0.99,
+      "paired_subset_0_90_200": {
+        "mAP50_mean": 92.01,
+        "mAP50_std": 0.8,
+        "mAP50_95_mean": 91.7,
+        "mAP50_95_std": 0.78,
+        "Stage2_AP50_mean": 84.33,
+        "Stage2_AP50_std": 0.91
+      }
+    },
+    "CA": {
+      "n": 3,
+      "seeds": [
+        0,
+        90,
+        200
+      ],
+      "per_seed": {
+        "0": {
+          "source": "frozen all_models_summary.json (pre-2026-11-08)",
+          "P": 85.41,
+          "R": 92.03,
+          "mAP50": 95.45,
+          "mAP50_95": 95.29,
+          "per_class_AP50": {
+            "Fresh": 98.42,
+            "Stage-1": 95.66,
+            "Stage-2": 90.72,
+            "Stage-3": 96.99
+          }
+        },
+        "90": {
+          "source": "direct GPU eval of 640Grape_0YOLOv8n_CA_seed90/weights/best.pt",
+          "P": 88.46,
+          "R": 89.36,
+          "mAP50": 93.71,
+          "mAP50_95": 93.46,
+          "per_class_AP50": {
+            "Fresh": 97.17,
+            "Stage-1": 92.17,
+            "Stage-2": 89.6,
+            "Stage-3": 95.91
+          }
+        },
+        "200": {
+          "source": "direct GPU eval of 640Grape_0YOLOv8n_CA_seed200/weights/best.pt",
+          "P": 86.07,
+          "R": 88.43,
+          "mAP50": 93.15,
+          "mAP50_95": 92.8,
+          "per_class_AP50": {
+            "Fresh": 96.49,
+            "Stage-1": 93.52,
+            "Stage-2": 87.52,
+            "Stage-3": 95.08
+          }
+        }
+      },
+      "mAP50_mean": 94.1,
+      "mAP50_std": 1.2,
+      "mAP50_95_mean": 93.85,
+      "mAP50_95_std": 1.29,
+      "P_mean": 86.65,
+      "P_std": 1.6,
+      "R_mean": 89.94,
+      "R_std": 1.87,
+      "Stage2_AP50_mean": 89.28,
+      "Stage2_AP50_std": 1.62,
+      "paired_vs_base_mAP50": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          4.14,
+          0.83,
+          1.32
+        ],
+        "mean": 2.1,
+        "std": 1.79,
+        "t": 2.03,
+        "p": 0.1791,
+        "ci95": [
+          -2.34,
+          6.53
+        ]
+      },
+      "paired_vs_base_mAP50_95": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          4.24,
+          0.89,
+          1.31
+        ],
+        "mean": 2.15,
+        "std": 1.83,
+        "t": 2.04,
+        "p": 0.1785,
+        "ci95": [
+          -2.39,
+          6.68
+        ]
+      },
+      "paired_vs_base_Stage2": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          7.33,
+          4.4,
+          3.11
+        ],
+        "mean": 4.95,
+        "std": 2.16,
+        "t": 3.96,
+        "p": 0.0582,
+        "ci95": [
+          -0.43,
+          10.32
+        ]
+      },
+      "paired_vs_preceding_mAP50": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          4.14,
+          0.83,
+          1.32
+        ],
+        "mean": 2.1,
+        "std": 1.79,
+        "t": 2.03,
+        "p": 0.1791,
+        "ci95": [
+          -2.34,
+          6.53
+        ]
+      }
+    },
+    "CA+ECA": {
+      "n": 3,
+      "seeds": [
+        0,
+        90,
+        200
+      ],
+      "per_seed": {
+        "0": {
+          "source": "frozen all_models_summary.json (pre-2026-11-08)",
+          "P": 85.41,
+          "R": 92.06,
+          "mAP50": 93.78,
+          "mAP50_95": 93.5,
+          "per_class_AP50": {
+            "Fresh": 97.53,
+            "Stage-1": 93.92,
+            "Stage-2": 87.73,
+            "Stage-3": 95.93
+          }
+        },
+        "90": {
+          "source": "direct GPU eval of 640Grape_0YOLOv8n_CA_ECA_NoADD_seed90/weights/best.pt (SPPF_ECA shortcut=False)",
+          "P": 83.3,
+          "R": 88.25,
+          "mAP50": 92.96,
+          "mAP50_95": 92.65,
+          "per_class_AP50": {
+            "Fresh": 97.26,
+            "Stage-1": 93.27,
+            "Stage-2": 85.35,
+            "Stage-3": 95.97
+          }
+        },
+        "200": {
+          "source": "direct GPU eval of 640Grape_0YOLOv8n_CA_ECA_NoADD_seed200/weights/best.pt (SPPF_ECA shortcut=False)",
+          "P": 84.37,
+          "R": 87.51,
+          "mAP50": 92.91,
+          "mAP50_95": 92.66,
+          "per_class_AP50": {
+            "Fresh": 97.11,
+            "Stage-1": 92.48,
+            "Stage-2": 86.05,
+            "Stage-3": 96.0
+          }
+        }
+      },
+      "mAP50_mean": 93.22,
+      "mAP50_std": 0.49,
+      "mAP50_95_mean": 92.94,
+      "mAP50_95_std": 0.49,
+      "P_mean": 84.36,
+      "P_std": 1.06,
+      "R_mean": 89.27,
+      "R_std": 2.44,
+      "Stage2_AP50_mean": 86.38,
+      "Stage2_AP50_std": 1.22,
+      "paired_vs_base_mAP50": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          2.47,
+          0.08,
+          1.08
+        ],
+        "mean": 1.21,
+        "std": 1.2,
+        "t": 1.75,
+        "p": 0.2229,
+        "ci95": [
+          -1.77,
+          4.19
+        ],
+        "dz": 1.01,
+        "p_bonf3": 0.6687
+      },
+      "paired_vs_base_mAP50_95": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          2.45,
+          0.08,
+          1.17
+        ],
+        "mean": 1.23,
+        "std": 1.19,
+        "t": 1.8,
+        "p": 0.2135,
+        "ci95": [
+          -1.71,
+          4.18
+        ],
+        "dz": 1.04
+      },
+      "paired_vs_base_Stage2": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          4.34,
+          0.15,
+          1.64
+        ],
+        "mean": 2.04,
+        "std": 2.12,
+        "t": 1.67,
+        "p": 0.2376,
+        "ci95": [
+          -3.23,
+          7.32
+        ],
+        "dz": 0.96
+      },
+      "paired_vs_preceding_mAP50": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          -1.67,
+          -0.75,
+          -0.24
+        ],
+        "mean": -0.89,
+        "std": 0.72,
+        "t": -2.12,
+        "p": 0.1682,
+        "ci95": [
+          -2.69,
+          0.91
+        ],
+        "dz": -1.22
+      }
+    },
+    "CA+ECA+LSK": {
+      "n": 3,
+      "seeds": [
+        0,
+        90,
+        200
+      ],
+      "per_seed": {
+        "0": {
+          "source": "frozen all_models_summary.json (pre-2026-11-08)",
+          "P": 89.11,
+          "R": 91.83,
+          "mAP50": 96.0,
+          "mAP50_95": 95.84,
+          "per_class_AP50": {
+            "Fresh": 98.16,
+            "Stage-1": 95.84,
+            "Stage-2": 92.66,
+            "Stage-3": 97.36
+          }
+        },
+        "90": {
+          "source": "direct GPU eval of 640Grape_0YOLOv8n_CA_ECA_LSK_seed90/weights/best.pt",
+          "P": 90.57,
+          "R": 91.45,
+          "mAP50": 96.28,
+          "mAP50_95": 95.98,
+          "per_class_AP50": {
+            "Fresh": 98.45,
+            "Stage-1": 96.25,
+            "Stage-2": 92.74,
+            "Stage-3": 97.67
+          }
+        },
+        "200": {
+          "source": "direct GPU eval of 640Grape_0YOLOv8n_CA_ECA_LSK_seed200/weights/best.pt",
+          "P": 89.77,
+          "R": 90.49,
+          "mAP50": 95.38,
+          "mAP50_95": 95.31,
+          "per_class_AP50": {
+            "Fresh": 98.41,
+            "Stage-1": 95.67,
+            "Stage-2": 89.65,
+            "Stage-3": 97.81
+          }
+        }
+      },
+      "mAP50_mean": 95.89,
+      "mAP50_std": 0.46,
+      "mAP50_95_mean": 95.71,
+      "mAP50_95_std": 0.35,
+      "P_mean": 89.82,
+      "P_std": 0.73,
+      "R_mean": 91.26,
+      "R_std": 0.69,
+      "Stage2_AP50_mean": 91.68,
+      "Stage2_AP50_std": 1.76,
+      "paired_vs_base_mAP50": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          4.69,
+          3.4,
+          3.55
+        ],
+        "mean": 3.88,
+        "std": 0.71,
+        "t": 9.53,
+        "p": 0.0108,
+        "ci95": [
+          2.13,
+          5.63
+        ]
+      },
+      "paired_vs_base_mAP50_95": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          4.79,
+          3.41,
+          3.82
+        ],
+        "mean": 4.01,
+        "std": 0.71,
+        "t": 9.79,
+        "p": 0.0103,
+        "ci95": [
+          2.25,
+          5.77
+        ]
+      },
+      "paired_vs_base_Stage2": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          9.27,
+          7.54,
+          5.24
+        ],
+        "mean": 7.35,
+        "std": 2.02,
+        "t": 6.3,
+        "p": 0.0243,
+        "ci95": [
+          2.33,
+          12.37
+        ]
+      },
+      "paired_vs_preceding_mAP50": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          2.22,
+          3.32,
+          2.47
+        ],
+        "mean": 2.67,
+        "std": 0.58,
+        "t": 8.02,
+        "p": 0.0152,
+        "ci95": [
+          1.24,
+          4.1
+        ],
+        "dz": 4.63
+      },
+      "paired_vs_preceding_mAP50_95": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          2.34,
+          3.33,
+          2.65
+        ],
+        "mean": 2.77,
+        "std": 0.51,
+        "t": 9.49,
+        "p": 0.0109,
+        "ci95": [
+          1.52,
+          4.03
+        ],
+        "dz": 5.48
+      },
+      "paired_vs_preceding_Stage2": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          4.93,
+          7.39,
+          3.6
+        ],
+        "mean": 5.31,
+        "std": 1.92,
+        "t": 4.78,
+        "p": 0.0411,
+        "ci95": [
+          0.53,
+          10.08
+        ],
+        "dz": 2.76
+      },
+      "paired_vs_CA_mAP50": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          0.55,
+          2.57,
+          2.23
+        ],
+        "mean": 1.78,
+        "std": 1.08,
+        "t": 2.86,
+        "p": 0.1039,
+        "ci95": [
+          -0.9,
+          4.47
+        ],
+        "dz": 1.65
+      },
+      "paired_vs_CA_Stage2": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          1.94,
+          3.14,
+          2.13
+        ],
+        "mean": 2.4,
+        "std": 0.65,
+        "t": 6.45,
+        "p": 0.0232,
+        "ci95": [
+          0.8,
+          4.01
+        ],
+        "dz": 3.73
+      }
+    }
+  },
+  "proposed_ordinal_multiseed_conf025": {
+    "0": {
+      "N_gt": 800,
+      "bg_false_positives": 93,
+      "bg_false_positives_by_pred_class": {
+        "Fresh": 7,
+        "Stage-1": 35,
+        "Stage-2": 29,
+        "Stage-3": 22
+      },
+      "gt_missed_fn": 0,
+      "top1_accuracy_pct": 89.25,
+      "balanced_accuracy_pct": 89.41,
+      "macro_f1_4class_pct": 89.28,
+      "detector_precision_conf025_pct": 79.96,
+      "macro_f1_incl_bgfp_pct": 84.55,
+      "ordinal_mae": 0.1075,
+      "severe_cross_grade_errors": 0,
+      "within_1_grade_accuracy_pct": 100.0,
+      "cohen_kappa": 0.8567,
+      "linear_weighted_kappa": 0.9135,
+      "quadratic_weighted_kappa": 0.9565,
+      "total_misclassified": 86,
+      "underestimated_count": 62,
+      "overestimated_count": 24,
+      "underestimated_share_pct": 72.1,
+      "overestimated_share_pct": 27.9,
+      "cm_rows_gt_cols_pred": [
+        [
+          182,
+          4,
+          0,
+          0
+        ],
+        [
+          17,
+          185,
+          9,
+          0
+        ],
+        [
+          0,
+          19,
+          164,
+          11
+        ],
+        [
+          0,
+          0,
+          26,
+          183
+        ]
+      ]
+    },
+    "90": {
+      "N_gt": 800,
+      "N_matched": 800,
+      "gt_missed_fn": 0,
+      "bg_false_positives": 46,
+      "bg_fp_by_class": {
+        "Fresh": 4,
+        "Stage-1": 15,
+        "Stage-2": 15,
+        "Stage-3": 12
+      },
+      "top1_accuracy_pct": 89.62,
+      "macro_f1_4class_pct": 89.72,
+      "ordinal_mae": 0.1037,
+      "severe_cross_grade_errors": 0,
+      "cohen_kappa": 0.8616,
+      "linear_weighted_kappa": 0.9161,
+      "quadratic_weighted_kappa": 0.9576,
+      "total_misclassified": 83,
+      "underestimated_count": 53,
+      "overestimated_count": 30,
+      "underestimated_share_pct": 63.9,
+      "iou_mean": 0.9896,
+      "iou_ge_095_pct": 98.38,
+      "cm_rows_gt_cols_pred": [
+        [
+          179,
+          7,
+          0,
+          0
+        ],
+        [
+          11,
+          187,
+          13,
+          0
+        ],
+        [
+          0,
+          17,
+          167,
+          10
+        ],
+        [
+          0,
+          0,
+          25,
+          184
+        ]
+      ]
+    },
+    "200": {
+      "N_gt": 800,
+      "N_matched": 800,
+      "gt_missed_fn": 0,
+      "bg_false_positives": 40,
+      "bg_fp_by_class": {
+        "Fresh": 2,
+        "Stage-1": 11,
+        "Stage-2": 22,
+        "Stage-3": 5
+      },
+      "top1_accuracy_pct": 90.0,
+      "macro_f1_4class_pct": 90.07,
+      "ordinal_mae": 0.1,
+      "severe_cross_grade_errors": 0,
+      "cohen_kappa": 0.8666,
+      "linear_weighted_kappa": 0.9189,
+      "quadratic_weighted_kappa": 0.9589,
+      "total_misclassified": 80,
+      "underestimated_count": 64,
+      "overestimated_count": 16,
+      "underestimated_share_pct": 80.0,
+      "iou_mean": 0.9907,
+      "iou_ge_095_pct": 99.38,
+      "cm_rows_gt_cols_pred": [
+        [
+          181,
+          5,
+          0,
+          0
+        ],
+        [
+          11,
+          194,
+          6,
+          0
+        ],
+        [
+          0,
+          24,
+          165,
+          5
+        ],
+        [
+          0,
+          0,
+          29,
+          180
+        ]
+      ]
+    }
+  },
+  "archived_shortcut_true": {
+    "note": "Archived legacy CA+ECA seeds 90/200 erroneously trained with SPPF_ECA(shortcut=True) prior to 2026-12-25 strict NoADD retrain.",
+    "val_parity_check": {
+      "640Grape_0YOLOv8n_CA_ECA_seed90": {
+        "recomputed_val_mAP50": 94.7,
+        "recorded_csv_val_mAP50": 94.71,
+        "diff_pp": -0.01,
+        "recomputed_val_mAP50_95": 94.52
+      },
+      "640Grape_0YOLOv8n_CA_ECA_seed200": {
+        "recomputed_val_mAP50": 94.57,
+        "recorded_csv_val_mAP50": 94.57,
+        "diff_pp": 0.0,
+        "recomputed_val_mAP50_95": 94.29
+      }
+    },
+    "CA+ECA": {
+      "n": 3,
+      "seeds": [
+        0,
+        90,
+        200
+      ],
+      "per_seed": {
+        "0": {
+          "source": "frozen all_models_summary.json (pre-2026-11-08)",
+          "P": 85.41,
+          "R": 92.06,
+          "mAP50": 93.78,
+          "mAP50_95": 93.5,
+          "per_class_AP50": {
+            "Fresh": 97.53,
+            "Stage-1": 93.92,
+            "Stage-2": 87.73,
+            "Stage-3": 95.93
+          }
+        },
+        "90": {
+          "source": "direct GPU eval of 640Grape_0YOLOv8n_CA_ECA_seed90/weights/best.pt",
+          "P": 87.15,
+          "R": 89.91,
+          "mAP50": 93.94,
+          "mAP50_95": 93.67,
+          "per_class_AP50": {
+            "Fresh": 97.17,
+            "Stage-1": 94.97,
+            "Stage-2": 87.7,
+            "Stage-3": 95.93
+          }
+        },
+        "200": {
+          "source": "direct GPU eval of 640Grape_0YOLOv8n_CA_ECA_seed200/weights/best.pt",
+          "P": 85.58,
+          "R": 88.42,
+          "mAP50": 93.86,
+          "mAP50_95": 93.6,
+          "per_class_AP50": {
+            "Fresh": 97.34,
+            "Stage-1": 93.92,
+            "Stage-2": 88.02,
+            "Stage-3": 96.17
+          }
+        }
+      },
+      "mAP50_mean": 93.86,
+      "mAP50_std": 0.08,
+      "mAP50_95_mean": 93.59,
+      "mAP50_95_std": 0.09,
+      "P_mean": 86.05,
+      "P_std": 0.96,
+      "R_mean": 90.13,
+      "R_std": 1.83,
+      "Stage2_AP50_mean": 87.82,
+      "Stage2_AP50_std": 0.18,
+      "paired_vs_base_mAP50": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          2.47,
+          1.06,
+          2.03
+        ],
+        "mean": 1.85,
+        "std": 0.72,
+        "t": 4.45,
+        "p": 0.047,
+        "ci95": [
+          0.06,
+          3.65
+        ]
+      },
+      "paired_vs_base_mAP50_95": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          2.45,
+          1.1,
+          2.11
+        ],
+        "mean": 1.89,
+        "std": 0.7,
+        "t": 4.65,
+        "p": 0.0432,
+        "ci95": [
+          0.14,
+          3.63
+        ]
+      },
+      "paired_vs_base_Stage2": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          4.34,
+          2.5,
+          3.61
+        ],
+        "mean": 3.48,
+        "std": 0.93,
+        "t": 6.51,
+        "p": 0.0228,
+        "ci95": [
+          1.18,
+          5.78
+        ]
+      },
+      "paired_vs_preceding_mAP50": {
+        "seeds": [
+          0,
+          90,
+          200
+        ],
+        "diffs": [
+          -1.67,
+          0.23,
+          0.71
+        ],
+        "mean": -0.24,
+        "std": 1.26,
+        "t": -0.33,
+        "p": 0.7696,
+        "ci95": [
+          -3.37,
+          2.88
+        ]
+      }
+    },
+    "CA+ECA+LSK_paired_vs_preceding_mAP50": {
+      "seeds": [
+        0,
+        90,
+        200
+      ],
+      "diffs": [
+        2.22,
+        2.34,
+        1.52
+      ],
+      "mean": 2.03,
+      "std": 0.44,
+      "t": 7.93,
+      "p": 0.0155,
+      "ci95": [
+        0.93,
+        3.13
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "note": "Disentangles cross-network BN feature-norm scaling from intrinsic SPPF spherical dispersion and within-network multi-domain spread.",
+  "elapsed_sec": 191.2,
+  "singleA_model_on_A_train_sub800": {
+    "n": 800,
+    "raw_cov_trace": 5.0406,
+    "mean_l2_norm": 2.5835,
+    "std_l2_norm": 0.7139,
+    "mean_sq_l2_norm": 7.1835,
+    "l2_normalized_cov_trace": 0.688646,
+    "scale_normalized_trace_ratio": 0.701688
+  },
+  "multiABC_model_within_network": {
+    "A_train_2800": {
+      "n": 2800,
+      "raw_cov_trace": 2.964,
+      "mean_l2_norm": 1.9867,
+      "std_l2_norm": 0.4019,
+      "mean_sq_l2_norm": 4.1085,
+      "l2_normalized_cov_trace": 0.720045,
+      "scale_normalized_trace_ratio": 0.721441
+    },
+    "B_train_2800": {
+      "n": 2800,
+      "raw_cov_trace": 2.9677,
+      "mean_l2_norm": 1.9699,
+      "std_l2_norm": 0.4023,
+      "mean_sq_l2_norm": 4.0421,
+      "l2_normalized_cov_trace": 0.73205,
+      "scale_normalized_trace_ratio": 0.734196
+    },
+    "C_train_2800": {
+      "n": 2800,
+      "raw_cov_trace": 3.1505,
+      "mean_l2_norm": 2.0443,
+      "std_l2_norm": 0.4241,
+      "mean_sq_l2_norm": 4.3592,
+      "l2_normalized_cov_trace": 0.718358,
+      "scale_normalized_trace_ratio": 0.722738
+    },
+    "ABC_train_8400": {
+      "n": 8400,
+      "raw_cov_trace": 3.035,
+      "mean_l2_norm": 2.0003,
+      "std_l2_norm": 0.4107,
+      "mean_sq_l2_norm": 4.1699,
+      "l2_normalized_cov_trace": 0.725262,
+      "scale_normalized_trace_ratio": 0.727834
+    },
+    "same_net_ABC_over_A_raw_trace_ratio": 1.024,
+    "same_net_ABC_over_A_l2_trace_ratio": 1.0072
+  },
+  "cross_network_comparison_MultiABC_vs_SingleA": {
+    "raw_trace_ratio": 0.6021,
+    "mean_l2_norm_ratio": 0.7743,
+    "mean_sq_l2_norm_ratio": 0.5805,
+    "l2_normalized_trace_ratio": 1.0532,
+    "scale_normalized_trace_ratio_compare": 1.0373
+  },
+  "maha_scale_invariance_check": {
+    "raw_sppf_maha": {
+      "auroc_vs_S": 1.0,
+      "auroc_vs_field": 1.0
+    },
+    "l2_normalized_sppf_maha": {
+      "auroc_vs_S": 1.0,
+      "auroc_vs_field": 1.0
+    }
+  }
+}

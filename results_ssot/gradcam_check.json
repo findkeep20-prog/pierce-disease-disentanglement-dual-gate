@@ -1,0 +1,37 @@
+{
+ "target_layer": "Detect 输入 P3 特征(80x80)",
+ "checks": [
+  {
+   "class": "Fresh",
+   "file": "Fresh_64.jpg",
+   "score": 0.987,
+   "hot_pixels": 1050,
+   "hot_ratio_in_gt_box": 0.697,
+   "centroid_in_gt_box": true
+  },
+  {
+   "class": "Stage-1",
+   "file": "Stage-1_697.jpg",
+   "score": 0.996,
+   "hot_pixels": 6250,
+   "hot_ratio_in_gt_box": 0.904,
+   "centroid_in_gt_box": true
+  },
+  {
+   "class": "Stage-2",
+   "file": "Stage-2_685.jpg",
+   "score": 0.899,
+   "hot_pixels": 2054,
+   "hot_ratio_in_gt_box": 0.799,
+   "centroid_in_gt_box": true
+  },
+  {
+   "class": "Stage-3",
+   "file": "Stage-3_600.jpg",
+   "score": 0.976,
+   "hot_pixels": 4133,
+   "hot_ratio_in_gt_box": 1.0,
+   "centroid_in_gt_box": true
+  }
+ ]
+}

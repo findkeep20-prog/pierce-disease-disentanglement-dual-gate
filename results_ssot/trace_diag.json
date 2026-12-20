@@ -1,0 +1,282 @@
+{
+ "ablation": {
+  "YOLOv8n基线": {
+   "run": "640Grape_0YOLO8_SGD_A",
+   "best_epoch": 273,
+   "P": 86.093,
+   "R": 89.857,
+   "m50": 92.805,
+   "m": 92.379
+  },
+  "+C2fCA": {
+   "run": "640Grape_0YOLO8_C2fCA_NoADD",
+   "best_epoch": 276,
+   "P": 88.894,
+   "R": 91.922,
+   "m50": 95.274,
+   "m": 95.025
+  },
+  "+C2fCA+ECA": {
+   "run": "640Grape_0YOLO8_C2fCA_ECA_SGD_NoADD",
+   "best_epoch": 250,
+   "P": 86.869,
+   "R": 92.67,
+   "m50": 96.306,
+   "m": 96.062
+  },
+  "+C2fCA+ECA+LSK(本文)": {
+   "run": "640Grape_0YOLO8_C2FCA_ECA_2LSKP4_SGD_NoADD",
+   "best_epoch": 276,
+   "P": 90.187,
+   "R": 94.038,
+   "m50": 96.729,
+   "m": 96.679
+  }
+ },
+ "compare": {
+  "YOLOv5s": {
+   "run": "640Grape_0YOLOv5s_SGD_NoADD",
+   "best_epoch": 201,
+   "P": 86.581,
+   "R": 91.501,
+   "m50": 94.24,
+   "m": 93.812
+  },
+  "YOLOv8n": {
+   "run": "640Grape_0YOLO8_SGD_A",
+   "best_epoch": 273,
+   "P": 86.093,
+   "R": 89.857,
+   "m50": 92.805,
+   "m": 92.379
+  },
+  "YOLOv10n": {
+   "run": "640Grape_0YOLOv10n_SGD_NoADD",
+   "best_epoch": 273,
+   "P": 84.917,
+   "R": 89.512,
+   "m50": 91.22,
+   "m": 90.794
+  },
+  "YOLO11n": {
+   "run": "640Grape_0YOLO11n_SGD_NoADD",
+   "best_epoch": 245,
+   "P": 86.697,
+   "R": 95.293,
+   "m50": 96.341,
+   "m": 96.045
+  },
+  "YOLO26n": {
+   "run": "640Grape_0YOLO26n_SGD_NoADD",
+   "best_epoch": 276,
+   "P": 86.975,
+   "R": 95.631,
+   "m50": 96.256,
+   "m": 95.64
+  }
+ },
+ "lsk_pos": {
+  "LSK-S@P3": {
+   "run": "640Grape_0YOLO8_CA_ECA_LSKP3_SGD_NoADD",
+   "best_epoch": 225,
+   "P": 92.5,
+   "R": 89.286,
+   "m50": 96.745,
+   "m": 96.419
+  },
+  "LSK-S@P4": {
+   "run": "640Grape_0YOLO8_CA_ECA_LSKP4_SGD_NoADD",
+   "best_epoch": 301,
+   "P": 90.318,
+   "R": 93.264,
+   "m50": 96.426,
+   "m": 96.108
+  },
+  "LSK-S@P5": {
+   "run": "640Grape_0YOLO8_CA_ECA_LSKP5_SGD_NoADD",
+   "best_epoch": 272,
+   "P": 87.124,
+   "R": 94.138,
+   "m50": 95.55,
+   "m": 95.139
+  },
+  "LSK@P4+P3(双插入)": {
+   "run": "640Grape_0YOLO8_C2FCA_ECA_2LSKP4P3_SGD_NoADD",
+   "best_epoch": 255,
+   "P": 88.944,
+   "R": 91.859,
+   "m50": 94.915,
+   "m": 94.7
+  },
+  "LSK@P4(本文)": {
+   "run": "640Grape_0YOLO8_C2FCA_ECA_2LSKP4_SGD_NoADD",
+   "best_epoch": 276,
+   "P": 90.187,
+   "R": 94.038,
+   "m50": 96.729,
+   "m": 96.679
+  }
+ },
+ "first95": {
+  "YOLOv8n基线": {
+   "raw": null,
+   "causal_smooth": null,
+   "center_smooth": null
+  },
+  "+C2fCA": {
+   "raw": 248,
+   "causal_smooth": 277,
+   "center_smooth": 273
+  },
+  "+C2fCA+ECA": {
+   "raw": 165,
+   "causal_smooth": 189,
+   "center_smooth": 185
+  },
+  "+C2fCA+ECA+LSK(本文)": {
+   "raw": 166,
+   "causal_smooth": 177,
+   "center_smooth": 173
+  }
+ },
+ "losses": {
+  "YOLOv8n基线": {
+   "train_cls_first": 0.2489,
+   "train_cls_last": 0.1076,
+   "val_cls_first": 0.38774,
+   "val_cls_last": 0.39544,
+   "val_box_first": 0.09056,
+   "val_box_last": 0.09065,
+   "cols": [
+    "train/box_loss",
+    "train/cls_loss",
+    "train/dfl_loss",
+    "val/box_loss",
+    "val/cls_loss",
+    "val/dfl_loss"
+   ]
+  },
+  "+C2fCA": {
+   "train_cls_first": 0.30209,
+   "train_cls_last": 0.10825,
+   "val_cls_first": 0.3476,
+   "val_cls_last": 0.353,
+   "val_box_first": 0.08386,
+   "val_box_last": 0.085,
+   "cols": [
+    "train/box_loss",
+    "train/cls_loss",
+    "train/dfl_loss",
+    "val/box_loss",
+    "val/cls_loss",
+    "val/dfl_loss"
+   ]
+  },
+  "+C2fCA+ECA": {
+   "train_cls_first": 0.2331,
+   "train_cls_last": 0.09416,
+   "val_cls_first": 0.29829,
+   "val_cls_last": 0.29558,
+   "val_box_first": 0.08708,
+   "val_box_last": 0.08872,
+   "cols": [
+    "train/box_loss",
+    "train/cls_loss",
+    "train/dfl_loss",
+    "val/box_loss",
+    "val/cls_loss",
+    "val/dfl_loss"
+   ]
+  },
+  "+C2fCA+ECA+LSK(本文)": {
+   "train_cls_first": 0.27748,
+   "train_cls_last": 0.10042,
+   "val_cls_first": 0.27543,
+   "val_cls_last": 0.2747,
+   "val_box_first": 0.06781,
+   "val_box_last": 0.06994,
+   "cols": [
+    "train/box_loss",
+    "train/cls_loss",
+    "train/dfl_loss",
+    "val/box_loss",
+    "val/cls_loss",
+    "val/dfl_loss"
+   ]
+  }
+ },
+ "loss_columns": [
+  "train/box_loss",
+  "train/cls_loss",
+  "train/dfl_loss",
+  "val/box_loss",
+  "val/cls_loss",
+  "val/dfl_loss"
+ ],
+ "model_stats": {
+  "YOLOv8n基线": {
+   "run": "640Grape_0YOLO8_SGD_A",
+   "params": 3011628,
+   "params_M": 3.0116,
+   "params_requires_grad": 0,
+   "GFLOPs": 8.197,
+   "reg_max": 16
+  },
+  "+C2fCA": {
+   "run": "640Grape_0YOLO8_C2fCA_NoADD",
+   "params": 3037100,
+   "params_M": 3.0371,
+   "params_requires_grad": 0,
+   "GFLOPs": 8.264,
+   "reg_max": 16
+  },
+  "+C2fCA+ECA": {
+   "run": "640Grape_0YOLO8_C2fCA_ECA_SGD_NoADD",
+   "params": 3037105,
+   "params_M": 3.0371,
+   "params_requires_grad": 0,
+   "GFLOPs": 8.266,
+   "reg_max": 16
+  },
+  "+C2fCA+ECA+LSK(本文)": {
+   "run": "640Grape_0YOLO8_C2FCA_ECA_2LSKP4_SGD_NoADD",
+   "params": 3089399,
+   "params_M": 3.0894,
+   "params_requires_grad": 0,
+   "GFLOPs": 8.434,
+   "reg_max": 16
+  },
+  "YOLOv5s": {
+   "run": "640Grape_0YOLOv5s_SGD_NoADD",
+   "params": 9123740,
+   "params_M": 9.1237,
+   "params_requires_grad": 0,
+   "GFLOPs": 24.05,
+   "reg_max": 16
+  },
+  "YOLOv10n": {
+   "run": "640Grape_0YOLOv10n_SGD_NoADD",
+   "params": 2708600,
+   "params_M": 2.7086,
+   "params_requires_grad": 0,
+   "GFLOPs": 8.399,
+   "reg_max": 16
+  },
+  "YOLO11n": {
+   "run": "640Grape_0YOLO11n_SGD_NoADD",
+   "params": 2590620,
+   "params_M": 2.5906,
+   "params_requires_grad": 0,
+   "GFLOPs": 6.444,
+   "reg_max": 16
+  },
+  "YOLO26n": {
+   "run": "640Grape_0YOLO26n_SGD_NoADD",
+   "params": 2505360,
+   "params_M": 2.5054,
+   "params_requires_grad": 0,
+   "GFLOPs": 5.778,
+   "reg_max": 1
+  }
+ }
+}

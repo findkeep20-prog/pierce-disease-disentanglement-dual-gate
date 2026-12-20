@@ -1,0 +1,24 @@
+{
+ "run": "640Grape_0RetinaNet-R50_SGD_NoADD",
+ "arch": "retinanet_resnet50_fpn",
+ "family": "retinanet",
+ "label_offset": 0,
+ "imgsz": 640,
+ "split": "valid",
+ "weights": "best.pt",
+ "ckpt_epoch": 300,
+ "P": 0.8939,
+ "R": 0.9418,
+ "mAP50": 0.9581,
+ "mAP50-95": 0.9529,
+ "per_class_AP50": {
+  "Fresh": 0.9845,
+  "Stage-1": 0.9462,
+  "Stage-2": 0.9319,
+  "Stage-3": 0.9701
+ },
+ "eval_conf": 0.001,
+ "eval_iou": 0.7,
+ "max_det": 300,
+ "speed": {}
+}

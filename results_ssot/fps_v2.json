@@ -1,0 +1,107 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+ "n_images": 200,
+ "repeats": 3,
+ "warmup": 50,
+ "protocol": {
+  "imgsz": 640,
+  "conf": 0.25,
+  "iou": 0.7,
+  "max_det": 300
+ },
+ "results": [
+  {
+   "name": "本文",
+   "run": "640Grape_0YOLO8_C2FCA_ECA_2LSKP4_SGD_NoADD",
+   "sppf_eca": 1,
+   "ms_per_image": 11.11,
+   "fps": 90.04,
+   "ms_all": [
+    11.04,
+    11.11,
+    11.13
+   ],
+   "ms_std": 0.04,
+   "ms_min": 11.04,
+   "ms_max": 11.13,
+   "repeats": 3,
+   "n_images": 200,
+   "protocol": {
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.7,
+    "max_det": 300
+   }
+  },
+  {
+   "name": "基线",
+   "run": "640Grape_0YOLO8_SGD_A",
+   "sppf_eca": 0,
+   "ms_per_image": 6.37,
+   "fps": 157.04,
+   "ms_all": [
+    6.23,
+    6.39,
+    6.37
+   ],
+   "ms_std": 0.07,
+   "ms_min": 6.23,
+   "ms_max": 6.39,
+   "repeats": 3,
+   "n_images": 200,
+   "protocol": {
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.7,
+    "max_det": 300
+   }
+  },
+  {
+   "name": "YOLO11n",
+   "run": "640Grape_0YOLO11n_SGD_NoADD",
+   "sppf_eca": 0,
+   "ms_per_image": 8.25,
+   "fps": 121.24,
+   "ms_all": [
+    8.04,
+    8.25,
+    8.34
+   ],
+   "ms_std": 0.12,
+   "ms_min": 8.04,
+   "ms_max": 8.34,
+   "repeats": 3,
+   "n_images": 200,
+   "protocol": {
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.7,
+    "max_det": 300
+   }
+  },
+  {
+   "name": "YOLO26n",
+   "run": "640Grape_0YOLO26n_SGD_NoADD",
+   "sppf_eca": 0,
+   "ms_per_image": 9.21,
+   "fps": 108.54,
+   "ms_all": [
+    9.21,
+    9.21,
+    9.11
+   ],
+   "ms_std": 0.05,
+   "ms_min": 9.11,
+   "ms_max": 9.21,
+   "repeats": 3,
+   "n_images": 200,
+   "protocol": {
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.7,
+    "max_det": 300
+   }
+  }
+ ],
+ "note": "受控测速: 预解码入内存、预热后连续多轮取中位数; 与旧版单次测量不可直接混用"
+}

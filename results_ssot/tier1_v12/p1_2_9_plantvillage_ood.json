@@ -1,0 +1,1125 @@
+{
+  "experiment": "P1-2_P1-9_plantvillage_cross_disease_semantic_ood",
+  "protocol": {
+    "checkpoint": "checkpoints/yolov8n_ca_eca_lsk_multiABC_seed0.pt",
+    "gates_evaluated": "Paper existing Global SPPF S_maha (block 9 GAP, lambda=0.1, fitted on ABC_train N=8,400) and Pre-NMS S_conf (plus S_maha_cls, S_ene, S_ent)",
+    "preprocessing": "Square 640x640 gray-padded (114, 114, 114) PIL BILINEAR letterbox (identical to p0_multiabc_ood.json)",
+    "id_calibration": "95% ID validation quantile (5th percentile of score) on ABC_valid (N=1,200); AUROC vs ABC_test (N=2,400)",
+    "plantvillage_root": "raw_data/PlantVillage-Dataset/raw/color",
+    "ood_classes": [
+      "Grape___Black_rot",
+      "Grape___Esca_(Black_Measles)",
+      "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)"
+    ],
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "elapsed_sec": 264.8
+  },
+  "id_threshold_parity_vs_p0_multiabc_ood": {
+    "neg_maha": {
+      "ref_thr95": -156.2652,
+      "recomputed_thr95": -156.2652,
+      "diff": -0.0,
+      "id_test_coverage_pct": 94.17
+    },
+    "neg_maha_cls": {
+      "ref_thr95": -202.8131,
+      "recomputed_thr95": -202.8131,
+      "diff": 0.0,
+      "id_test_coverage_pct": 93.62
+    },
+    "max_conf": {
+      "ref_thr95": 0.7623,
+      "recomputed_thr95": 0.7623,
+      "diff": 0.0,
+      "id_test_coverage_pct": 94.79
+    },
+    "neg_energy": {
+      "ref_thr95": 1.2044,
+      "recomputed_thr95": 1.2044,
+      "diff": 0.0,
+      "id_test_coverage_pct": 94.83
+    },
+    "neg_entropy": {
+      "ref_thr95": -0.4349,
+      "recomputed_thr95": -0.4349,
+      "diff": -0.0,
+      "id_test_coverage_pct": 94.5
+    }
+  },
+  "multiabc_id_ABC_regime": {
+    "Grape___Black_rot": {
+      "n_images": 1180,
+      "scores": {
+        "neg_maha": {
+          "thr95_id_valid": -156.2652,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1180,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.69,
+            100.0
+          ],
+          "score_mean": -1314.7341,
+          "score_median": -1292.4996,
+          "score_q25": -1422.7959,
+          "score_q75": -1190.8994
+        },
+        "neg_maha_cls": {
+          "thr95_id_valid": -202.8131,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1180,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.69,
+            100.0
+          ],
+          "score_mean": -1889.1518,
+          "score_median": -1858.7603,
+          "score_q25": -2043.8009,
+          "score_q75": -1710.6654
+        },
+        "max_conf": {
+          "thr95_id_valid": 0.7623,
+          "auroc_vs_id_test": 0.9427,
+          "reject_count": 586,
+          "reject_rate_pct": 49.66,
+          "reject_rate_ci95_pct": [
+            46.77,
+            52.55
+          ],
+          "score_mean": 0.6984,
+          "score_median": 0.7641,
+          "score_q25": 0.5675,
+          "score_q75": 0.8692
+        },
+        "neg_energy": {
+          "thr95_id_valid": 1.2044,
+          "auroc_vs_id_test": 0.9449,
+          "reject_count": 593,
+          "reject_rate_pct": 50.25,
+          "reject_rate_ci95_pct": [
+            47.36,
+            53.15
+          ],
+          "score_mean": 1.1087,
+          "score_median": 1.1927,
+          "score_q25": 0.4084,
+          "score_q75": 1.8966
+        },
+        "neg_entropy": {
+          "thr95_id_valid": -0.4349,
+          "auroc_vs_id_test": 0.8822,
+          "reject_count": 403,
+          "reject_rate_pct": 34.15,
+          "reject_rate_ci95_pct": [
+            31.45,
+            36.94
+          ],
+          "score_mean": -0.3514,
+          "score_median": -0.2555,
+          "score_q25": -0.5522,
+          "score_q75": -0.0943
+        }
+      },
+      "dual_gate_global_maha_or_conf": {
+        "reject_count": 1180,
+        "reject_rate_pct": 100.0,
+        "reject_rate_ci95_pct": [
+          99.69,
+          100.0
+        ]
+      },
+      "s_conf_operating_stats": {
+        "pct_ge_025": 96.44,
+        "pct_ge_050": 80.76,
+        "pct_ge_thr95_leaked": 50.34,
+        "count_ge_thr95_leaked": 594
+      },
+      "misclassified_stage_dist_all": {
+        "n": 1180,
+        "counts": {
+          "Fresh": 7,
+          "Stage-1": 13,
+          "Stage-2": 26,
+          "Stage-3": 1134
+        },
+        "pct": {
+          "Fresh": 0.59,
+          "Stage-1": 1.1,
+          "Stage-2": 2.2,
+          "Stage-3": 96.1
+        }
+      },
+      "misclassified_stage_dist_conf_ge_025": {
+        "n": 1138,
+        "counts": {
+          "Fresh": 7,
+          "Stage-1": 10,
+          "Stage-2": 24,
+          "Stage-3": 1097
+        },
+        "pct": {
+          "Fresh": 0.62,
+          "Stage-1": 0.88,
+          "Stage-2": 2.11,
+          "Stage-3": 96.4
+        }
+      },
+      "misclassified_stage_dist_gate2_accepted_leaked": {
+        "n": 594,
+        "counts": {
+          "Fresh": 0,
+          "Stage-1": 0,
+          "Stage-2": 1,
+          "Stage-3": 593
+        },
+        "pct": {
+          "Fresh": 0.0,
+          "Stage-1": 0.0,
+          "Stage-2": 0.17,
+          "Stage-3": 99.83
+        }
+      }
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "n_images": 1383,
+      "scores": {
+        "neg_maha": {
+          "thr95_id_valid": -156.2652,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1383,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.73,
+            100.0
+          ],
+          "score_mean": -1404.0239,
+          "score_median": -1384.444,
+          "score_q25": -1526.4681,
+          "score_q75": -1263.0678
+        },
+        "neg_maha_cls": {
+          "thr95_id_valid": -202.8131,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1383,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.73,
+            100.0
+          ],
+          "score_mean": -2016.6164,
+          "score_median": -1983.7252,
+          "score_q25": -2202.5607,
+          "score_q75": -1806.484
+        },
+        "max_conf": {
+          "thr95_id_valid": 0.7623,
+          "auroc_vs_id_test": 0.9007,
+          "reject_count": 383,
+          "reject_rate_pct": 27.69,
+          "reject_rate_ci95_pct": [
+            25.35,
+            30.13
+          ],
+          "score_mean": 0.794,
+          "score_median": 0.8819,
+          "score_q25": 0.7357,
+          "score_q75": 0.9332
+        },
+        "neg_energy": {
+          "thr95_id_valid": 1.2044,
+          "auroc_vs_id_test": 0.9022,
+          "reject_count": 387,
+          "reject_rate_pct": 27.98,
+          "reject_rate_ci95_pct": [
+            25.63,
+            30.43
+          ],
+          "score_mean": 1.7206,
+          "score_median": 2.0121,
+          "score_q25": 1.0383,
+          "score_q75": 2.6373
+        },
+        "neg_entropy": {
+          "thr95_id_valid": -0.4349,
+          "auroc_vs_id_test": 0.7134,
+          "reject_count": 181,
+          "reject_rate_pct": 13.09,
+          "reject_rate_ci95_pct": [
+            11.35,
+            14.98
+          ],
+          "score_mean": -0.1682,
+          "score_median": -0.0438,
+          "score_q25": -0.2083,
+          "score_q75": -0.0094
+        }
+      },
+      "dual_gate_global_maha_or_conf": {
+        "reject_count": 1383,
+        "reject_rate_pct": 100.0,
+        "reject_rate_ci95_pct": [
+          99.73,
+          100.0
+        ]
+      },
+      "s_conf_operating_stats": {
+        "pct_ge_025": 96.75,
+        "pct_ge_050": 88.86,
+        "pct_ge_thr95_leaked": 72.31,
+        "count_ge_thr95_leaked": 1000
+      },
+      "misclassified_stage_dist_all": {
+        "n": 1383,
+        "counts": {
+          "Fresh": 4,
+          "Stage-1": 11,
+          "Stage-2": 4,
+          "Stage-3": 1364
+        },
+        "pct": {
+          "Fresh": 0.29,
+          "Stage-1": 0.8,
+          "Stage-2": 0.29,
+          "Stage-3": 98.63
+        }
+      },
+      "misclassified_stage_dist_conf_ge_025": {
+        "n": 1338,
+        "counts": {
+          "Fresh": 4,
+          "Stage-1": 8,
+          "Stage-2": 2,
+          "Stage-3": 1324
+        },
+        "pct": {
+          "Fresh": 0.3,
+          "Stage-1": 0.6,
+          "Stage-2": 0.15,
+          "Stage-3": 98.95
+        }
+      },
+      "misclassified_stage_dist_gate2_accepted_leaked": {
+        "n": 1000,
+        "counts": {
+          "Fresh": 0,
+          "Stage-1": 0,
+          "Stage-2": 0,
+          "Stage-3": 1000
+        },
+        "pct": {
+          "Fresh": 0.0,
+          "Stage-1": 0.0,
+          "Stage-2": 0.0,
+          "Stage-3": 100.0
+        }
+      }
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+      "n_images": 1076,
+      "scores": {
+        "neg_maha": {
+          "thr95_id_valid": -156.2652,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1076,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.66,
+            100.0
+          ],
+          "score_mean": -1522.851,
+          "score_median": -1496.7124,
+          "score_q25": -1657.6766,
+          "score_q75": -1363.3822
+        },
+        "neg_maha_cls": {
+          "thr95_id_valid": -202.8131,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1076,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.66,
+            100.0
+          ],
+          "score_mean": -2236.4084,
+          "score_median": -2198.2352,
+          "score_q25": -2441.4331,
+          "score_q75": -1990.5908
+        },
+        "max_conf": {
+          "thr95_id_valid": 0.7623,
+          "auroc_vs_id_test": 0.9759,
+          "reject_count": 886,
+          "reject_rate_pct": 82.34,
+          "reject_rate_ci95_pct": [
+            79.93,
+            84.58
+          ],
+          "score_mean": 0.543,
+          "score_median": 0.5373,
+          "score_q25": 0.3999,
+          "score_q75": 0.6982
+        },
+        "neg_energy": {
+          "thr95_id_valid": 1.2044,
+          "auroc_vs_id_test": 0.9786,
+          "reject_count": 891,
+          "reject_rate_pct": 82.81,
+          "reject_rate_ci95_pct": [
+            80.42,
+            85.02
+          ],
+          "score_mean": 0.3992,
+          "score_median": 0.3042,
+          "score_q25": -0.0716,
+          "score_q75": 0.8738
+        },
+        "neg_entropy": {
+          "thr95_id_valid": -0.4349,
+          "auroc_vs_id_test": 0.958,
+          "reject_count": 744,
+          "reject_rate_pct": 69.14,
+          "reject_rate_ci95_pct": [
+            66.29,
+            71.9
+          ],
+          "score_mean": -0.6465,
+          "score_median": -0.6514,
+          "score_q25": -0.9041,
+          "score_q75": -0.3645
+        }
+      },
+      "dual_gate_global_maha_or_conf": {
+        "reject_count": 1076,
+        "reject_rate_pct": 100.0,
+        "reject_rate_ci95_pct": [
+          99.66,
+          100.0
+        ]
+      },
+      "s_conf_operating_stats": {
+        "pct_ge_025": 91.91,
+        "pct_ge_050": 57.81,
+        "pct_ge_thr95_leaked": 17.66,
+        "count_ge_thr95_leaked": 190
+      },
+      "misclassified_stage_dist_all": {
+        "n": 1076,
+        "counts": {
+          "Fresh": 287,
+          "Stage-1": 5,
+          "Stage-2": 50,
+          "Stage-3": 734
+        },
+        "pct": {
+          "Fresh": 26.67,
+          "Stage-1": 0.46,
+          "Stage-2": 4.65,
+          "Stage-3": 68.22
+        }
+      },
+      "misclassified_stage_dist_conf_ge_025": {
+        "n": 989,
+        "counts": {
+          "Fresh": 275,
+          "Stage-1": 5,
+          "Stage-2": 41,
+          "Stage-3": 668
+        },
+        "pct": {
+          "Fresh": 27.81,
+          "Stage-1": 0.51,
+          "Stage-2": 4.15,
+          "Stage-3": 67.54
+        }
+      },
+      "misclassified_stage_dist_gate2_accepted_leaked": {
+        "n": 190,
+        "counts": {
+          "Fresh": 74,
+          "Stage-1": 0,
+          "Stage-2": 0,
+          "Stage-3": 116
+        },
+        "pct": {
+          "Fresh": 38.95,
+          "Stage-1": 0.0,
+          "Stage-2": 0.0,
+          "Stage-3": 61.05
+        }
+      }
+    },
+    "All_3_Cross_Diseases": {
+      "n_images": 3639,
+      "scores": {
+        "neg_maha": {
+          "thr95_id_valid": -156.2652,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 3639,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.9,
+            100.0
+          ],
+          "score_mean": -1410.2058,
+          "score_median": -1386.4518,
+          "score_q25": -1539.2622,
+          "score_q75": -1250.0534
+        },
+        "neg_maha_cls": {
+          "thr95_id_valid": -202.8131,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 3639,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.9,
+            100.0
+          ],
+          "score_mean": -2040.2734,
+          "score_median": -2000.1071,
+          "score_q25": -2235.8535,
+          "score_q75": -1799.9275
+        },
+        "max_conf": {
+          "thr95_id_valid": 0.7623,
+          "auroc_vs_id_test": 0.9366,
+          "reject_count": 1855,
+          "reject_rate_pct": 50.98,
+          "reject_rate_ci95_pct": [
+            49.34,
+            52.61
+          ],
+          "score_mean": 0.6888,
+          "score_median": 0.7539,
+          "score_q25": 0.5188,
+          "score_q75": 0.8932
+        },
+        "neg_energy": {
+          "thr95_id_valid": 1.2044,
+          "auroc_vs_id_test": 0.9386,
+          "reject_count": 1871,
+          "reject_rate_pct": 51.42,
+          "reject_rate_ci95_pct": [
+            49.78,
+            53.05
+          ],
+          "score_mean": 1.1315,
+          "score_median": 1.1394,
+          "score_q25": 0.2457,
+          "score_q75": 2.1247
+        },
+        "neg_entropy": {
+          "thr95_id_valid": -0.4349,
+          "auroc_vs_id_test": 0.8405,
+          "reject_count": 1328,
+          "reject_rate_pct": 36.49,
+          "reject_rate_ci95_pct": [
+            34.93,
+            38.08
+          ],
+          "score_mean": -0.369,
+          "score_median": -0.2464,
+          "score_q25": -0.6301,
+          "score_q75": -0.0492
+        }
+      },
+      "dual_gate_global_maha_or_conf": {
+        "reject_count": 3639,
+        "reject_rate_pct": 100.0,
+        "reject_rate_ci95_pct": [
+          99.9,
+          100.0
+        ]
+      },
+      "s_conf_operating_stats": {
+        "pct_ge_025": 95.22,
+        "pct_ge_050": 77.05,
+        "pct_ge_thr95_leaked": 49.02,
+        "count_ge_thr95_leaked": 1784
+      },
+      "misclassified_stage_dist_all": {
+        "n": 3639,
+        "counts": {
+          "Fresh": 298,
+          "Stage-1": 29,
+          "Stage-2": 80,
+          "Stage-3": 3232
+        },
+        "pct": {
+          "Fresh": 8.19,
+          "Stage-1": 0.8,
+          "Stage-2": 2.2,
+          "Stage-3": 88.82
+        }
+      },
+      "misclassified_stage_dist_conf_ge_025": {
+        "n": 3465,
+        "counts": {
+          "Fresh": 286,
+          "Stage-1": 23,
+          "Stage-2": 67,
+          "Stage-3": 3089
+        },
+        "pct": {
+          "Fresh": 8.25,
+          "Stage-1": 0.66,
+          "Stage-2": 1.93,
+          "Stage-3": 89.15
+        }
+      },
+      "misclassified_stage_dist_gate2_accepted_leaked": {
+        "n": 1784,
+        "counts": {
+          "Fresh": 74,
+          "Stage-1": 0,
+          "Stage-2": 1,
+          "Stage-3": 1709
+        },
+        "pct": {
+          "Fresh": 4.15,
+          "Stage-1": 0.0,
+          "Stage-2": 0.06,
+          "Stage-3": 95.8
+        }
+      }
+    }
+  },
+  "multiabc_id_A_slice_regime": {
+    "Grape___Black_rot": {
+      "n_images": 1180,
+      "scores": {
+        "neg_maha": {
+          "thr95_id_valid": -150.003,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1180,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.69,
+            100.0
+          ],
+          "score_mean": -1314.7341,
+          "score_median": -1292.4996,
+          "score_q25": -1422.7959,
+          "score_q75": -1190.8994
+        },
+        "neg_maha_cls": {
+          "thr95_id_valid": -197.1576,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1180,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.69,
+            100.0
+          ],
+          "score_mean": -1889.1518,
+          "score_median": -1858.7603,
+          "score_q25": -2043.8009,
+          "score_q75": -1710.6654
+        },
+        "max_conf": {
+          "thr95_id_valid": 0.7503,
+          "auroc_vs_id_test": 0.9377,
+          "reject_count": 570,
+          "reject_rate_pct": 48.31,
+          "reject_rate_ci95_pct": [
+            45.42,
+            51.2
+          ],
+          "score_mean": 0.6984,
+          "score_median": 0.7641,
+          "score_q25": 0.5675,
+          "score_q75": 0.8692
+        },
+        "neg_energy": {
+          "thr95_id_valid": 1.1399,
+          "auroc_vs_id_test": 0.9399,
+          "reject_count": 572,
+          "reject_rate_pct": 48.47,
+          "reject_rate_ci95_pct": [
+            45.59,
+            51.37
+          ],
+          "score_mean": 1.1087,
+          "score_median": 1.1927,
+          "score_q25": 0.4084,
+          "score_q75": 1.8966
+        },
+        "neg_entropy": {
+          "thr95_id_valid": -0.3998,
+          "auroc_vs_id_test": 0.8764,
+          "reject_count": 425,
+          "reject_rate_pct": 36.02,
+          "reject_rate_ci95_pct": [
+            33.27,
+            38.83
+          ],
+          "score_mean": -0.3514,
+          "score_median": -0.2555,
+          "score_q25": -0.5522,
+          "score_q75": -0.0943
+        }
+      },
+      "dual_gate_global_maha_or_conf": {
+        "reject_count": 1180,
+        "reject_rate_pct": 100.0,
+        "reject_rate_ci95_pct": [
+          99.69,
+          100.0
+        ]
+      },
+      "s_conf_operating_stats": {
+        "pct_ge_025": 96.44,
+        "pct_ge_050": 80.76,
+        "pct_ge_thr95_leaked": 51.69,
+        "count_ge_thr95_leaked": 610
+      },
+      "misclassified_stage_dist_all": {
+        "n": 1180,
+        "counts": {
+          "Fresh": 7,
+          "Stage-1": 13,
+          "Stage-2": 26,
+          "Stage-3": 1134
+        },
+        "pct": {
+          "Fresh": 0.59,
+          "Stage-1": 1.1,
+          "Stage-2": 2.2,
+          "Stage-3": 96.1
+        }
+      },
+      "misclassified_stage_dist_conf_ge_025": {
+        "n": 1138,
+        "counts": {
+          "Fresh": 7,
+          "Stage-1": 10,
+          "Stage-2": 24,
+          "Stage-3": 1097
+        },
+        "pct": {
+          "Fresh": 0.62,
+          "Stage-1": 0.88,
+          "Stage-2": 2.11,
+          "Stage-3": 96.4
+        }
+      },
+      "misclassified_stage_dist_gate2_accepted_leaked": {
+        "n": 610,
+        "counts": {
+          "Fresh": 0,
+          "Stage-1": 0,
+          "Stage-2": 1,
+          "Stage-3": 609
+        },
+        "pct": {
+          "Fresh": 0.0,
+          "Stage-1": 0.0,
+          "Stage-2": 0.16,
+          "Stage-3": 99.84
+        }
+      }
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "n_images": 1383,
+      "scores": {
+        "neg_maha": {
+          "thr95_id_valid": -150.003,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1383,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.73,
+            100.0
+          ],
+          "score_mean": -1404.0239,
+          "score_median": -1384.444,
+          "score_q25": -1526.4681,
+          "score_q75": -1263.0678
+        },
+        "neg_maha_cls": {
+          "thr95_id_valid": -197.1576,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1383,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.73,
+            100.0
+          ],
+          "score_mean": -2016.6164,
+          "score_median": -1983.7252,
+          "score_q25": -2202.5607,
+          "score_q75": -1806.484
+        },
+        "max_conf": {
+          "thr95_id_valid": 0.7503,
+          "auroc_vs_id_test": 0.8929,
+          "reject_count": 366,
+          "reject_rate_pct": 26.46,
+          "reject_rate_ci95_pct": [
+            24.16,
+            28.87
+          ],
+          "score_mean": 0.794,
+          "score_median": 0.8819,
+          "score_q25": 0.7357,
+          "score_q75": 0.9332
+        },
+        "neg_energy": {
+          "thr95_id_valid": 1.1399,
+          "auroc_vs_id_test": 0.8943,
+          "reject_count": 376,
+          "reject_rate_pct": 27.19,
+          "reject_rate_ci95_pct": [
+            24.86,
+            29.62
+          ],
+          "score_mean": 1.7206,
+          "score_median": 2.0121,
+          "score_q25": 1.0383,
+          "score_q75": 2.6373
+        },
+        "neg_entropy": {
+          "thr95_id_valid": -0.3998,
+          "auroc_vs_id_test": 0.7077,
+          "reject_count": 205,
+          "reject_rate_pct": 14.82,
+          "reject_rate_ci95_pct": [
+            12.99,
+            16.81
+          ],
+          "score_mean": -0.1682,
+          "score_median": -0.0438,
+          "score_q25": -0.2083,
+          "score_q75": -0.0094
+        }
+      },
+      "dual_gate_global_maha_or_conf": {
+        "reject_count": 1383,
+        "reject_rate_pct": 100.0,
+        "reject_rate_ci95_pct": [
+          99.73,
+          100.0
+        ]
+      },
+      "s_conf_operating_stats": {
+        "pct_ge_025": 96.75,
+        "pct_ge_050": 88.86,
+        "pct_ge_thr95_leaked": 73.54,
+        "count_ge_thr95_leaked": 1017
+      },
+      "misclassified_stage_dist_all": {
+        "n": 1383,
+        "counts": {
+          "Fresh": 4,
+          "Stage-1": 11,
+          "Stage-2": 4,
+          "Stage-3": 1364
+        },
+        "pct": {
+          "Fresh": 0.29,
+          "Stage-1": 0.8,
+          "Stage-2": 0.29,
+          "Stage-3": 98.63
+        }
+      },
+      "misclassified_stage_dist_conf_ge_025": {
+        "n": 1338,
+        "counts": {
+          "Fresh": 4,
+          "Stage-1": 8,
+          "Stage-2": 2,
+          "Stage-3": 1324
+        },
+        "pct": {
+          "Fresh": 0.3,
+          "Stage-1": 0.6,
+          "Stage-2": 0.15,
+          "Stage-3": 98.95
+        }
+      },
+      "misclassified_stage_dist_gate2_accepted_leaked": {
+        "n": 1017,
+        "counts": {
+          "Fresh": 0,
+          "Stage-1": 0,
+          "Stage-2": 0,
+          "Stage-3": 1017
+        },
+        "pct": {
+          "Fresh": 0.0,
+          "Stage-1": 0.0,
+          "Stage-2": 0.0,
+          "Stage-3": 100.0
+        }
+      }
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+      "n_images": 1076,
+      "scores": {
+        "neg_maha": {
+          "thr95_id_valid": -150.003,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1076,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.66,
+            100.0
+          ],
+          "score_mean": -1522.851,
+          "score_median": -1496.7124,
+          "score_q25": -1657.6766,
+          "score_q75": -1363.3822
+        },
+        "neg_maha_cls": {
+          "thr95_id_valid": -197.1576,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 1076,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.66,
+            100.0
+          ],
+          "score_mean": -2236.4084,
+          "score_median": -2198.2352,
+          "score_q25": -2441.4331,
+          "score_q75": -1990.5908
+        },
+        "max_conf": {
+          "thr95_id_valid": 0.7503,
+          "auroc_vs_id_test": 0.9739,
+          "reject_count": 868,
+          "reject_rate_pct": 80.67,
+          "reject_rate_ci95_pct": [
+            78.18,
+            82.99
+          ],
+          "score_mean": 0.543,
+          "score_median": 0.5373,
+          "score_q25": 0.3999,
+          "score_q75": 0.6982
+        },
+        "neg_energy": {
+          "thr95_id_valid": 1.1399,
+          "auroc_vs_id_test": 0.9766,
+          "reject_count": 872,
+          "reject_rate_pct": 81.04,
+          "reject_rate_ci95_pct": [
+            78.57,
+            83.34
+          ],
+          "score_mean": 0.3992,
+          "score_median": 0.3042,
+          "score_q25": -0.0716,
+          "score_q75": 0.8738
+        },
+        "neg_entropy": {
+          "thr95_id_valid": -0.3998,
+          "auroc_vs_id_test": 0.9549,
+          "reject_count": 772,
+          "reject_rate_pct": 71.75,
+          "reject_rate_ci95_pct": [
+            68.95,
+            74.42
+          ],
+          "score_mean": -0.6465,
+          "score_median": -0.6514,
+          "score_q25": -0.9041,
+          "score_q75": -0.3645
+        }
+      },
+      "dual_gate_global_maha_or_conf": {
+        "reject_count": 1076,
+        "reject_rate_pct": 100.0,
+        "reject_rate_ci95_pct": [
+          99.66,
+          100.0
+        ]
+      },
+      "s_conf_operating_stats": {
+        "pct_ge_025": 91.91,
+        "pct_ge_050": 57.81,
+        "pct_ge_thr95_leaked": 19.33,
+        "count_ge_thr95_leaked": 208
+      },
+      "misclassified_stage_dist_all": {
+        "n": 1076,
+        "counts": {
+          "Fresh": 287,
+          "Stage-1": 5,
+          "Stage-2": 50,
+          "Stage-3": 734
+        },
+        "pct": {
+          "Fresh": 26.67,
+          "Stage-1": 0.46,
+          "Stage-2": 4.65,
+          "Stage-3": 68.22
+        }
+      },
+      "misclassified_stage_dist_conf_ge_025": {
+        "n": 989,
+        "counts": {
+          "Fresh": 275,
+          "Stage-1": 5,
+          "Stage-2": 41,
+          "Stage-3": 668
+        },
+        "pct": {
+          "Fresh": 27.81,
+          "Stage-1": 0.51,
+          "Stage-2": 4.15,
+          "Stage-3": 67.54
+        }
+      },
+      "misclassified_stage_dist_gate2_accepted_leaked": {
+        "n": 208,
+        "counts": {
+          "Fresh": 78,
+          "Stage-1": 0,
+          "Stage-2": 0,
+          "Stage-3": 130
+        },
+        "pct": {
+          "Fresh": 37.5,
+          "Stage-1": 0.0,
+          "Stage-2": 0.0,
+          "Stage-3": 62.5
+        }
+      }
+    },
+    "All_3_Cross_Diseases": {
+      "n_images": 3639,
+      "scores": {
+        "neg_maha": {
+          "thr95_id_valid": -150.003,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 3639,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.9,
+            100.0
+          ],
+          "score_mean": -1410.2058,
+          "score_median": -1386.4518,
+          "score_q25": -1539.2622,
+          "score_q75": -1250.0534
+        },
+        "neg_maha_cls": {
+          "thr95_id_valid": -197.1576,
+          "auroc_vs_id_test": 1.0,
+          "reject_count": 3639,
+          "reject_rate_pct": 100.0,
+          "reject_rate_ci95_pct": [
+            99.9,
+            100.0
+          ],
+          "score_mean": -2040.2734,
+          "score_median": -2000.1071,
+          "score_q25": -2235.8535,
+          "score_q75": -1799.9275
+        },
+        "max_conf": {
+          "thr95_id_valid": 0.7503,
+          "auroc_vs_id_test": 0.9314,
+          "reject_count": 1804,
+          "reject_rate_pct": 49.57,
+          "reject_rate_ci95_pct": [
+            47.94,
+            51.21
+          ],
+          "score_mean": 0.6888,
+          "score_median": 0.7539,
+          "score_q25": 0.5188,
+          "score_q75": 0.8932
+        },
+        "neg_energy": {
+          "thr95_id_valid": 1.1399,
+          "auroc_vs_id_test": 0.9334,
+          "reject_count": 1820,
+          "reject_rate_pct": 50.01,
+          "reject_rate_ci95_pct": [
+            48.38,
+            51.65
+          ],
+          "score_mean": 1.1315,
+          "score_median": 1.1394,
+          "score_q25": 0.2457,
+          "score_q75": 2.1247
+        },
+        "neg_entropy": {
+          "thr95_id_valid": -0.3998,
+          "auroc_vs_id_test": 0.8355,
+          "reject_count": 1402,
+          "reject_rate_pct": 38.53,
+          "reject_rate_ci95_pct": [
+            36.94,
+            40.13
+          ],
+          "score_mean": -0.369,
+          "score_median": -0.2464,
+          "score_q25": -0.6301,
+          "score_q75": -0.0492
+        }
+      },
+      "dual_gate_global_maha_or_conf": {
+        "reject_count": 3639,
+        "reject_rate_pct": 100.0,
+        "reject_rate_ci95_pct": [
+          99.9,
+          100.0
+        ]
+      },
+      "s_conf_operating_stats": {
+        "pct_ge_025": 95.22,
+        "pct_ge_050": 77.05,
+        "pct_ge_thr95_leaked": 50.43,
+        "count_ge_thr95_leaked": 1835
+      },
+      "misclassified_stage_dist_all": {
+        "n": 3639,
+        "counts": {
+          "Fresh": 298,
+          "Stage-1": 29,
+          "Stage-2": 80,
+          "Stage-3": 3232
+        },
+        "pct": {
+          "Fresh": 8.19,
+          "Stage-1": 0.8,
+          "Stage-2": 2.2,
+          "Stage-3": 88.82
+        }
+      },
+      "misclassified_stage_dist_conf_ge_025": {
+        "n": 3465,
+        "counts": {
+          "Fresh": 286,
+          "Stage-1": 23,
+          "Stage-2": 67,
+          "Stage-3": 3089
+        },
+        "pct": {
+          "Fresh": 8.25,
+          "Stage-1": 0.66,
+          "Stage-2": 1.93,
+          "Stage-3": 89.15
+        }
+      },
+      "misclassified_stage_dist_gate2_accepted_leaked": {
+        "n": 1835,
+        "counts": {
+          "Fresh": 78,
+          "Stage-1": 0,
+          "Stage-2": 1,
+          "Stage-3": 1756
+        },
+        "pct": {
+          "Fresh": 4.25,
+          "Stage-1": 0.0,
+          "Stage-2": 0.05,
+          "Stage-3": 95.69
+        }
+      }
+    }
+  }
+}

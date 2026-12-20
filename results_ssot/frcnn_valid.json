@@ -1,0 +1,24 @@
+{
+ "run": "640Grape_0FRCNN-R50_SGD_NoADD",
+ "arch": "fasterrcnn_resnet50_fpn",
+ "family": "fasterrcnn",
+ "label_offset": 1,
+ "imgsz": 640,
+ "split": "valid",
+ "weights": "best.pt",
+ "ckpt_epoch": 115,
+ "P": 0.8578,
+ "R": 0.9021,
+ "mAP50": 0.9362,
+ "mAP50-95": 0.9274,
+ "per_class_AP50": {
+  "Fresh": 0.9664,
+  "Stage-1": 0.9159,
+  "Stage-2": 0.8984,
+  "Stage-3": 0.9641
+ },
+ "eval_conf": 0.001,
+ "eval_iou": 0.7,
+ "max_det": 300,
+ "speed": {}
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Controlled background disentanglement and dual-gate selective grading of grapevine Pierce's disease using a lightweight attention detector"
+message: "If you use these annotations, model definitions, or evaluation scripts, please cite this repository and the associated Scientific Reports article."
+type: software
+authors:
+  - family-names: "[Surname A]"
+    given-names: "[Given Name A]"
+    orcid: "https://orcid.org/[0000-0000-0000-0000]"
+    affiliation: "[Institution]"
+  - family-names: "[Surname B]"
+    given-names: "[Given Name B]"
+    orcid: "https://orcid.org/[0000-0000-0000-0000]"
+    affiliation: "[Institution]"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-19"
+repository-code: "https://github.com/findkeep20-prog/pierce-disease-disentanglement-dual-gate"
+keywords:
+  - Pierce's disease
+  - Xylella fastidiosa
+  - YOLOv8n
+  - background shortcut learning
+  - out-of-distribution rejection
+  - ordinal grading

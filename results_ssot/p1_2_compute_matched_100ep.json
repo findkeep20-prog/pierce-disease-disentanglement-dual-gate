@@ -1,0 +1,89 @@
+{
+  "protocol": {
+    "epochs": 100,
+    "total_image_passes": 840000,
+    "singleA_reference_passes": 840000,
+    "batch": 32,
+    "close_mosaic": 10,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "models": {
+    "proposed": {
+      "run_name": "Proposed_trainABC_100ep_seed0",
+      "best_pt": "runs/p1_compute_matched/Proposed_trainABC_100ep_seed0/weights/best.pt",
+      "train_hours": 17.64,
+      "domains": {
+        "A": {
+          "P": 86.1,
+          "R": 94.71,
+          "mAP50": 95.64,
+          "mAP50_95": 95.53,
+          "per_class_AP50": {
+            "Fresh": 98.92,
+            "Stage-1": 95.17,
+            "Stage-2": 91.51,
+            "Stage-3": 96.96
+          }
+        },
+        "B": {
+          "P": 86.08,
+          "R": 94.65,
+          "mAP50": 95.93,
+          "mAP50_95": 95.76,
+          "per_class_AP50": {
+            "Fresh": 98.7,
+            "Stage-1": 95.57,
+            "Stage-2": 91.77,
+            "Stage-3": 97.69
+          }
+        },
+        "C": {
+          "P": 90.02,
+          "R": 93.02,
+          "mAP50": 96.03,
+          "mAP50_95": 95.89,
+          "per_class_AP50": {
+            "Fresh": 98.5,
+            "Stage-1": 95.46,
+            "Stage-2": 92.72,
+            "Stage-3": 97.44
+          }
+        },
+        "S": {
+          "P": 84.33,
+          "R": 88.18,
+          "mAP50": 91.93,
+          "mAP50_95": 84.85,
+          "per_class_AP50": {
+            "Fresh": 96.89,
+            "Stage-1": 90.05,
+            "Stage-2": 84.54,
+            "Stage-3": 96.23
+          }
+        },
+        "seen_mean_mAP50": 95.87,
+        "delta_gap_pp": 3.94
+      }
+    }
+  },
+  "forensic_audit": {
+    "source_run_dir_readonly": "runs/p1_compute_matched/Proposed_trainABC_100ep_seed0",
+    "mirrored_best_pt": "runs/p1_compute_matched/Proposed_trainABC_100ep_seed0/weights/best.pt",
+    "hyperparam_parity_vs_300ep": "104/104 non-epoch args bit-for-bit identical (epochs=100, patience=100)",
+    "params_verified": 3089399,
+    "nan_or_inf_params": 0,
+    "resume_triggered": false,
+    "epochs_completed": 100,
+    "wall_clock_hours": 17.64,
+    "os_sleep_pauses_sec": {
+      "ep25_to_26": 17912.0,
+      "ep87_to_88": 18754.3
+    },
+    "estimated_active_gpu_hours": 7.45,
+    "lr_schedule_linear_intact": true,
+    "independent_gpu_reeval_testS_mAP50": 91.93,
+    "independent_gpu_reeval_testS_mAP50_95": 84.85,
+    "reeval_discrepancy_pp": 0.0,
+    "verdict": "VALID_SCIENTIFICALLY_SOUND"
+  }
+}

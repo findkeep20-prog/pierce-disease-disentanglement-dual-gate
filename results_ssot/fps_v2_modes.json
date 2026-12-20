@@ -1,0 +1,48 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+ "protocol": {
+  "imgsz": 640,
+  "conf": 0.25,
+  "iou": 0.7,
+  "max_det": 300
+ },
+ "n_images": 200,
+ "model": "本文",
+ "modes": {
+  "e2e_fp32": {
+   "ms": 10.55,
+   "runs": [
+    10.55,
+    10.29,
+    10.72
+   ]
+  },
+  "e2e_fp16_forward_only": {
+   "ms": 8.51,
+   "runs": [
+    8.51,
+    9.8,
+    8.32
+   ],
+   "n": 20,
+   "note": "FP16 下仅前向（predict 接口在 half 模式口径不一致，故仅报前向）"
+  },
+  "fwd_fp32_b1": {
+   "ms": 9.84,
+   "runs": [
+    9.85,
+    9.39,
+    9.84
+   ]
+  },
+  "fwd_fp32_b32_per_img": {
+   "ms": 4.11,
+   "runs": [
+    4.22,
+    4.11,
+    4.05
+   ],
+   "batch": 32
+  }
+ }
+}

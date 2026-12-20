@@ -1,0 +1,29 @@
+{
+  "tag": "Proposed_paperA",
+  "weights": "checkpoints/yolov8n_ca_eca_lsk_singleA_seed0.pt",
+  "source": "paper",
+  "train_bg_hint": null,
+  "test_bg": "C",
+  "params": 3089399,
+  "sppf_eca": 1,
+  "sppf_eca_native": 0,
+  "P": 37.73,
+  "R": 37.36,
+  "mAP50": 31.42,
+  "mAP50-95": 13.1,
+  "per_class_AP50": {
+    "Fresh": 0.0,
+    "Stage-1": 50.24,
+    "Stage-2": 21.66,
+    "Stage-3": 53.77
+  },
+  "eval": {
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "split": "test",
+    "imgsz": 640,
+    "batch": 32
+  },
+  "elapsed_s": 11.7
+}

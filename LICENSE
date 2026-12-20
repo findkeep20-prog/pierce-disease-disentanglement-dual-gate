@@ -1,0 +1,33 @@
+Dual Licensing Notice
+=====================
+
+1. Source Code (MIT License)
+Copyright (c) 2026 [Author A] and [Author B]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+2. Author-Generated Annotations & Evaluation Artifacts (CC BY 4.0)
+All author-created YOLO bounding-box labels (annotations/), split manifests,
+and JSON/NPZ evaluation summaries (results_ssot/) are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+3. Third-Party Image Sources (Not Redistributed)
+Raw grapevine leaf photographs belong to PierceDisease V1 (Islam, 2025, CC BY 4.0,
+https://doi.org/10.17632/p4rsrrmyg8.1); the Domain A foliage backdrop belongs to
+M. Weiss (Unsplash License, https://unsplash.com/photos/qqtOGC8RdAo); cross-disease
+and healthy-leaf OOD benchmark imagery belongs to PlantVillage
+(https://github.com/spMohanty/PlantVillage-Dataset); exploratory field probe URLs
+and CC BY / CC BY-SA attributions are listed in field_probes/ATTRIBUTION.md.

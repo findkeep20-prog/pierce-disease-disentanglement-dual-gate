@@ -1,0 +1,45 @@
+{
+  "ckpt": "checkpoints/yolov8n_ca_eca_lsk_singleA_seed0.pt",
+  "yaml": "models/crossbg_proposed.yaml",
+  "params_ckpt": 3089399,
+  "params_yaml": 3089399,
+  "sppf_A": {
+    "params": 3089399,
+    "layer": 9,
+    "cls": "SPPF",
+    "has_eca": true,
+    "add": false,
+    "n": 3
+  },
+  "sppf_B": {
+    "params": 3089399,
+    "layer": 9,
+    "cls": "SPPF_ECA",
+    "has_eca": true,
+    "add": false,
+    "n": 3
+  },
+  "sppf_C_badcfg": {
+    "params": 3089399,
+    "layer": 9,
+    "cls": "SPPF_ECA",
+    "has_eca": true,
+    "add": true,
+    "n": 3
+  },
+  "keys_diff": 0,
+  "layer9_out_max_abs_diff_A_B": 0.0,
+  "pred_max_abs_diff_A_B": 0.0,
+  "badcfg_layer9_max_abs_diff": 2.0959067344665527,
+  "badcfg_pred_max_abs_diff": 60.705169677734375,
+  "verdict": "SPPF_ECA[1024,5,3,False] 与原 SPPF(内嵌ECA) 逐元素相同，替换不影响论文数据可比性",
+  "trap": "若写成 SPPF_ECA [1024, 5]（漏 shortcut=False）会多出残差，模型不等价",
+  "e2e_check": {
+    "model": "crossbg_proposed.yaml + 论文权重",
+    "P": 89.11,
+    "R": 91.83,
+    "mAP50": 96.0,
+    "mAP50_95": 95.84,
+    "note": "与论文表6 完全一致（2026-10-19 实测）"
+  }
+}

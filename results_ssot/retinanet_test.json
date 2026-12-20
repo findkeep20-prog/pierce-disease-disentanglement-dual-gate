@@ -1,0 +1,30 @@
+{
+ "run": "640Grape_0RetinaNet-R50_SGD_NoADD",
+ "arch": "retinanet_resnet50_fpn",
+ "family": "retinanet",
+ "label_offset": 0,
+ "imgsz": 640,
+ "split": "test",
+ "weights": "best.pt",
+ "ckpt_epoch": 300,
+ "P": 0.9045,
+ "R": 0.9379,
+ "mAP50": 0.9581,
+ "mAP50-95": 0.9539,
+ "per_class_AP50": {
+  "Fresh": 0.9776,
+  "Stage-1": 0.9676,
+  "Stage-2": 0.9221,
+  "Stage-3": 0.9651
+ },
+ "eval_conf": 0.001,
+ "eval_iou": 0.7,
+ "max_det": 300,
+ "speed": {
+  "n": 200,
+  "ms_per_image": 78.64,
+  "FPS": 12.72,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "note": "端到端含 letterbox 预处理+前向+NMS, 图像已预解码入内存"
+ }
+}
