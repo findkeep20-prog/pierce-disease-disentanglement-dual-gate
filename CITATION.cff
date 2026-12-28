@@ -5,11 +5,11 @@ type: software
 authors:
   - family-names: "[Surname A]"
     given-names: "[Given Name A]"
-    orcid: "https://orcid.org/[0000-0000-0000-0000]"
+    # orcid: "https://orcid.org/[0000-0000-0000-0000]"
     affiliation: "[Institution]"
   - family-names: "[Surname B]"
     given-names: "[Given Name B]"
-    orcid: "https://orcid.org/[0000-0000-0000-0000]"
+    # orcid: "https://orcid.org/[0000-0000-0000-0000]"
     affiliation: "[Institution]"
 license: MIT
 version: "1.0.0"
