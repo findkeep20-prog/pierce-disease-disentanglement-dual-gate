@@ -4,7 +4,8 @@
   <a href="#english"><b>English</b></a> &nbsp;|&nbsp; <a href="#中文说明"><b>中文说明</b></a>
 </p>
 
-Repository: `https://github.com/findkeep20-prog/pierce-disease-disentanglement-dual-gate`
+Repository: `https://github.com/findkeep20-prog/pierce-disease-disentanglement-dual-gate`  
+Zenodo Archive (Concept DOI, always resolves to latest release): `https://doi.org/10.5281/zenodo.25715475`
 
 ---
 
@@ -24,7 +25,7 @@ Official code, custom PyTorch attention modules (`CoordAttention`, `C2fCA`, `ECA
 | `scripts/training_eval/` | Controlled 2 × 2 cross-background synthesis (`crossbg_make_datasets.py`), unified training/evaluation/orchestration (`crossbg_config.py`, `crossbg_train.py`, `crossbg_eval.py`, `crossbg_run_all.py`, `run_base_abc.py`), multi-seed `+C2fCA+SPPF-ECA` retraining (`retrain_ca_eca_noadd.py`), dual-gate score extraction & evaluation (`reject_scores.py`, `reject_experiment.py`), and architecture fingerprinting (`crossbg_validate_arch.py`, `audit_arch.py`, `inspect_run.py`). |
 | `scripts/audits/` | Reproducible zero-retrain audit scripts for all supplementary analyses: PlantVillage cross-disease OOD (`run_p1_2_9_plantvillage_ood.py`) & healthy-leaf control (`run_p1_13_plantvillage_healthy_ctrl.py`), 12-px U²-Net matting rim audit (`run_p1_3_matting_rim_audit.py`), unified *n* = 200 GPU latency & FP16/ONNX profiling (`run_p1_6_7_speed_bench.py`), class-agnostic NMS (`run_p1_8_agnostic_nms.py`), 4-baseline ECE & Bayesian ordinal calibration (`run_p1_10a_calibration_audit.py`), full Test A (*N* = 800) Grad-CAM/LayerCAM (`run_p1_10b_full_cam_audit.py`), foreground leaf-mask CAM audit (`run_p1_12_cam_fg_mask_audit.py`), and end-to-end prospective selective grading (`run_p1_11_e2e_prospective.py`). |
 | `scripts/figures/` | Publication figure generation script (`make_figures_sr_v11.py`) reproducing all 7 figures (600 DPI RGB PNG, PDF, SVG) directly from `results_ssot/`. |
-| `results_ssot/` | Complete single-source-of-truth JSON evaluation manifests and CAM arrays (`p0_3_lsk_p4_cam_arrays.npz`), including `crossbg/` (16 factorial evaluations) and `tier1_v12/` (9 supplementary audit JSONs backing Supplementary Tables S1–S9 and Fig. 3d). |
+| `results_ssot/` | Complete single-source-of-truth JSON evaluation manifests (headed by `ssot_v12_active.json`, the authoritative v1.2 SSOT summary) and CAM arrays (`p0_3_lsk_p4_cam_arrays.npz`), including `crossbg/` (16 factorial evaluations) and `tier1_v12/` (9 supplementary audit JSONs backing Supplementary Tables S1–S9 and Fig. 3d). |
 | `field_probes/` | Complete provenance records, photographer credits, licenses, and verbatim Wikimedia Commons URLs for the exploratory open-set vineyard probes (`ATTRIBUTION.md`, `manifest.json`; predictions archived in `results_ssot/field_detections.json`). No CC BY-SA images are redistributed. |
 | `checkpoints/` | Pretrained `YOLOv8n-CA-ECA-LSK` seed-0 weights: `yolov8n_ca_eca_lsk_singleA_seed0.pt` (Single-A, 300 epochs) and `yolov8n_ca_eca_lsk_multiABC_seed0.pt` (Multi-ABC, 300 epochs). |
 
@@ -77,7 +78,12 @@ All scripts default to relative paths under the repository root and accept envir
 | `RESULTS_SSOT_DIR` | `results_ssot` | Input SSOT JSON/NPZ directory for figure & audit scripts |
 | `AUDITS_OUT_DIR` / `FIG_OUT_DIR` | `work_audits` / `figures_out` | Output directories for audit JSONs and generated figures |
 
-### 5. Licensing & Citation
+### 5. Release Notes
+
+- **`v1.0.1` (2026-12-30):** Removed the superseded development-stage snapshot `results_ssot/ssot_facts.json` and added the authoritative `results_ssot/ssot_v12_active.json` summary synchronized with all finalized atomic evaluation JSONs. Archived under the same permanent Zenodo Concept DOI (`https://doi.org/10.5281/zenodo.25715475`).
+- **`v1.0.0` (2026-12-28):** Initial public submission snapshot containing custom attention modules, 4,000 YOLO bounding-box annotations, training/audit/figure scripts, pretrained seed-0 checkpoints, and SSOT evaluation artifacts.
+
+### 6. Licensing & Citation
 
 - **Source Code:** MIT License (see [`LICENSE`](LICENSE)).
 - **Author-Generated Annotations & Evaluation Artifacts (`annotations/`, `results_ssot/`):** CC BY 4.0.
@@ -102,7 +108,7 @@ All scripts default to relative paths under the repository root and accept envir
 | `scripts/training_eval/` | 受控 2 × 2 跨背景合成（`crossbg_make_datasets.py`）、统一训练/交叉评估/编排脚本（`crossbg_config.py`、`crossbg_train.py`、`crossbg_eval.py`、`crossbg_run_all.py`、`run_base_abc.py`）、无残差 `+C2fCA+SPPF-ECA` 多种子复训脚本（`retrain_ca_eca_noadd.py`）、双门控分数提取与评估（`reject_scores.py`、`reject_experiment.py`）以及权重结构指纹审计（`crossbg_validate_arch.py`、`audit_arch.py`、`inspect_run.py`）。 |
 | `scripts/audits/` | 全部零重训补充实验与审计脚本：PlantVillage 跨病害 OOD 评测（`run_p1_2_9_plantvillage_ood.py`）与健康叶域混杂对照（`run_p1_13_plantvillage_healthy_ctrl.py`）、U²-Net 12 px 叶缘抠图残影分解（`run_p1_3_matting_rim_audit.py`）、统一 *n* = 200 GPU 时延与 FP16/ONNX 审计（`run_p1_6_7_speed_bench.py`）、类别无关 NMS 对比（`run_p1_8_agnostic_nms.py`）、四基线 ECE 与贝叶斯非对称序数校准（`run_p1_10a_calibration_audit.py`）、全量 Test A (*N* = 800) Grad-CAM/LayerCAM 跨尺度归因（`run_p1_10b_full_cam_audit.py`）、真实叶片前景掩膜 CAM 能量审计（`run_p1_12_cam_fg_mask_audit.py`）以及端到端前瞻式选择性分级验证（`run_p1_11_e2e_prospective.py`）。 |
 | `scripts/figures/` | 论文全部 7 组 600 DPI 出版级图件复现脚本（`make_figures_sr_v11.py`，输出 PNG/PDF/SVG）。 |
-| `results_ssot/` | 论文全部评估汇总 JSON 与 CAM 数组（`p0_3_lsk_p4_cam_arrays.npz`），包含 `crossbg/`（16 份跨背景矩阵 JSON）与 `tier1_v12/`（9 份补充审计 JSON，完整支撑补充材料表 S1–S9 与正文 Fig. 3d）。 |
+| `results_ssot/` | 论文全部评估汇总 JSON（以最新权威单源真值总表 `ssot_v12_active.json` 为准）与 CAM 数组（`p0_3_lsk_p4_cam_arrays.npz`），包含 `crossbg/`（16 份跨背景矩阵 JSON）与 `tier1_v12/`（9 份补充审计 JSON，完整支撑补充材料表 S1–S9 与正文 Fig. 3d）。 |
 | `field_probes/` | 开放集田间探针图像的完整来源、作者署名、许可证及 Wikimedia Commons 原始链接（`ATTRIBUTION.md`、`manifest.json`；检测输出存于 `results_ssot/field_detections.json`）。本仓严格不二次分发任何 CC BY-SA 原图。 |
 | `checkpoints/` | `YOLOv8n-CA-ECA-LSK` 预训练权重：`yolov8n_ca_eca_lsk_singleA_seed0.pt`（单背景 Domain A，300 轮）与 `yolov8n_ca_eca_lsk_multiABC_seed0.pt`（多背景 Multi-ABC，300 轮）。 |
 
@@ -155,7 +161,12 @@ python -B scripts/figures/make_figures_sr_v11.py
 | `RESULTS_SSOT_DIR` | `results_ssot` | 绘图与审计脚本读取的 SSOT JSON/NPZ 目录 |
 | `AUDITS_OUT_DIR` / `FIG_OUT_DIR` | `work_audits` / `figures_out` | 补充审计 JSON 与复现图件的输出目录 |
 
-### 5. 开源与数据双许可声明
+### 5. 版本更新说明
+
+- **`v1.0.1`（2026-12-30）**：移除开发期旧版 `results_ssot/ssot_facts.json` 快照，同步替换为最新权威单源真值汇总 `results_ssot/ssot_v12_active.json`（与终审原子 JSON 完全一致）；沿用同一永久 Zenodo Concept DOI（`https://doi.org/10.5281/zenodo.25715475`）自动指向最新版本。
+- **`v1.0.0`（2026-12-28）**：*Scientific Reports* 投稿初版公开快照（含自定义注意力模块、4,000 个全叶 YOLO 框标注、训练/补充审计/出图脚本、预训练权重及 SSOT 评估数据）。
+
+### 6. 开源与数据双许可声明
 
 - **源代码**：采用 **MIT License** 开源（详见 [`LICENSE`](LICENSE)）。
 - **作者自标标注与评估数据（`annotations/`、`results_ssot/`）**：采用 **CC BY 4.0** 协议开放共享。

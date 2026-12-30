@@ -12,8 +12,8 @@ authors:
     # orcid: "https://orcid.org/[0000-0000-0000-0000]"
     affiliation: "[Institution]"
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-19"
+version: "1.0.1"
+date-released: "2026-12-30"
 repository-code: "https://github.com/findkeep20-prog/pierce-disease-disentanglement-dual-gate"
 keywords:
   - Pierce's disease

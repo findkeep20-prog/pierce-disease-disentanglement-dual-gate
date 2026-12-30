@@ -1,0 +1,73 @@
+{
+  "schema_version": "4carbon_1.2_SR_SSOT_v4",
+  "generated_date": "2026-12-30",
+  "lineage": "Public release snapshot synchronized from authoritative Dec 23-28 atomic evaluation JSONs (v1.0.1; supersedes development snapshot ssot_facts.json).",
+  "manuscript_metadata": {
+    "title": "Controlled background disentanglement and dual-gate selective grading of grapevine Pierce’s disease using a lightweight attention detector",
+    "target_journal": "Scientific Reports (Springer Nature)",
+    "section_order": "Abstract -> Introduction -> Results -> Discussion (no subheadings) -> Methods",
+    "display_items": {
+      "figures": 6,
+      "tables": 2,
+      "total": 8
+    },
+    "supplementary_items": {
+      "tables": "S1-S9",
+      "figures": "S1"
+    },
+    "references_count": 41,
+    "github_url": "https://github.com/findkeep20-prog/pierce-disease-disentanglement-dual-gate",
+    "zenodo_doi": "https://doi.org/10.5281/zenodo.25715475"
+  },
+  "authoritative_metrics_summary": {
+    "params": 3089399,
+    "params_M": 3.09,
+    "gflops_get_flops": 8.434,
+    "gflops_exact_640": 8.379,
+    "testA_multiseed_mAP50": "95.89 ± 0.46%",
+    "testA_paired_delta_vs_base_pp": "+3.88 ± 0.71",
+    "testA_paired_p": 0.011,
+    "testA_bonf_p_adj": 0.033,
+    "testA_welch5_p": 0.0002,
+    "testA_stage2_delta_pp": "+7.35 ± 2.02",
+    "sppf_eca_nonresidual_testA": "93.22 ± 0.49% (Stage-2 86.38 ± 1.22%, val SD 1.62%)",
+    "speed_proposed_ms": 9.15,
+    "speed_proposed_fps": 109.24,
+    "speed_yolov8n_ms": 6.17,
+    "speed_yolov8n_fps": 162.08,
+    "speed_batch1_delta_pct": "+48.3%",
+    "speed_batch32_fp16_ms": 1.62,
+    "speed_batch32_fp16_fps": 617.64,
+    "ordinal_3seed_predict_top1": "89.50 ± 0.57%",
+    "ordinal_3seed_predict_qwk": "0.9569 ± 0.0024",
+    "ordinal_3seed_predict_mae": "0.1050 ± 0.0058",
+    "ordinal_3seed_severe_errors": "0/800 per seed (0/2,400 pooled)",
+    "agnostic_nms_surplus_cleared": "135 -> 0 (+5.06 pp deploy precision to 89.79%)",
+    "ece_raw_max_p": "0.0592 ± 0.0032",
+    "ece_row_norm": "0.0804 ± 0.0048",
+    "ece_softmax_T1": "0.0932 ± 0.0055",
+    "ece_temp_scaled": "0.0291 ± 0.0046 (-50.8% vs raw max_p, -63.8% vs row-norm, -68.8% vs T=1.0)",
+    "matting_12px_rim_range": "0.18%-0.32% (mean 0.2687%)",
+    "matting_stage3_interior_core_share": "70.41%",
+    "crossbg_100ep_S_mAP50": "91.93% (91.5% of recovery)",
+    "crossbg_300ep_S_mAP50": "95.44% (+3.84 pp strict mAP@0.5:0.95)",
+    "plantvillage_3disease_n": 3639,
+    "plantvillage_3disease_conf_rej": "50.98% (esca 27.69%, black rot 49.66%, leaf blight 82.34%)",
+    "plantvillage_healthy_ctrl_n": 423,
+    "plantvillage_healthy_ctrl_maha_rej": "100.00% (AUROC 1.000)",
+    "plantvillage_healthy_ctrl_conf_rej": "88.42% (AUROC 0.981)"
+  },
+  "atomic_source_files": {
+    "ablation_val": "results_ssot/multiseed_ablation.json",
+    "ablation_testA": "results_ssot/p0_multiseed_testA.json",
+    "speed_bench": "results_ssot/tier1_v12/p1_6_7_speed_bench.json",
+    "matting_rim": "results_ssot/tier1_v12/p1_3_matting_rim_audit.json",
+    "agnostic_nms": "results_ssot/tier1_v12/p1_8_agnostic_nms.json",
+    "calibration": "results_ssot/tier1_v12/p1_10a_calibration_audit.json",
+    "full_cam": "results_ssot/tier1_v12/p1_10b_full_cam_audit.json",
+    "cam_fg_mask": "results_ssot/tier1_v12/p1_12_cam_fg_mask_audit.json",
+    "prospective_e2e": "results_ssot/tier1_v12/p1_11_e2e_prospective.json",
+    "plantvillage_ood": "results_ssot/tier1_v12/p1_2_9_plantvillage_ood.json",
+    "plantvillage_healthy": "results_ssot/tier1_v12/p1_13_plantvillage_healthy_ctrl.json"
+  }
+}
